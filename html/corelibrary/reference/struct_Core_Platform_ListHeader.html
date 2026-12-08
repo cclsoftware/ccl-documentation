@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct Core::Platform::ListHeader &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -23,7 +23,7 @@
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
-    <link rel="next" title="struct Core::Platform::PosixTextRecord" href="struct_Core_Platform_PosixTextRecord.html" />
+    <link rel="next" title="struct Core::Platform::NsdAdapterClass" href="struct_Core_Platform_NsdAdapterClass.html" />
     <link rel="prev" title="struct Core::Platform::ListEntry" href="struct_Core_Platform_ListEntry.html" />
     <link href="../../_static/style.css" rel="stylesheet" type="text/css">
 
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -132,9 +133,9 @@
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <span class="n">ListEntry</span><span class="o">*</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">volatile</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-platform-1-1-list-header-1a767ce30043ed49e5dd13aaf7ae3e237d"><span></span><span class="n">head</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">volatile</span></a><span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">long</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-platform-1-1-list-header-1a35455024e7addba2cafe2f9990b8258b"><span></span><span class="n">depth</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">volatile</span></a><span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-platform-1-1-list-header-1a4a353f64ee711cf22c6de430d37b4de8"><span></span><span class="n">mutex</span></span><span></span><span class="p">;</span>
+    <span class="n">ListEntry</span><span class="o">*</span><span class="k">volatile</span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-platform-1-1-list-header-1a767ce30043ed49e5dd13aaf7ae3e237d"><span></span><span class="n">head</span></span><span></span><span class="p">;</span>
+    <span class="k">volatile</span> <span class="kt">long</span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-platform-1-1-list-header-1a35455024e7addba2cafe2f9990b8258b"><span></span><span class="n">depth</span></span><span></span><span class="p">;</span>
+    <span class="k">volatile</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-platform-1-1-list-header-1a4a353f64ee711cf22c6de430d37b4de8"><span></span><span class="n">mutex</span></span><span></span><span class="p">;</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -143,14 +144,14 @@
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="struct_Core_Platform_ListEntry.html" class="btn btn-neutral float-left" title="struct Core::Platform::ListEntry" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="struct_Core_Platform_PosixTextRecord.html" class="btn btn-neutral float-right" title="struct Core::Platform::PosixTextRecord" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="struct_Core_Platform_NsdAdapterClass.html" class="btn btn-neutral float-right" title="struct Core::Platform::NsdAdapterClass" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

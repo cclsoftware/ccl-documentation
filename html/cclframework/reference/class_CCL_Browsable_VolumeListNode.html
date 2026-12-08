@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class CCL::Browsable::VolumeListNode &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -162,7 +165,7 @@
 
     <span class="c1">// methods</span>
 
-    <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-browsable-1-1-volume-list-node-1ab714e436cc40ef47cd306e57e6930c58"><span></span><span class="n">DECLARE_CLASS</span></span><span></span> <span class="p">(</span><span class="n">VolumeListNode</span><span class="p">,</span> <a class="reference internal" href="class_CCL_Browsable_DirectoryNode.html#doxid-class-c-c-l-1-1-browsable-1-1-directory-node"><span class="std std-ref">DirectoryNode</span></a><span></span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-browsable-1-1-volume-list-node-1ab714e436cc40ef47cd306e57e6930c58"><span></span><span class="n">DECLARE_CLASS</span></span><span></span> <span class="p">(</span><span class="n">VolumeListNode</span><span class="p">,</span> <span class="n">DirectoryNode</span><span class="p">);</span>
     <a class="reference internal" href="struct_CCL_IImage.html#doxid-struct-c-c-l-1-1-i-image"><span class="std std-ref">IImage</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-browsable-1-1-volume-list-node-1afe6f9eee76105a866635f6504f7eb55d"><span></span><span class="n">getIcon</span></span><span></span> <span class="p">();</span>
     <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown"><span class="std std-ref">IUnknown</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-browsable-1-1-volume-list-node-1a9ed61bfc028a50028f2e61c0cd4fca3b"><span></span><span class="n">createDragObject</span></span><span></span> <span class="p">();</span>
 <span class="p">};</span></pre>
@@ -171,8 +174,8 @@
 <pre class="highlight doxyrest-overview-inherited-code-block literal-block"><span></span><span class="k">public</span><span class="o">:</span>
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <a class="reference internal" href="class_CCL_TranslatedNode.html#doxid-class-c-c-l-1-1-translated-node-1abf6fcc49daf51aab1c92c83ef03da19e"><span class="std std-ref">updateTranslatedTitle</span></a><span></span> <span class="p">();</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <a class="reference internal" href="class_CCL_TranslatedNode.html#doxid-class-c-c-l-1-1-translated-node-1a40d2e95da2540e20c189336e67b4f4e3"><span class="std std-ref">setTranslatedTitle</span></a><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_CCL_LocalString.html#doxid-class-c-c-l-1-1-local-string"><span class="std std-ref">LocalString</span></a><span></span><span class="o">&amp;</span> <span class="n">localString</span><span class="p">);</span>
+    <span class="kt">void</span> <a class="reference internal" href="class_CCL_TranslatedNode.html#doxid-class-c-c-l-1-1-translated-node-1abf6fcc49daf51aab1c92c83ef03da19e"><span class="std std-ref">updateTranslatedTitle</span></a><span></span> <span class="p">();</span>
+    <span class="kt">void</span> <a class="reference internal" href="class_CCL_TranslatedNode.html#doxid-class-c-c-l-1-1-translated-node-1a40d2e95da2540e20c189336e67b4f4e3"><span class="std std-ref">setTranslatedTitle</span></a><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_CCL_LocalString.html#doxid-class-c-c-l-1-1-local-string"><span class="std std-ref">LocalString</span></a><span></span><span class="o">&amp;</span> <span class="n">localString</span><span class="p">);</span>
     <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <a class="reference internal" href="class_CCL_TranslatedNode.html#doxid-class-c-c-l-1-1-translated-node-1a4c009f557b82b5b65e1fec489094c1b9"><span class="std std-ref">getUniqueName</span></a><span></span> <span class="p">(</span><a class="reference internal" href="class_CCL_MutableCString.html#doxid-class-c-c-l-1-1-mutable-c-string"><span class="std std-ref">MutableCString</span></a><span></span><span class="o">&amp;</span> <span class="n">name</span><span class="p">);</span></pre>
 </section>
 </section>
@@ -189,7 +192,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

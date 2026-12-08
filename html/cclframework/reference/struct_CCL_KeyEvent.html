@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::KeyEvent &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -134,19 +135,19 @@
     <span class="c1">// fields</span>
 
     VirtualKey<span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1af9296ca009a8e591007441381a951ba0"><span></span><span class="n">vKey</span></span><span></span><span class="p">;</span>
-    <span class="n">uchar</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1acec84a10e28336e5a2842d2299e8b189"><span></span><span class="n">character</span></span><span></span><span class="p">;</span>
-    <span class="n">uchar</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a0ec1b9db578036e2e4402fcffe241a7c"><span></span><span class="n">composedCharacter</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1acec84a10e28336e5a2842d2299e8b189"><span></span><span class="n">character</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a0ec1b9db578036e2e4402fcffe241a7c"><span></span><span class="n">composedCharacter</span></span><span></span><span class="p">;</span>
     <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a2939141b99fb7633a86cb04d8d5cf900"><span></span><span class="n">state</span></span><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
     <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1aa437eb5fed9353cc23e8d1bfc1d4c1f8"><span></span><span class="n">KeyEvent</span></span><span></span> <span class="p">(</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_KeyEvent_EventType.html#doxid-struct-c-c-l-1-1-key-event-1a2628ea8d12e8b2563c32f05dc7fff6faa9091ad836a440bc98c1714926c4c1f66"><span class="std std-ref">kKeyDown</span></a><span></span><span class="p">,</span>
+        <span class="kt">int</span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_KeyEvent_EventType.html#doxid-struct-c-c-l-1-1-key-event-1a2628ea8d12e8b2563c32f05dc7fff6faa9091ad836a440bc98c1714926c4c1f66"><span class="std std-ref">kKeyDown</span></a><span></span><span class="p">,</span>
         VirtualKey<span></span> <span class="n">vKey</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_VKey_KeyCodes.html#doxid-namespace-c-c-l-1-1-v-key-1a269a8dff901283db1b9fb996933b07fca8e792321b79a4aa90e75bd3fcc2e4141"><span class="std std-ref">VKey::kUnknown</span></a><span></span><span class="p">,</span>
-        <span class="n">uchar</span> <span class="n">character</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
-        <span class="n">uchar</span> <span class="n">composedCharacter</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+        <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">character</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+        <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">composedCharacter</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
         <span class="k">const</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span><span class="o">&amp;</span> <span class="n">state</span> <span class="o">=</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span> <span class="p">(),</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <span class="n">eventTime</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="kt">double</span> <span class="n">eventTime</span> <span class="o">=</span> <span class="mi">0</span>
     <span class="p">);</span>
 
     <span class="c1">// methods</span>
@@ -156,11 +157,11 @@
     <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1ae1f866495ba8b483f66839ef78a81efb"><span></span><span class="n">isCharValid</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
     <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a2115333b68a0d1dfa573bece0512e295"><span></span><span class="n">isComposedCharValid</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
     <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a2b1f400ca39661825e037dc1e671cbd5"><span></span><span class="n">isRepeat</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a8453c6d93e68bcc445d38deb6d873799"><span></span><span class="n">isSimilar</span></span><span></span> <span class="p">(</span><span class="k">const</span> <span class="n">KeyEvent</span><span class="o">&amp;</span> <span class="n">e</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a4f20443827bf1e2643641cb3bf05ada0"><span></span><span class="k">operator</span> <span class="o">==</span></span><span></span> <span class="p">(</span><span class="k">const</span> <span class="n">KeyEvent</span><span class="o">&amp;</span> <span class="n">k</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a85053f05d6f334df4d48c0192b716492"><span></span><span class="k">operator</span> <span class="o">!=</span></span><span></span> <span class="p">(</span><span class="k">const</span> <span class="n">KeyEvent</span><span class="o">&amp;</span> <span class="n">k</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a8453c6d93e68bcc445d38deb6d873799"><span></span><span class="n">isSimilar</span></span><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-key-event-1aa437eb5fed9353cc23e8d1bfc1d4c1f8"><span class="std std-ref">KeyEvent</span></a><span></span><span class="o">&amp;</span> <span class="n">e</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a4f20443827bf1e2643641cb3bf05ada0"><span></span><span class="k">operator</span> <span class="o">==</span></span><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-key-event-1aa437eb5fed9353cc23e8d1bfc1d4c1f8"><span class="std std-ref">KeyEvent</span></a><span></span><span class="o">&amp;</span> <span class="n">k</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a85053f05d6f334df4d48c0192b716492"><span></span><span class="k">operator</span> <span class="o">!=</span></span><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-key-event-1aa437eb5fed9353cc23e8d1bfc1d4c1f8"><span class="std std-ref">KeyEvent</span></a><span></span><span class="o">&amp;</span> <span class="n">k</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
     <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1abb3f165440bd23e640db8024296c8d07"><span></span><span class="n">fromString</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">string</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a5c568502b792ad0641436826f11e1598"><span></span><span class="n">toString</span></span><span></span> <span class="p">(</span><a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span><span class="o">&amp;</span> <span class="n">string</span><span class="p">,</span> <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">translated</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-packagedocument-8cpp-1a45feb2e450b5db8437447fee5b826ccd"><span class="std std-ref">false</span></a><span></span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-key-event-1a5c568502b792ad0641436826f11e1598"><span></span><span class="n">toString</span></span><span></span> <span class="p">(</span><a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span><span class="o">&amp;</span> <span class="n">string</span><span class="p">,</span> <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">translated</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-packagedocument-8cpp-1a45feb2e450b5db8437447fee5b826ccd"><span class="std std-ref">false</span></a><span></span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
 <span class="p">};</span></pre>
 <section id="inherited-members">
 <h3>Inherited Members<a class="headerlink" href="#inherited-members" title="Link to this heading"></a></h3>
@@ -171,9 +172,9 @@
 
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
+    <span class="kt">double</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
 
     <span class="c1">// methods</span>
 
@@ -216,18 +217,31 @@
 </tr>
 </tbody>
 </table>
-<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="n">Repeat</span> <span class="nl">behavior</span><span class="p">:</span>
-
-<span class="o">|</span> <span class="n">macOS</span>                     <span class="o">|</span> <span class="n">Windows</span>              <span class="o">|</span> <span class="n">Linux</span>               <span class="o">|</span>
-<span class="o">|---------------------------|----------------------|---------------------|</span>
-<span class="o">|</span> <span class="n">Alphanumeric</span> <span class="n">characters</span>   <span class="o">|</span> <span class="n">All</span> <span class="n">characters</span> <span class="n">are</span>   <span class="o">|</span> <span class="n">All</span> <span class="n">characters</span> <span class="n">are</span>  <span class="o">|</span>
-<span class="o">|</span> <span class="n">and</span> <span class="n">diacritics</span> <span class="n">are</span> <span class="n">not</span>    <span class="o">|</span> <span class="n">repeated</span><span class="p">.</span> <span class="n">Characters</span> <span class="o">|</span> <span class="n">repeated</span><span class="p">.</span>           <span class="o">|</span>
-<span class="o">|</span> <span class="n">repeated</span><span class="p">.</span>                 <span class="o">|</span> <span class="n">with</span> <span class="n">diacritics</span> <span class="n">are</span>  <span class="o">|</span>                     <span class="o">|</span>
-<span class="o">|</span>                           <span class="o">|</span> <span class="n">repeated</span> <span class="n">without</span>     <span class="o">|</span>                     <span class="o">|</span>
-<span class="o">|</span>                           <span class="o">|</span> <span class="n">diacritics</span><span class="p">.</span>          <span class="o">|</span>                     <span class="o">|</span>
-</pre></div>
-</div>
-<p>&lt;&gt;</p>
+<p>Repeat behavior:</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>macOS</p></th>
+<th class="head"><p>Windows</p></th>
+<th class="head"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Alphanumeric characters</p></td>
+<td><p>All characters are</p></td>
+<td><p>All characters are</p></td>
+</tr>
+<tr class="row-odd"><td><p>and diacritics are not</p></td>
+<td><p>repeated. Characters</p></td>
+<td><p>repeated.</p></td>
+</tr>
+<tr class="row-even"><td><p>repeated.</p></td>
+<td><p>with diacritics are
+repeated without
+diacritics.</p></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 </section>
 </section>
 
@@ -243,7 +257,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

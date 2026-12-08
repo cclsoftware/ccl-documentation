@@ -6,8 +6,8 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>enum CCL::ChannelMixMode &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+  <title>enum Tag::StartupProgressComponent &mdash; CCL Cross-platform Framework Documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -23,8 +23,8 @@
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
-    <link rel="next" title="enum CCL::DataFormat3D" href="enum_CCL_DataFormat3D.html" />
-    <link rel="prev" title="enum CCL::ByteOrder" href="enum_CCL_ByteOrder.html" />
+    <link rel="next" title="enum Tag::StringListTags" href="enum_Tag_StringListTags.html" />
+    <link rel="prev" title="enum Tag::StandardFileInfoTags" href="enum_Tag_StandardFileInfoTags.html" />
     <link href="../../_static/style.css" rel="stylesheet" type="text/css">
 
 </head>
@@ -65,12 +65,15 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
-<li class="toctree-l4 current"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_KernelHelper.html">namespace KernelHelper</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_PluginPresentation.html">namespace PluginPresentation</a></li>
-<li class="toctree-l4"><a class="reference internal" href="namespace_Tag.html">namespace Tag</a></li>
+<li class="toctree-l4 current"><a class="reference internal" href="namespace_Tag.html">namespace Tag</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_PresetSelectFilter.html">struct PresetSelectFilter</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AsyncSequenceOperation.html">class AsyncSequenceOperation</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_ColorPaletteFile.html">class ColorPaletteFile</a></li>
@@ -136,8 +139,8 @@
           <li class="breadcrumb-item"><a href="../index.html">CCL Cross-platform Framework</a></li>
           <li class="breadcrumb-item"><a href="index.html">API Reference</a></li>
           <li class="breadcrumb-item"><a href="global.html">Global Namespace</a></li>
-          <li class="breadcrumb-item"><a href="namespace_CCL.html">namespace CCL</a></li>
-      <li class="breadcrumb-item active">enum CCL::ChannelMixMode</li>
+          <li class="breadcrumb-item"><a href="namespace_Tag.html">namespace Tag</a></li>
+      <li class="breadcrumb-item active">enum Tag::StartupProgressComponent</li>
       <li class="wy-breadcrumbs-aside">
       </li>
   </ul>
@@ -146,43 +149,27 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
              
-  <section id="enum-ccl-channelmixmode">
-<span id="doxid-namespace-c-c-l-1a6ff395f7f9dc15f58e8a313d2cbd1938"></span><span id="index-0"></span><h1>enum CCL::ChannelMixMode<a class="headerlink" href="#enum-ccl-channelmixmode" title="Link to this heading"></a></h1>
-<section id="overview">
-<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading"></a></h2>
-<pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="cp">#include</span> <span class="cpf">&lt;iaudiosource.h&gt;</span>
-
-<span class="k">enum</span> <span class="n">ChannelMixMode</span>
+  <section id="enum-tag-startupprogresscomponent">
+<span id="doxid-namespace-tag-1a73a79aaa25bcd24d21d2a47683bc45f1"></span><span id="index-0"></span><h1>enum <a class="reference external" href="Tag::StartupProgressComponent">Tag::StartupProgressComponent</a><a class="headerlink" href="#enum-tag-startupprogresscomponent" title="Link to this heading"></a></h1>
+<pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="k">enum</span> <span class="n">StartupProgressComponent</span>
 <span class="p">{</span>
-    <a class="reference internal" href="#doxid-namespace-c-c-l-1a6ff395f7f9dc15f58e8a313d2cbd1938a777be7cedc6c49cea62182b922788422"><span class="std std-ref">kChannelMixModeSpatial</span></a><span></span><span class="p">,</span>
-    <a class="reference internal" href="#doxid-namespace-c-c-l-1a6ff395f7f9dc15f58e8a313d2cbd1938a0765515419d8d20c2a2826fec9ae38a6"><span class="std std-ref">kChannelMixModeSimple</span></a><span></span><span class="p">,</span>
+    <span class="doxyrest-code-target target" id="doxid-namespace-tag-1a73a79aaa25bcd24d21d2a47683bc45f1ad39e9e00d9c7c2953139c9d3313e4dc5"><span></span><span class="n">kPhaseTitle</span></span><span></span><span class="p">,</span>
 <span class="p">};</span></pre>
-</section>
-<section id="detailed-documentation">
-<span id="details-namespace-c-c-l-1a6ff395f7f9dc15f58e8a313d2cbd1938"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
-<section id="enum-values">
-<h3>Enum Values<a class="headerlink" href="#enum-values" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-c-c-l-1a6ff395f7f9dc15f58e8a313d2cbd1938a777be7cedc6c49cea62182b922788422"><span id="index-1"></span><span></span><span class="n">kChannelMixModeSpatial</span></pre>
-<p>default: spatial-locality-based blending between input/output channels</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-c-c-l-1a6ff395f7f9dc15f58e8a313d2cbd1938a0765515419d8d20c2a2826fec9ae38a6"><span id="index-2"></span><span></span><span class="n">kChannelMixModeSimple</span></pre>
-<p>drop excess input channels / silence excess output channels, no blending</p>
-</section>
-</section>
 </section>
 
 
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="enum_CCL_ByteOrder.html" class="btn btn-neutral float-left" title="enum CCL::ByteOrder" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="enum_CCL_DataFormat3D.html" class="btn btn-neutral float-right" title="enum CCL::DataFormat3D" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="enum_Tag_StandardFileInfoTags.html" class="btn btn-neutral float-left" title="enum Tag::StandardFileInfoTags" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="enum_Tag_StringListTags.html" class="btn btn-neutral float-right" title="enum Tag::StringListTags" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

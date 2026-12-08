@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::ClassFactory::ClassHashEntry &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -128,15 +129,15 @@
     <span class="c1">// fields</span>
 
     <a class="reference internal" href="../../corelibrary/reference/struct_Core_UIDBytes.html#doxid-struct-core-1-1-u-i-d-bytes"><span class="std std-ref">UIDBytes</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-class-factory-1-1-class-hash-entry-1a3241cf2718c035fe83ca3f5494461ce9"><span></span><span class="n">cid</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">ClassEntry</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-class-factory-1-1-class-hash-entry-1a4f9f18009db1dc307cae35e8f9c85abe"><span></span><span class="n">entry</span></span><span></span><span class="p">;</span>
+    <span class="n">ClassEntry</span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-class-factory-1-1-class-hash-entry-1a4f9f18009db1dc307cae35e8f9c85abe"><span></span><span class="n">entry</span></span><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-class-factory-1-1-class-hash-entry-1a3ba3482110028daa34da8774bce74d14"><span></span><span class="n">ClassHashEntry</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a58267aac189655034c41d5af20e85c79"><span class="std std-ref">UIDRef</span></a><span></span> <span class="n">cid</span> <span class="o">=</span> <span class="n">kNullUID</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">ClassEntry</span></a><span></span><span class="o">*</span> <span class="n">entry</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-class-factory-1-1-class-hash-entry-1a3ba3482110028daa34da8774bce74d14"><span></span><span class="n">ClassHashEntry</span></span><span></span> <span class="p">(</span>UIDRef<span></span> <span class="n">cid</span> <span class="o">=</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a544b5e759b10192ef7479f6230203357"><span class="std std-ref">kNullUID</span></a><span></span><span class="p">,</span> <span class="n">ClassEntry</span><span class="o">*</span> <span class="n">entry</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">);</span>
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-class-factory-1-1-class-hash-entry-1a25d89000066cffc55311f1ff37e01e03"><span></span><span class="k">operator</span> <span class="o">==</span></span><span></span> <span class="p">(</span><span class="k">const</span> <span class="n">ClassHashEntry</span><span class="o">&amp;</span> <span class="n">entry</span><span class="p">);</span>
+    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-class-factory-1-1-class-hash-entry-1a25d89000066cffc55311f1ff37e01e03"><span></span><span class="k">operator</span> <span class="o">==</span></span><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-class-factory-1-1-class-hash-entry-1a3ba3482110028daa34da8774bce74d14"><span class="std std-ref">ClassHashEntry</span></a><span></span><span class="o">&amp;</span> <span class="n">entry</span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -152,7 +153,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

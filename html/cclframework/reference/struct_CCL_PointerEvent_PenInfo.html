@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::PointerEvent::PenInfo &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -129,18 +130,18 @@
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1a347e19cfc0a97001a327e04b7bf97184"><span class="std std-ref">tiltX</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1afd75422e1fff5f9cff99aa3e7cdc2ec9"><span class="std std-ref">tiltY</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1a0d0569a6fc14951e5ee43c3a26273b72"><span class="std std-ref">twist</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1ac870e1249bab4a2a68cc4126761d24ef"><span class="std std-ref">pressure</span></a><span></span><span class="p">;</span>
+    <span class="kt">float</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1a347e19cfc0a97001a327e04b7bf97184"><span class="std std-ref">tiltX</span></a><span></span><span class="p">;</span>
+    <span class="kt">float</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1afd75422e1fff5f9cff99aa3e7cdc2ec9"><span class="std std-ref">tiltY</span></a><span></span><span class="p">;</span>
+    <span class="kt">float</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1a0d0569a6fc14951e5ee43c3a26273b72"><span class="std std-ref">twist</span></a><span></span><span class="p">;</span>
+    <span class="kt">float</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1ac870e1249bab4a2a68cc4126761d24ef"><span class="std std-ref">pressure</span></a><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
     <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1a19494b8ba041ad5792d3fc13f1219cc0"><span></span><span class="n">PenInfo</span></span><span></span> <span class="p">(</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">tiltX</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">tiltY</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">twist</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">pressure</span> <span class="o">=</span> <span class="mf">0.</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">f</span></a><span></span>
+        <span class="kt">float</span> <span class="n">tiltX</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+        <span class="kt">float</span> <span class="n">tiltY</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+        <span class="kt">float</span> <span class="n">twist</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+        <span class="kt">float</span> <span class="n">pressure</span> <span class="o">=</span> <span class="mf">0.f</span>
     <span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
@@ -148,13 +149,13 @@
 <span id="details-struct-c-c-l-1-1-pointer-event-1-1-pen-info"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
 <section id="fields">
 <h3>Fields<a class="headerlink" href="#fields" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1a347e19cfc0a97001a327e04b7bf97184"><span id="index-1"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">tiltX</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1a347e19cfc0a97001a327e04b7bf97184"><span id="index-1"></span><span></span><span class="kt">float</span> <span class="n">tiltX</span></pre>
 <p>tilt angle along the x-axis in degrees, positive values indicate a tilt to the right</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1afd75422e1fff5f9cff99aa3e7cdc2ec9"><span id="index-2"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">tiltY</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1afd75422e1fff5f9cff99aa3e7cdc2ec9"><span id="index-2"></span><span></span><span class="kt">float</span> <span class="n">tiltY</span></pre>
 <p>tilt angle along the y-axis in degrees, positive values indicate a tilt toward the user</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1a0d0569a6fc14951e5ee43c3a26273b72"><span id="index-3"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">twist</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1a0d0569a6fc14951e5ee43c3a26273b72"><span id="index-3"></span><span></span><span class="kt">float</span> <span class="n">twist</span></pre>
 <p>rotation / twist angle of the pen in degrees</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1ac870e1249bab4a2a68cc4126761d24ef"><span id="index-4"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">pressure</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info-1ac870e1249bab4a2a68cc4126761d24ef"><span id="index-4"></span><span></span><span class="kt">float</span> <span class="n">pressure</span></pre>
 <p>0..1</p>
 </section>
 </section>
@@ -172,7 +173,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

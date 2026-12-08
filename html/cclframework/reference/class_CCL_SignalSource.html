@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class CCL::SignalSource &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -163,11 +166,11 @@
     <span class="c1">// methods</span>
 
     <a class="reference internal" href="struct_CCL_ISubject.html#doxid-struct-c-c-l-1-1-i-subject"><span class="std std-ref">ISubject</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1a925bfb56371218ad19ece88904a7f826"><span></span><span class="n">getAtom</span></span><span></span> <span class="p">();</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1ad67f7625ee37d666c370b0f3ebaacbc8"><span></span><span class="n">signal</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a167ae7b101924ecea488409468b90a0b"><span class="std std-ref">MessageRef</span></a><span></span> <span class="n">msg</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1ac57f825eea5b19bc9fca3c67576a5d3b"><span></span><span class="n">deferSignal</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IMessage.html#doxid-struct-c-c-l-1-1-i-message"><span class="std std-ref">IMessage</span></a><span></span><span class="o">*</span> <span class="n">msg</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1a5961d85df991b3ca73a986669b6750e9"><span></span><span class="n">cancelSignals</span></span><span></span> <span class="p">();</span>
-    <span class="k">static</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1ab4ff480933dbd92ef9d1d0616a85f3ed"><span></span><span class="n">addObserver</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a01e3920f73f1308c50057f855453c62f"><span class="std std-ref">StringID</span></a><span></span> <span class="n">name</span><span class="p">,</span> <a class="reference internal" href="struct_CCL_IObserver.html#doxid-struct-c-c-l-1-1-i-observer"><span class="std std-ref">IObserver</span></a><span></span><span class="o">*</span> <span class="n">observer</span><span class="p">);</span>
-    <span class="k">static</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1a5ac9b52651ad0547831d671c7bc6af24"><span></span><span class="n">removeObserver</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a01e3920f73f1308c50057f855453c62f"><span class="std std-ref">StringID</span></a><span></span> <span class="n">name</span><span class="p">,</span> <a class="reference internal" href="struct_CCL_IObserver.html#doxid-struct-c-c-l-1-1-i-observer"><span class="std std-ref">IObserver</span></a><span></span><span class="o">*</span> <span class="n">observer</span><span class="p">);</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1ad67f7625ee37d666c370b0f3ebaacbc8"><span></span><span class="n">signal</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a167ae7b101924ecea488409468b90a0b"><span class="std std-ref">MessageRef</span></a><span></span> <span class="n">msg</span><span class="p">);</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1ac57f825eea5b19bc9fca3c67576a5d3b"><span></span><span class="n">deferSignal</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IMessage.html#doxid-struct-c-c-l-1-1-i-message"><span class="std std-ref">IMessage</span></a><span></span><span class="o">*</span> <span class="n">msg</span><span class="p">);</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1a5961d85df991b3ca73a986669b6750e9"><span></span><span class="n">cancelSignals</span></span><span></span> <span class="p">();</span>
+    <span class="k">static</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1ab4ff480933dbd92ef9d1d0616a85f3ed"><span></span><span class="n">addObserver</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a01e3920f73f1308c50057f855453c62f"><span class="std std-ref">StringID</span></a><span></span> <span class="n">name</span><span class="p">,</span> <a class="reference internal" href="struct_CCL_IObserver.html#doxid-struct-c-c-l-1-1-i-observer"><span class="std std-ref">IObserver</span></a><span></span><span class="o">*</span> <span class="n">observer</span><span class="p">);</span>
+    <span class="k">static</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-signal-source-1a5ac9b52651ad0547831d671c7bc6af24"><span></span><span class="n">removeObserver</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a01e3920f73f1308c50057f855453c62f"><span class="std std-ref">StringID</span></a><span></span> <span class="n">name</span><span class="p">,</span> <a class="reference internal" href="struct_CCL_IObserver.html#doxid-struct-c-c-l-1-1-i-observer"><span class="std std-ref">IObserver</span></a><span></span><span class="o">*</span> <span class="n">observer</span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -183,7 +186,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct Core::AudioMeterData &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -136,15 +137,15 @@
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-struct-core-1-1-audio-meter-data-1add2ee32c99b8548d38bc7123cc7538f9"><span class="std std-ref">byteSize</span></a><span></span> <span class="o">=</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">sizeof</span></a><span></span><span class="p">(</span><span class="n">AudioMeterData</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-audio-meter-data-1a833642af16b83f234a41e9038ac89aaf"><span></span><span class="n">numChannels</span></span><span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">float</span></a><span></span><span class="o">*</span> <a class="reference internal" href="#doxid-struct-core-1-1-audio-meter-data-1a256a2a6af0861f34790dd3f78205e988"><span class="std std-ref">peakLevels</span></a><span></span> <span class="o">=</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">nullptr</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">float</span></a><span></span><span class="o">*</span> <a class="reference internal" href="#doxid-struct-core-1-1-audio-meter-data-1a062355223d79015bc2eecd9fe2c828aa"><span class="std std-ref">rmsLevels</span></a><span></span> <span class="o">=</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">nullptr</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="#doxid-struct-core-1-1-audio-meter-data-1add2ee32c99b8548d38bc7123cc7538f9"><span class="std std-ref">byteSize</span></a><span></span> <span class="o">=</span> <span class="k">sizeof</span><span class="p">(</span><a class="reference internal" href="#doxid-struct-core-1-1-audio-meter-data-1ab5016d1f974d36a6175230832c10d432"><span class="std std-ref">AudioMeterData</span></a><span></span><span class="p">);</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-audio-meter-data-1a833642af16b83f234a41e9038ac89aaf"><span></span><span class="n">numChannels</span></span><span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="kt">float</span><span class="o">*</span> <a class="reference internal" href="#doxid-struct-core-1-1-audio-meter-data-1a256a2a6af0861f34790dd3f78205e988"><span class="std std-ref">peakLevels</span></a><span></span> <span class="o">=</span> <span class="k">nullptr</span><span class="p">;</span>
+    <span class="kt">float</span><span class="o">*</span> <a class="reference internal" href="#doxid-struct-core-1-1-audio-meter-data-1a062355223d79015bc2eecd9fe2c828aa"><span class="std std-ref">rmsLevels</span></a><span></span> <span class="o">=</span> <span class="k">nullptr</span><span class="p">;</span>
     <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1134b580f8da4de94ca6b1de4d37975e"><span class="std std-ref">uint32</span></a><span></span> <a class="reference internal" href="#doxid-struct-core-1-1-audio-meter-data-1a2063e3e8625d48807be848a2925e1830"><span class="std std-ref">clipState</span></a><span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-audio-meter-data-1ab5016d1f974d36a6175230832c10d432"><span></span><span class="n">AudioMeterData</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numChannels</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-audio-meter-data-1ab5016d1f974d36a6175230832c10d432"><span></span><span class="n">AudioMeterData</span></span><span></span><span class="p">(</span><span class="kt">int</span> <span class="n">numChannels</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
 <span class="p">};</span>
 
 <span class="c1">// direct descendants</span>
@@ -157,11 +158,11 @@
 <p>Per-channel VU meter snapshot: peak/RMS levels (linear) and a clip bit field.</p>
 <section id="fields">
 <h3>Fields<a class="headerlink" href="#fields" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1add2ee32c99b8548d38bc7123cc7538f9"><span id="index-1"></span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">byteSize</span> <span class="o">=</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">sizeof</span></a><span></span><span class="p">(</span><span class="n">AudioMeterData</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1add2ee32c99b8548d38bc7123cc7538f9"><span id="index-1"></span><span></span><span class="kt">int</span> <span class="n">byteSize</span> <span class="o">=</span> <span class="k">sizeof</span><span class="p">(</span><a class="reference internal" href="#doxid-struct-core-1-1-audio-meter-data-1ab5016d1f974d36a6175230832c10d432"><span class="std std-ref">AudioMeterData</span></a><span></span><span class="p">)</span></pre>
 <p>size of this struct in bytes</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1a256a2a6af0861f34790dd3f78205e988"><span id="index-2"></span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">float</span></a><span></span><span class="o">*</span> <span class="n">peakLevels</span> <span class="o">=</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">nullptr</span></a></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1a256a2a6af0861f34790dd3f78205e988"><span id="index-2"></span><span></span><span class="kt">float</span><span class="o">*</span> <span class="n">peakLevels</span> <span class="o">=</span> <span class="k">nullptr</span></pre>
 <p>linear, one entry per channel</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1a062355223d79015bc2eecd9fe2c828aa"><span id="index-3"></span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">float</span></a><span></span><span class="o">*</span> <span class="n">rmsLevels</span> <span class="o">=</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">nullptr</span></a></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1a062355223d79015bc2eecd9fe2c828aa"><span id="index-3"></span><span></span><span class="kt">float</span><span class="o">*</span> <span class="n">rmsLevels</span> <span class="o">=</span> <span class="k">nullptr</span></pre>
 <p>linear, one entry per channel</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1a2063e3e8625d48807be848a2925e1830"><span id="index-4"></span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1134b580f8da4de94ca6b1de4d37975e"><span class="std std-ref">uint32</span></a><span></span> <span class="n">clipState</span> <span class="o">=</span> <span class="mi">0</span></pre>
 <p>bit field, one bit per channel (max. 32 channels)</p>
@@ -181,7 +182,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

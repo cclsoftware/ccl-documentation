@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::FileInfo &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -129,8 +130,8 @@
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-file-info-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span class="std std-ref">flags</span></a><span></span><span class="p">;</span>
-    <span class="n">int64</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-file-info-1a0a536189eb69ea0d8c554509f330fab7"><span class="std std-ref">fileSize</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-file-info-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span class="std std-ref">flags</span></a><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-file-info-1a0a536189eb69ea0d8c554509f330fab7"><span class="std std-ref">fileSize</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a0b0256376cc9e07f77f8795acc5b94a8"><span class="std std-ref">FileTime</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-file-info-1ae6940995e64222a068d68ff2003dc4c7"><span class="std std-ref">createTime</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a0b0256376cc9e07f77f8795acc5b94a8"><span class="std std-ref">FileTime</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-file-info-1a8a9dfc842d621493fd6454fc956b2c85"><span class="std std-ref">modifiedTime</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a0b0256376cc9e07f77f8795acc5b94a8"><span class="std std-ref">FileTime</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-file-info-1a5d6133362ce6354f118175ae2690d44e"><span class="std std-ref">accessTime</span></a><span></span><span class="p">;</span>
@@ -139,12 +140,11 @@
 <section id="detailed-documentation">
 <span id="details-struct-c-c-l-1-1-file-info"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
 <p>Basic file information.</p>
-<p>&lt;&gt;</p>
 <section id="fields">
 <h3>Fields<a class="headerlink" href="#fields" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-file-info-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span id="index-1"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">flags</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-file-info-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span id="index-1"></span><span></span><span class="kt">int</span> <span class="n">flags</span></pre>
 <p>file flags (defined by file system)</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-file-info-1a0a536189eb69ea0d8c554509f330fab7"><span id="index-2"></span><span></span><span class="n">int64</span> <span class="n">fileSize</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-file-info-1a0a536189eb69ea0d8c554509f330fab7"><span id="index-2"></span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="n">fileSize</span></pre>
 <p>file size</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-file-info-1ae6940995e64222a068d68ff2003dc4c7"><span id="index-3"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a0b0256376cc9e07f77f8795acc5b94a8"><span class="std std-ref">FileTime</span></a><span></span> <span class="n">createTime</span></pre>
 <p>time of creation of file (local time)</p>
@@ -168,7 +168,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

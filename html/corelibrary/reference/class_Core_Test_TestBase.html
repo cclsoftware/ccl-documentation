@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class Core::Test::TestBase &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -136,10 +137,10 @@
     <span class="c1">// methods</span>
 
     <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-test-1-1-test-base-1acbea4c315198e69750d71b210bb6da3c"><span></span><span class="n">getName</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-test-1-1-test-base-1a0bdbc5843679483e8a8830e3b334fad3"><span></span><span class="n">run</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Test_ITestContext.html#doxid-struct-core-1-1-test-1-1-i-test-context"><span class="std std-ref">ITestContext</span></a><span></span><span class="o">&amp;</span> <span class="n">testContext</span><span class="p">);</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-test-1-1-test-base-1a5f8b5721d4762f5ef486f4af04dbf3a4"><span></span><span class="n">testBody</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Test_ITestContext.html#doxid-struct-core-1-1-test-1-1-i-test-context"><span class="std std-ref">ITestContext</span></a><span></span><span class="o">&amp;</span> <span class="n">context</span><span class="p">);</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-test-1-1-test-base-1ae6d7a569d894fc64e5a42ded78afd7cb"><span></span><span class="n">setUp</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Test_ITestContext.html#doxid-struct-core-1-1-test-1-1-i-test-context"><span class="std std-ref">ITestContext</span></a><span></span><span class="o">&amp;</span> <span class="n">context</span><span class="p">);</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-test-1-1-test-base-1ad7dadd599330aa9d9b7321f6df897baa"><span></span><span class="n">tearDown</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Test_ITestContext.html#doxid-struct-core-1-1-test-1-1-i-test-context"><span class="std std-ref">ITestContext</span></a><span></span><span class="o">&amp;</span> <span class="n">context</span><span class="p">);</span>
+    <span class="k">virtual</span> <span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-test-1-1-test-base-1a0bdbc5843679483e8a8830e3b334fad3"><span></span><span class="n">run</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Test_ITestContext.html#doxid-struct-core-1-1-test-1-1-i-test-context"><span class="std std-ref">ITestContext</span></a><span></span><span class="o">&amp;</span> <span class="n">testContext</span><span class="p">);</span>
+    <span class="k">virtual</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-test-1-1-test-base-1a5f8b5721d4762f5ef486f4af04dbf3a4"><span></span><span class="n">testBody</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Test_ITestContext.html#doxid-struct-core-1-1-test-1-1-i-test-context"><span class="std std-ref">ITestContext</span></a><span></span><span class="o">&amp;</span> <span class="n">context</span><span class="p">);</span>
+    <span class="k">virtual</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-test-1-1-test-base-1ae6d7a569d894fc64e5a42ded78afd7cb"><span></span><span class="n">setUp</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Test_ITestContext.html#doxid-struct-core-1-1-test-1-1-i-test-context"><span class="std std-ref">ITestContext</span></a><span></span><span class="o">&amp;</span> <span class="n">context</span><span class="p">);</span>
+    <span class="k">virtual</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-test-1-1-test-base-1ad7dadd599330aa9d9b7321f6df897baa"><span></span><span class="n">tearDown</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Test_ITestContext.html#doxid-struct-core-1-1-test-1-1-i-test-context"><span class="std std-ref">ITestContext</span></a><span></span><span class="o">&amp;</span> <span class="n">context</span><span class="p">);</span>
 <span class="p">};</span>
 
 <span class="c1">// direct descendants</span>
@@ -176,7 +177,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

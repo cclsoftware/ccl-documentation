@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::GestureEvent &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -120,9 +121,7 @@
 <span id="doxid-struct-c-c-l-1-1-gesture-event"></span><span id="index-0"></span><h1>struct CCL::GestureEvent<a class="headerlink" href="#struct-ccl-gestureevent" title="Link to this heading"></a></h1>
 <div class="toctree-wrapper compound">
 </div>
-<section id="overview">
-<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading"></a></h2>
-<p>Gesture Event. <a class="reference internal" href="#details-struct-c-c-l-1-1-gesture-event"><span class="std std-ref">More…</span></a></p>
+<p>Gesture Event.</p>
 <pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="cp">#include</span> <span class="cpf">&lt;guievent.h&gt;</span>
 
 <span class="k">struct</span> <span class="nl">GestureEvent</span><span class="p">:</span> <span class="k">public</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event"><span class="std std-ref">CCL::GUIEvent</span></a><span></span>
@@ -134,39 +133,39 @@
 
     <span class="c1">// fields</span>
 
-    <span class="n">Point</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1ac5067f30c15a95aad0acbe4a9f8dc222"><span></span><span class="n">where</span></span><span></span><span class="p">;</span>
-    <span class="n">PointF</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a314096c90404eb34f4a842c3e54fa7ef"><span></span><span class="n">whereF</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1af56d1f7d6602e3daacbdc45f20f38db7"><span></span><span class="n">amountX</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a17e40ac3608222fd1b847a1395b90b39"><span></span><span class="n">amountY</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span class="std std-ref">Point</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1ac5067f30c15a95aad0acbe4a9f8dc222"><span></span><span class="n">where</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1abd5124ed2fd2940f3e41b54902898207"><span class="std std-ref">PointF</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a314096c90404eb34f4a842c3e54fa7ef"><span></span><span class="n">whereF</span></span><span></span><span class="p">;</span>
+    <span class="kt">float</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1af56d1f7d6602e3daacbdc45f20f38db7"><span></span><span class="n">amountX</span></span><span></span><span class="p">;</span>
+    <span class="kt">float</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a17e40ac3608222fd1b847a1395b90b39"><span></span><span class="n">amountY</span></span><span></span><span class="p">;</span>
     <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1ad1ed518a41e322c9aa88d498e56e7134"><span></span><span class="n">keys</span></span><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
     <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1ac109a9025340386bbd7a8acbf4c999ed"><span></span><span class="n">GestureEvent</span></span><span></span> <span class="p">(</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_GestureEvent_EventType.html#doxid-struct-c-c-l-1-1-gesture-event-1a2628ea8d12e8b2563c32f05dc7fff6faabc222da733c42fcce52252bf3d23ee20"><span class="std std-ref">kBegin</span></a><span></span><span class="p">,</span>
-        <span class="k">const</span> <span class="n">Point</span><span class="o">&amp;</span> <span class="n">where</span> <span class="o">=</span> <span class="n">Point</span> <span class="p">(),</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">amount</span> <span class="o">=</span> <span class="mf">1.</span><span class="p">,</span>
+        <span class="kt">int</span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_GestureEvent_EventType.html#doxid-struct-c-c-l-1-1-gesture-event-1a2628ea8d12e8b2563c32f05dc7fff6faabc222da733c42fcce52252bf3d23ee20"><span class="std std-ref">kBegin</span></a><span></span><span class="p">,</span>
+        <span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span class="std std-ref">Point</span></a><span></span><span class="o">&amp;</span> <span class="n">where</span> <span class="o">=</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span class="std std-ref">Point</span></a><span></span> <span class="p">(),</span>
+        <span class="kt">float</span> <span class="n">amount</span> <span class="o">=</span> <span class="mf">1.</span><span class="p">,</span>
         <span class="k">const</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span><span class="o">&amp;</span> <span class="n">keys</span> <span class="o">=</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span> <span class="p">()</span>
     <span class="p">);</span>
 
     <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a03db3f1a0dd2f0dc64cd567a403b444f"><span></span><span class="n">GestureEvent</span></span><span></span> <span class="p">(</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">eventType</span><span class="p">,</span>
-        <span class="k">const</span> <span class="n">PointF</span><span class="o">&amp;</span> <span class="n">whereF</span><span class="p">,</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">amount</span> <span class="o">=</span> <span class="mf">1.</span><span class="p">,</span>
+        <span class="kt">int</span> <span class="n">eventType</span><span class="p">,</span>
+        <span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1abd5124ed2fd2940f3e41b54902898207"><span class="std std-ref">PointF</span></a><span></span><span class="o">&amp;</span> <span class="n">whereF</span><span class="p">,</span>
+        <span class="kt">float</span> <span class="n">amount</span> <span class="o">=</span> <span class="mf">1.</span><span class="p">,</span>
         <span class="k">const</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span><span class="o">&amp;</span> <span class="n">keys</span> <span class="o">=</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span> <span class="p">()</span>
     <span class="p">);</span>
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1ad332f75a3b947cd7df5f1a4857b431f0"><span></span><span class="n">getType</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1ac60d40c35abc35a4be2f71d88cdad4d4"><span></span><span class="n">getState</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1ad332f75a3b947cd7df5f1a4857b431f0"><span></span><span class="n">getType</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1ac60d40c35abc35a4be2f71d88cdad4d4"><span></span><span class="n">getState</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
     <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1abd54544ef1710ee4b67cfb021d73446c"><span></span><span class="n">isVertical</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
     <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a21b9cefd33ae22e4c2070ad441bdd30b"><span></span><span class="n">isHorizontal</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a6998825ba63a021ce8e2fa67418ae22d"><span></span><span class="n">setPosition</span></span><span></span> <span class="p">(</span><span class="n">PointRef</span> <span class="n">p</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a974e0486cb10350245dabb652348ab2c"><span></span><span class="n">setPosition</span></span><span></span> <span class="p">(</span><span class="n">PointFRef</span> <span class="n">p</span><span class="p">);</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a6998825ba63a021ce8e2fa67418ae22d"><span></span><span class="n">setPosition</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a2444794f6e232d797295d20756357fff"><span class="std std-ref">PointRef</span></a><span></span> <span class="n">p</span><span class="p">);</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-gesture-event-1a974e0486cb10350245dabb652348ab2c"><span></span><span class="n">setPosition</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0b3844505e0e7f3aec1a879c83865e4f"><span class="std std-ref">PointFRef</span></a><span></span> <span class="n">p</span><span class="p">);</span>
 <span class="p">};</span></pre>
 <section id="inherited-members">
-<h3>Inherited Members<a class="headerlink" href="#inherited-members" title="Link to this heading"></a></h3>
+<h2>Inherited Members<a class="headerlink" href="#inherited-members" title="Link to this heading"></a></h2>
 <pre class="highlight doxyrest-overview-inherited-code-block literal-block"><span></span><span class="k">public</span><span class="o">:</span>
     <span class="c1">// enums</span>
 
@@ -174,9 +173,9 @@
 
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
+    <span class="kt">double</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
 
     <span class="c1">// methods</span>
 
@@ -184,12 +183,6 @@
     <span class="k">const</span> <span class="n">Event</span><span class="o">*</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af763fa5d6f9e68893c1219d309e4ddee"><span class="std std-ref">as</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
 
     <span class="k">const</span> <a class="reference internal" href="struct_CCL_PointerEvent.html#doxid-struct-c-c-l-1-1-pointer-event"><span class="std std-ref">PointerEvent</span></a><span></span><span class="o">*</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1afaf6ffe37618abedca5113d85b71b16c"><span class="std std-ref">as</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span></pre>
-</section>
-</section>
-<section id="detailed-documentation">
-<span id="details-struct-c-c-l-1-1-gesture-event"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
-<p>Gesture Event.</p>
-<p>&lt;&gt;</p>
 </section>
 </section>
 
@@ -205,7 +198,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

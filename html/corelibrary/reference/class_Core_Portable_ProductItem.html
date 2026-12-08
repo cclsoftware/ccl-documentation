@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class Core::Portable::ProductItem &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -135,7 +136,7 @@
 <span class="k">public</span><span class="o">:</span>
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">Name</span></a><span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">typedef</span></a><span></span> <a class="reference internal" href="class_Core_FixedSizeVector.html#doxid-class-core-1-1-fixed-size-vector"><span class="std std-ref">FixedSizeVector</span></a><span></span><span class="o">&lt;</span><a class="reference internal" href="struct_Core_UIDBytes.html#doxid-struct-core-1-1-u-i-d-bytes"><span class="std std-ref">UIDBytes</span></a><span></span><span class="p">,</span> <span class="mi">1</span><span class="o">&gt;</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-portable-1-1-product-item-1a92c56e1b2fe20c861601aa95a864dd2e"><span></span><span class="n">ClassIDVector</span></span><span></span><span class="p">;</span>
+    <span class="n">Name</span> <span class="k">typedef</span> <a class="reference internal" href="class_Core_FixedSizeVector.html#doxid-class-core-1-1-fixed-size-vector"><span class="std std-ref">FixedSizeVector</span></a><span></span><span class="o">&lt;</span><a class="reference internal" href="struct_Core_UIDBytes.html#doxid-struct-core-1-1-u-i-d-bytes"><span class="std std-ref">UIDBytes</span></a><span></span><span class="p">,</span> <span class="mi">1</span><span class="o">&gt;</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-portable-1-1-product-item-1a92c56e1b2fe20c861601aa95a864dd2e"><span></span><span class="n">ClassIDVector</span></span><span></span><span class="p">;</span>
      <span class="doxyrest-code-target target" id="doxid-class-core-1-1-portable-1-1-product-item-1ab74e6bf80237ddc4109968cedc58c151"><span></span><span class="n">name</span></span><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
@@ -144,8 +145,8 @@
 
     <span class="c1">// methods</span>
 
-    <span class="doxyrest-code-target target" id="doxid-class-core-1-1-portable-1-1-product-item-1a914f31a5ebf9c6a8b8b2703b85c6b355"><span></span><span class="n">PROPERTY_CSTRING_BUFFER</span></span><span></span><span class="p">(</span><span class="mi">64</span><span class="p">,</span> <span class="n">id</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">ID</span></a><span></span><span class="p">);</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-portable-1-1-product-item-1af21b33dac6ecce7172f96a2ee833bd1f"><span></span><span class="n">addClassID</span></span><span></span><span class="p">(</span>UIDRef<span></span> <span class="n">cid</span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-class-core-1-1-portable-1-1-product-item-1a914f31a5ebf9c6a8b8b2703b85c6b355"><span></span><span class="n">PROPERTY_CSTRING_BUFFER</span></span><span></span><span class="p">(</span><span class="mi">64</span><span class="p">,</span> <span class="n">id</span><span class="p">,</span> <span class="n">ID</span><span class="p">);</span>
+    <span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-portable-1-1-product-item-1af21b33dac6ecce7172f96a2ee833bd1f"><span></span><span class="n">addClassID</span></span><span></span><span class="p">(</span>UIDRef<span></span> <span class="n">cid</span><span class="p">);</span>
     <span class="k">const</span> <a class="reference internal" href="#doxid-class-core-1-1-portable-1-1-product-item-1a92c56e1b2fe20c861601aa95a864dd2e"><span class="std std-ref">ClassIDVector</span></a><span></span><span class="o">&amp;</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-portable-1-1-product-item-1a14899a7f17cff05be99eee591d629ab4"><span></span><span class="n">getClassIDs</span></span><span></span><span class="p">();</span>
 <span class="p">};</span></pre>
 </section>
@@ -162,7 +163,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

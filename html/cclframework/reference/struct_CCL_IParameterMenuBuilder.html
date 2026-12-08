@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::IParameterMenuBuilder &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -129,7 +130,7 @@
 <span class="p">{</span>
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-parameter-menu-builder-1a71d32d5094736dd4ab8e791691f16805"><span class="std std-ref">construct</span></a><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">param</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-parameter-menu-builder-1a71d32d5094736dd4ab8e791691f16805"><span class="std std-ref">construct</span></a><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">param</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
     <span class="k">virtual</span> <a class="reference internal" href="struct_CCL_IMenu.html#doxid-struct-c-c-l-1-1-i-menu"><span class="std std-ref">IMenu</span></a><span></span><span class="o">*</span>CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-parameter-menu-builder-1ac4ec68e8fe8355ead8d9e298ae3c0bc2"><span class="std std-ref">buildIMenu</span></a><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IMenu.html#doxid-struct-c-c-l-1-1-i-menu"><span class="std std-ref">IMenu</span></a><span></span><span class="o">*</span> <span class="n">menu</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 
     <span class="k">virtual</span> <a class="reference internal" href="struct_CCL_IMenuItem.html#doxid-struct-c-c-l-1-1-i-menu-item"><span class="std std-ref">IMenuItem</span></a><span></span><span class="o">*</span>CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-parameter-menu-builder-1a3e0d48bf084b967abb0550a5c0c46d83"><span class="std std-ref">addSubMenu</span></a><span></span> <span class="p">(</span>
@@ -143,7 +144,7 @@
     <span class="k">virtual</span> <a class="reference internal" href="struct_CCL_IMenuItem.html#doxid-struct-c-c-l-1-1-i-menu-item"><span class="std std-ref">IMenuItem</span></a><span></span><span class="o">*</span>CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-parameter-menu-builder-1ae365782151951972ac4c0edc191265ec"><span class="std std-ref">addValueItem</span></a><span></span> <span class="p">(</span>
         <a class="reference internal" href="struct_CCL_IMenu.html#doxid-struct-c-c-l-1-1-i-menu"><span class="std std-ref">IMenu</span></a><span></span><span class="o">&amp;</span> <span class="n">menu</span><span class="p">,</span>
         <a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">&amp;</span> <span class="n">param</span><span class="p">,</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">value</span>
+        <span class="kt">int</span> <span class="n">value</span>
     <span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 <span class="p">};</span></pre>
 <section id="inherited-members">
@@ -151,9 +152,9 @@
 <pre class="highlight doxyrest-overview-inherited-code-block literal-block"><span></span><span class="k">public</span><span class="o">:</span>
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1a52b0b286e2edc4b84619cab377775332"><span class="std std-ref">queryInterface</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a58267aac189655034c41d5af20e85c79"><span class="std std-ref">UIDRef</span></a><span></span> <span class="n">iid</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">**</span> <span class="n">ptr</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">unsigned</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa13c59009a778d3f8cd5c5feb7d95c1d"><span class="std std-ref">retain</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">unsigned</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa71da12f0f00e99a88184441212183df"><span class="std std-ref">release</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1a52b0b286e2edc4b84619cab377775332"><span class="std std-ref">queryInterface</span></a><span></span> <span class="p">(</span>UIDRef<span></span> <span class="n">iid</span><span class="p">,</span> <span class="kt">void</span><span class="o">**</span> <span class="n">ptr</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">unsigned</span> <span class="kt">int</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa13c59009a778d3f8cd5c5feb7d95c1d"><span class="std std-ref">retain</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">unsigned</span> <span class="kt">int</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa71da12f0f00e99a88184441212183df"><span class="std std-ref">release</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
 </section>
 </section>
 <section id="detailed-documentation">
@@ -161,7 +162,7 @@
 <p>Framework-side interface providing methods to build a customized parameter menu.</p>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-parameter-menu-builder-1a71d32d5094736dd4ab8e791691f16805"><span id="index-1"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <span class="n">construct</span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">param</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-parameter-menu-builder-1a71d32d5094736dd4ab8e791691f16805"><span id="index-1"></span><span></span><span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <span class="n">construct</span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">param</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span></pre>
 <p>Initialize builder, required when created via ccl_new&lt;&gt;.</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-parameter-menu-builder-1ac4ec68e8fe8355ead8d9e298ae3c0bc2"><span id="index-2"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="struct_CCL_IMenu.html#doxid-struct-c-c-l-1-1-i-menu"><span class="std std-ref">IMenu</span></a><span></span><span class="o">*</span>CCL_API<span></span> <span class="n">buildIMenu</span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IMenu.html#doxid-struct-c-c-l-1-1-i-menu"><span class="std std-ref">IMenu</span></a><span></span><span class="o">*</span> <span class="n">menu</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span></pre>
 <p>Create parameter menu.</p>
@@ -177,7 +178,7 @@
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-parameter-menu-builder-1ae365782151951972ac4c0edc191265ec"><span id="index-5"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="struct_CCL_IMenuItem.html#doxid-struct-c-c-l-1-1-i-menu-item"><span class="std std-ref">IMenuItem</span></a><span></span><span class="o">*</span>CCL_API<span></span> <span class="n">addValueItem</span> <span class="p">(</span>
     <a class="reference internal" href="struct_CCL_IMenu.html#doxid-struct-c-c-l-1-1-i-menu"><span class="std std-ref">IMenu</span></a><span></span><span class="o">&amp;</span> <span class="n">menu</span><span class="p">,</span>
     <a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">&amp;</span> <span class="n">param</span><span class="p">,</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">value</span>
+    <span class="kt">int</span> <span class="n">value</span>
 <span class="p">)</span> <span class="o">=</span> <span class="mi">0</span></pre>
 <p>Add item representing the given parameter value.</p>
 </section>
@@ -196,7 +197,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

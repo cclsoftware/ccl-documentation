@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class Core::Text::UTF16CodepointIterator &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -138,15 +139,15 @@
 <span class="k">public</span><span class="o">:</span>
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a77880ca9e10e656f7d604e3a2e11609c"><span></span><span class="n">UTF16CodepointIterator</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1ae28fd978239d1b874239a7573f522d"><span class="std std-ref">UStringPtr</span></a><span></span> <span class="n">text</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">length</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">position</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a77880ca9e10e656f7d604e3a2e11609c"><span></span><span class="n">UTF16CodepointIterator</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1ae28fd978239d1b874239a7573f522d"><span class="std std-ref">UStringPtr</span></a><span></span> <span class="n">text</span><span class="p">,</span> <span class="kt">int</span> <span class="n">length</span><span class="p">,</span> <span class="kt">int</span> <span class="n">position</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a5f00d4dc3e7866d193ce926f35542801"><span></span><span class="n">getLength</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a6c9c9aa34f1ae28cd7a4f150e2df8201"><span></span><span class="n">getPosition</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a77caa29dcdc97b5f6a83db6b0ee38a51"><span></span><span class="n">setPosition</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">newPosition</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a98ea3b074965cad61c303d5000dcb997"><span></span><span class="n">isStart</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1ad432828bdefcb0fd7791f5f9cd7e95a2"><span></span><span class="n">isEnd</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a5f00d4dc3e7866d193ce926f35542801"><span></span><span class="n">getLength</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a6c9c9aa34f1ae28cd7a4f150e2df8201"><span></span><span class="n">getPosition</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a77caa29dcdc97b5f6a83db6b0ee38a51"><span></span><span class="n">setPosition</span></span><span></span><span class="p">(</span><span class="kt">int</span> <span class="n">newPosition</span><span class="p">);</span>
+    <span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a98ea3b074965cad61c303d5000dcb997"><span></span><span class="n">isStart</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1ad432828bdefcb0fd7791f5f9cd7e95a2"><span></span><span class="n">isEnd</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
     <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a41811a3d77b82e24133899df29d0d16d"><span class="std std-ref">uchar32</span></a><span></span> <a class="reference internal" href="#doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1af4c4629ed3dc54c57b5bb21d98adc58d"><span class="std std-ref">peekNext</span></a><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
     <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a41811a3d77b82e24133899df29d0d16d"><span class="std std-ref">uchar32</span></a><span></span> <a class="reference internal" href="#doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1acd27d8fb3467935e4210c68d0ecad0b4"><span class="std std-ref">peekPrevious</span></a><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
     <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a41811a3d77b82e24133899df29d0d16d"><span class="std std-ref">uchar32</span></a><span></span> <a class="reference internal" href="#doxid-class-core-1-1-text-1-1-u-t-f16-codepoint-iterator-1a938f3172e69b22cfac4a3d8a52b5b07b"><span class="std std-ref">next</span></a><span></span><span class="p">();</span>
@@ -183,7 +184,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

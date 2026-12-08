@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>template class CCL::ItemViewObserver &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -131,12 +132,12 @@
     <span class="c1">// methods</span>
 
     <a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a4802cb992b9b5a6831f42b88ad298d4e"><span></span><span class="n">getItemView</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <span class="k">const</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">auto</span></a><span></span><span class="o">&amp;</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a0fb5c2cebcf47fb788bde9e0a6019c1e"><span></span><span class="n">getItemViews</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="k">const</span> <span class="k">auto</span><span class="o">&amp;</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a0fb5c2cebcf47fb788bde9e0a6019c1e"><span></span><span class="n">getItemViews</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
     <a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1adcafcbd3195d86018c70b4b0f6b42878"><span></span><span class="n">getItemViewByName</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">name</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a0b43b8862a9963ccaac6658e24a1fe3e"><span></span><span class="n">makeFirst</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="n">itemView</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a3213b338b86c03fdbebb1e6feae3105f"><span></span><span class="n">makeLast</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="n">itemView</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> CCL_API<span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a64a338eb58918c8d421ead3fd6bdc99b"><span></span><span class="n">viewAttached</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="n">itemView</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> CCL_API<span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a4e84067d1c6e524d9c3d7b5b754a9ac9"><span></span><span class="n">viewDetached</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="n">itemView</span><span class="p">);</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a0b43b8862a9963ccaac6658e24a1fe3e"><span></span><span class="n">makeFirst</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="n">itemView</span><span class="p">);</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a3213b338b86c03fdbebb1e6feae3105f"><span></span><span class="n">makeLast</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="n">itemView</span><span class="p">);</span>
+    <span class="kt">void</span> CCL_API<span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a64a338eb58918c8d421ead3fd6bdc99b"><span></span><span class="n">viewAttached</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="n">itemView</span><span class="p">);</span>
+    <span class="kt">void</span> CCL_API<span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-item-view-observer-1a4e84067d1c6e524d9c3d7b5b754a9ac9"><span></span><span class="n">viewDetached</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IItemView.html#doxid-struct-c-c-l-1-1-i-item-view"><span class="std std-ref">IItemView</span></a><span></span><span class="o">*</span> <span class="n">itemView</span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -152,7 +153,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

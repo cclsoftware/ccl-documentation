@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::FocusEvent &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -133,11 +134,11 @@
 
     <span class="c1">// fields</span>
 
-    <span class="n">tbool</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-focus-event-1a256451c195b7eba0064a1cb3d981209c"><span class="std std-ref">directed</span></a><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-focus-event-1a256451c195b7eba0064a1cb3d981209c"><span class="std std-ref">directed</span></a><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-focus-event-1abffc263d78f4e0658e08a859dd835a45"><span></span><span class="n">FocusEvent</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_FocusEvent_EventType.html#doxid-struct-c-c-l-1-1-focus-event-1a2628ea8d12e8b2563c32f05dc7fff6faaa01f936107dff13d728fa9b619c25f38"><span class="std std-ref">kSetFocus</span></a><span></span><span class="p">,</span> <span class="n">tbool</span> <span class="n">directed</span> <span class="o">=</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">true</span></a><span></span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-focus-event-1abffc263d78f4e0658e08a859dd835a45"><span></span><span class="n">FocusEvent</span></span><span></span> <span class="p">(</span><span class="kt">int</span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_FocusEvent_EventType.html#doxid-struct-c-c-l-1-1-focus-event-1a2628ea8d12e8b2563c32f05dc7fff6faaa01f936107dff13d728fa9b619c25f38"><span class="std std-ref">kSetFocus</span></a><span></span><span class="p">,</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <span class="n">directed</span> <span class="o">=</span> <span class="nb">true</span><span class="p">);</span>
 <span class="p">};</span></pre>
 <section id="inherited-members">
 <h3>Inherited Members<a class="headerlink" href="#inherited-members" title="Link to this heading"></a></h3>
@@ -148,9 +149,9 @@
 
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
+    <span class="kt">double</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
 
     <span class="c1">// methods</span>
 
@@ -163,10 +164,9 @@
 <section id="detailed-documentation">
 <span id="details-struct-c-c-l-1-1-focus-event"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
 <p>Focus Event.</p>
-<p>&lt;&gt;</p>
 <section id="fields">
 <h3>Fields<a class="headerlink" href="#fields" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-focus-event-1a256451c195b7eba0064a1cb3d981209c"><span id="index-1"></span><span></span><span class="n">tbool</span> <span class="n">directed</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-focus-event-1a256451c195b7eba0064a1cb3d981209c"><span id="index-1"></span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <span class="n">directed</span></pre>
 <p>caused by a directed user action (mouse click in view, keypress), opposed to window (de)activation</p>
 </section>
 </section>
@@ -184,7 +184,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

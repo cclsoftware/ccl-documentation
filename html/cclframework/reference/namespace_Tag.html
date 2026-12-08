@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace Tag &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -23,7 +23,7 @@
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
-    <link rel="next" title="enum Tag::BreadcrumbTags" href="enum_Tag_BreadcrumbTags.html" />
+    <link rel="next" title="enum Tag::AudioDeviceSetupTags" href="enum_Tag_AudioDeviceSetupTags.html" />
     <link rel="prev" title="namespace PluginPresentation" href="namespace_PluginPresentation.html" />
     <link href="../../_static/style.css" rel="stylesheet" type="text/css">
 
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -153,7 +156,14 @@
 
 <span class="c1">// enums</span>
 
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_AudioDeviceSetupTags.html#doxid-namespace-tag-1a5ca02da46f2a4d2b3585d5a0f5f9a27c"><span class="std std-ref">AudioDeviceSetupTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_AudioMeterComponentTags.html#doxid-namespace-tag-1ae7ee108c9606b70b4d941f9580ea4a81"><span class="std std-ref">AudioMeterComponentTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_AudioPlayerComponentTags.html#doxid-namespace-tag-1a0101dfbd338be85a056c265e32b8b39e"><span class="std std-ref">AudioPlayerComponentTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_AudioRecorderComponentTags.html#doxid-namespace-tag-1a7684b081755bf8ee51c5afe1bcee9f79"><span class="std std-ref">AudioRecorderComponentTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_AudioTransportComponentTags.html#doxid-namespace-tag-1a64f1d89572040c605f6a3832a80b8419"><span class="std std-ref">AudioTransportComponentTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_BreadcrumbTags.html#doxid-namespace-tag-1a382940716e82181c1d8ae03941ff69e7"><span class="std std-ref">BreadcrumbTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_BrowserTags.html#doxid-namespace-tag-1acab3697b847b6925e063b5b0d2059879"><span class="std std-ref">BrowserTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_ColorPickerTags.html#doxid-namespace-tag-1a186ac80a88e891905e8a154dec4bc67d"><span class="std std-ref">ColorPickerTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_ColorSchemeOptionTags.html#doxid-namespace-tag-1a89eed884acf312edaec1354b2b8c7a52"><span class="std std-ref">ColorSchemeOptionTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_DocumentBlockTags.html#doxid-namespace-tag-1a1214ed672a8c23388b84c0ae0b1c1ec9"><span class="std std-ref">DocumentBlockTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_DocumentInfoTags.html#doxid-namespace-tag-1a753149217cfacf038f1a7825a85e9551"><span class="std std-ref">DocumentInfoTags</span></a><span></span><span class="p">;</span>
@@ -166,16 +176,22 @@
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_InplaceProgressTags.html#doxid-namespace-tag-1a150bbdbfd24904894cd7b920e8bc85df"><span class="std std-ref">InplaceProgressTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_ListEditComponentTags.html#doxid-namespace-tag-1a063a90a148fb04633fdca46b8466b1e6"><span class="std std-ref">ListEditComponentTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_NavigatorTags.html#doxid-namespace-tag-1a8219146526e6c15041292ddf9dfcb91a"><span class="std std-ref">NavigatorTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_NewDocumentAssistantTags.html#doxid-namespace-tag-1a55e5d45448510d69863181503e2bbc3c"><span class="std std-ref">NewDocumentAssistantTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_NotificationComponentTags.html#doxid-namespace-tag-1ae6d7c81f6d35c35e542bbf4275510b91"><span class="std std-ref">NotificationComponentTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_NotificationListComponentTags.html#doxid-namespace-tag-1a91f4d129fd1577f6277a5b3460c633ae"><span class="std std-ref">NotificationListComponentTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_PackageInfoTags.html#doxid-namespace-tag-1a4b8bada7eef8b027af35ad9c637d5d66"><span class="std std-ref">PackageInfoTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_PlugInBrowserTags.html#doxid-namespace-tag-1a548e1c74eb56a97ea51aaf95fa53a8cd"><span class="std std-ref">PlugInBrowserTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_PlugInFileInfoTags.html#doxid-namespace-tag-1a5675cf730880e7f65717f6f975c81b0a"><span class="std std-ref">PlugInFileInfoTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_PlugInManagementTags.html#doxid-namespace-tag-1a6a63b1354ebf47137a3dfd4803e88151"><span class="std std-ref">PlugInManagementTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_PresetFileInfoTags.html#doxid-namespace-tag-1aca0474226677abe3d03fbc0aa625dac5"><span class="std std-ref">PresetFileInfoTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_PresetTags.html#doxid-namespace-tag-1a6dd44427cca77581395266243cbb7a36"><span class="std std-ref">PresetTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_SearchTags.html#doxid-namespace-tag-1a106bca5e4049e495ad51b500d416944d"><span class="std std-ref">SearchTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_SorterTags.html#doxid-namespace-tag-1a263e3b03b23c3f4273a59b4b11e1724d"><span class="std std-ref">SorterTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_StandardFileInfoTags.html#doxid-namespace-tag-1a5fc4b69826e6862fa73b263b0430144a"><span class="std std-ref">StandardFileInfoTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_StartupProgressComponent.html#doxid-namespace-tag-1a73a79aaa25bcd24d21d2a47683bc45f1"><span class="std std-ref">StartupProgressComponent</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_StringListTags.html#doxid-namespace-tag-1ae0cb53db159d04eb49c76b0efb583ed7"><span class="std std-ref">StringListTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_TextCompletionTags.html#doxid-namespace-tag-1af90ebd4b8ebfd8193c984e752d0902e1"><span class="std std-ref">TextCompletionTags</span></a><span></span><span class="p">;</span>
+<span class="k">enum</span> <a class="reference internal" href="enum_Tag_ToolBarTags.html#doxid-namespace-tag-1a1473a483f310f383c939ed2d910cb3c2"><span class="std std-ref">ToolBarTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_VolumeInfoTags.html#doxid-namespace-tag-1a78ca660c9b513ca06f52e89863564c81"><span class="std std-ref">VolumeInfoTags</span></a><span></span><span class="p">;</span>
 <span class="k">enum</span> <a class="reference internal" href="enum_Tag_WebNavigatorTags.html#doxid-namespace-tag-1a4d162819f50916af6461265c2ca12829"><span class="std std-ref">WebNavigatorTags</span></a><span></span><span class="p">;</span>
 
@@ -187,14 +203,14 @@
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="namespace_PluginPresentation.html" class="btn btn-neutral float-left" title="namespace PluginPresentation" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="enum_Tag_BreadcrumbTags.html" class="btn btn-neutral float-right" title="enum Tag::BreadcrumbTags" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="enum_Tag_AudioDeviceSetupTags.html" class="btn btn-neutral float-right" title="enum Tag::AudioDeviceSetupTags" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

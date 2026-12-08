@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::MultiplexStream::StreamPart &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -127,13 +128,13 @@
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <span class="n">int64</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-multiplex-stream-1-1-stream-part-1aef464a1de282efb030bd7e4148dcd1e4"><span></span><span class="n">start</span></span><span></span><span class="p">;</span>
-    <span class="n">int64</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-multiplex-stream-1-1-stream-part-1aece88ae4329ad71089653e60a368baa8"><span></span><span class="n">size</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="class_CCL_SharedPtr.html#doxid-class-c-c-l-1-1-shared-ptr"><span class="std std-ref">SharedPtr</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="struct_CCL_IStream.html#doxid-struct-c-c-l-1-1-i-stream"><span class="std std-ref">IStream</span></a><span></span><span class="o">&gt;</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-multiplex-stream-1-1-stream-part-1a5dc7774b62a1588e35bd804e3b25e055"><span></span><span class="n">stream</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-multiplex-stream-1-1-stream-part-1aef464a1de282efb030bd7e4148dcd1e4"><span></span><span class="n">start</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-multiplex-stream-1-1-stream-part-1aece88ae4329ad71089653e60a368baa8"><span></span><span class="n">size</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="class_CCL_SharedPtr.html#doxid-class-c-c-l-1-1-shared-ptr"><span class="std std-ref">SharedPtr</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="class_CCL_MultiplexStream.html#doxid-class-c-c-l-1-1-multiplex-stream-1a1fcf33fcb7efe897b80af3c26e73adcb"><span class="std std-ref">IStream</span></a><span></span><span class="o">&gt;</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-multiplex-stream-1-1-stream-part-1a5dc7774b62a1588e35bd804e3b25e055"><span></span><span class="n">stream</span></span><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-multiplex-stream-1-1-stream-part-1aa4078fd44bf9624c03c9eb198a60c0a7"><span></span><span class="n">StreamPart</span></span><span></span> <span class="p">(</span><span class="n">int64</span> <span class="n">start</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">int64</span> <span class="n">size</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <a class="reference internal" href="struct_CCL_IStream.html#doxid-struct-c-c-l-1-1-i-stream"><span class="std std-ref">IStream</span></a><span></span><span class="o">*</span> <span class="n">stream</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-multiplex-stream-1-1-stream-part-1aa4078fd44bf9624c03c9eb198a60c0a7"><span></span><span class="n">StreamPart</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="n">start</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="n">size</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <a class="reference internal" href="class_CCL_MultiplexStream.html#doxid-class-c-c-l-1-1-multiplex-stream-1a1fcf33fcb7efe897b80af3c26e73adcb"><span class="std std-ref">IStream</span></a><span></span><span class="o">*</span> <span class="n">stream</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -149,7 +150,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

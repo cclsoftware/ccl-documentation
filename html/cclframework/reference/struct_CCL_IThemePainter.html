@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::IThemePainter &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -129,28 +130,28 @@
 <span class="p">{</span>
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-theme-painter-1a9dcccbabe7fd98e2ec62ab34012a8dba"><span class="std std-ref">drawElement</span></a><span></span> <span class="p">(</span>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-theme-painter-1a9dcccbabe7fd98e2ec62ab34012a8dba"><span class="std std-ref">drawElement</span></a><span></span> <span class="p">(</span>
         <a class="reference internal" href="struct_CCL_IGraphics.html#doxid-struct-c-c-l-1-1-i-graphics"><span class="std std-ref">IGraphics</span></a><span></span><span class="o">&amp;</span> <span class="n">graphics</span><span class="p">,</span>
-        <span class="n">RectRef</span> <span class="n">rect</span><span class="p">,</span>
+        <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b1bd80c75d3f50bf5ba16e3dbeab34c"><span class="std std-ref">RectRef</span></a><span></span> <span class="n">rect</span><span class="p">,</span>
         <a class="reference internal" href="enum_CCL_ThemeElements_ElementID.html#doxid-namespace-c-c-l-1-1-theme-elements-1a8f434816783a791128b48a39ae663f15"><span class="std std-ref">ThemeElementID</span></a><span></span> <span class="n">id</span><span class="p">,</span>
         <a class="reference internal" href="enum_CCL_ThemeElements_ElementState.html#doxid-namespace-c-c-l-1-1-theme-elements-1acff3ed1f366c4bb3e0e7d005de2a2557"><span class="std std-ref">ThemeElementState</span></a><span></span> <span class="n">state</span>
     <span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-theme-painter-1aa1aff7d862b9782b47a79285293fec87"><span class="std std-ref">drawBestMatchingFrame</span></a><span></span> <span class="p">(</span>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-theme-painter-1aa1aff7d862b9782b47a79285293fec87"><span class="std std-ref">drawBestMatchingFrame</span></a><span></span> <span class="p">(</span>
         <a class="reference internal" href="struct_CCL_IGraphics.html#doxid-struct-c-c-l-1-1-i-graphics"><span class="std std-ref">IGraphics</span></a><span></span><span class="o">&amp;</span> <span class="n">graphics</span><span class="p">,</span>
         <a class="reference internal" href="struct_CCL_IImage.html#doxid-struct-c-c-l-1-1-i-image"><span class="std std-ref">IImage</span></a><span></span><span class="o">*</span> <span class="n">image</span><span class="p">,</span>
-        <span class="n">RectRef</span> <span class="n">rect</span><span class="p">,</span>
+        <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b1bd80c75d3f50bf5ba16e3dbeab34c"><span class="std std-ref">RectRef</span></a><span></span> <span class="n">rect</span><span class="p">,</span>
         <span class="k">const</span> <a class="reference internal" href="class_CCL_ImageMode.html#doxid-class-c-c-l-1-1-image-mode"><span class="std std-ref">ImageMode</span></a><span></span><span class="o">*</span> <span class="n">mode</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">,</span>
-        <span class="n">ColorRef</span> <span class="n">contextColor</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
-        <span class="n">tbool</span> <span class="n">scaleAlways</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-packagedocument-8cpp-1a45feb2e450b5db8437447fee5b826ccd"><span class="std std-ref">false</span></a><span></span>
+        <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af43f4e2478c7f863264fc54bbf93162c"><span class="std std-ref">ColorRef</span></a><span></span> <span class="n">contextColor</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+        <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <span class="n">scaleAlways</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-packagedocument-8cpp-1a45feb2e450b5db8437447fee5b826ccd"><span class="std std-ref">false</span></a><span></span>
     <span class="p">)</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-theme-painter-1ae7723e091abdd6700d69572a35ceed53"><span class="std std-ref">drawFrameCentered</span></a><span></span> <span class="p">(</span>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-theme-painter-1ae7723e091abdd6700d69572a35ceed53"><span class="std std-ref">drawFrameCentered</span></a><span></span> <span class="p">(</span>
         <a class="reference internal" href="struct_CCL_IGraphics.html#doxid-struct-c-c-l-1-1-i-graphics"><span class="std std-ref">IGraphics</span></a><span></span><span class="o">&amp;</span> <span class="n">graphics</span><span class="p">,</span>
         <a class="reference internal" href="struct_CCL_IImage.html#doxid-struct-c-c-l-1-1-i-image"><span class="std std-ref">IImage</span></a><span></span><span class="o">*</span> <span class="n">image</span><span class="p">,</span>
-        <span class="n">RectRef</span> <span class="n">rect</span><span class="p">,</span>
+        <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b1bd80c75d3f50bf5ba16e3dbeab34c"><span class="std std-ref">RectRef</span></a><span></span> <span class="n">rect</span><span class="p">,</span>
         <span class="k">const</span> <a class="reference internal" href="class_CCL_ImageMode.html#doxid-class-c-c-l-1-1-image-mode"><span class="std std-ref">ImageMode</span></a><span></span><span class="o">*</span> <span class="n">mode</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">,</span>
-        <span class="n">ColorRef</span> <span class="n">contextColor</span> <span class="o">=</span> <span class="mi">0</span>
+        <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af43f4e2478c7f863264fc54bbf93162c"><span class="std std-ref">ColorRef</span></a><span></span> <span class="n">contextColor</span> <span class="o">=</span> <span class="mi">0</span>
     <span class="p">)</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 <span class="p">};</span></pre>
 <section id="inherited-members">
@@ -158,9 +159,9 @@
 <pre class="highlight doxyrest-overview-inherited-code-block literal-block"><span></span><span class="k">public</span><span class="o">:</span>
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1a52b0b286e2edc4b84619cab377775332"><span class="std std-ref">queryInterface</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a58267aac189655034c41d5af20e85c79"><span class="std std-ref">UIDRef</span></a><span></span> <span class="n">iid</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">**</span> <span class="n">ptr</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">unsigned</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa13c59009a778d3f8cd5c5feb7d95c1d"><span class="std std-ref">retain</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">unsigned</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa71da12f0f00e99a88184441212183df"><span class="std std-ref">release</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1a52b0b286e2edc4b84619cab377775332"><span class="std std-ref">queryInterface</span></a><span></span> <span class="p">(</span>UIDRef<span></span> <span class="n">iid</span><span class="p">,</span> <span class="kt">void</span><span class="o">**</span> <span class="n">ptr</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">unsigned</span> <span class="kt">int</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa13c59009a778d3f8cd5c5feb7d95c1d"><span class="std std-ref">retain</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">unsigned</span> <span class="kt">int</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa71da12f0f00e99a88184441212183df"><span class="std std-ref">release</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
 </section>
 </section>
 <section id="detailed-documentation">
@@ -168,31 +169,31 @@
 <p>A theme painter provides drawing methods for theme elements.</p>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-theme-painter-1a9dcccbabe7fd98e2ec62ab34012a8dba"><span id="index-1"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <span class="n">drawElement</span> <span class="p">(</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-theme-painter-1a9dcccbabe7fd98e2ec62ab34012a8dba"><span id="index-1"></span><span></span><span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <span class="n">drawElement</span> <span class="p">(</span>
     <a class="reference internal" href="struct_CCL_IGraphics.html#doxid-struct-c-c-l-1-1-i-graphics"><span class="std std-ref">IGraphics</span></a><span></span><span class="o">&amp;</span> <span class="n">graphics</span><span class="p">,</span>
-    <span class="n">RectRef</span> <span class="n">rect</span><span class="p">,</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b1bd80c75d3f50bf5ba16e3dbeab34c"><span class="std std-ref">RectRef</span></a><span></span> <span class="n">rect</span><span class="p">,</span>
     <a class="reference internal" href="enum_CCL_ThemeElements_ElementID.html#doxid-namespace-c-c-l-1-1-theme-elements-1a8f434816783a791128b48a39ae663f15"><span class="std std-ref">ThemeElementID</span></a><span></span> <span class="n">id</span><span class="p">,</span>
     <a class="reference internal" href="enum_CCL_ThemeElements_ElementState.html#doxid-namespace-c-c-l-1-1-theme-elements-1acff3ed1f366c4bb3e0e7d005de2a2557"><span class="std std-ref">ThemeElementState</span></a><span></span> <span class="n">state</span>
 <span class="p">)</span> <span class="o">=</span> <span class="mi">0</span></pre>
 <p>Draw theme element.</p>
 <p>For matching text color, use <a class="reference internal" href="enum_CCL_ThemeElements_ColorID.html#doxid-namespace-c-c-l-1-1-theme-elements-1a9888c9ccfbe9fa6515e967e2d233c3fdaf84315d8ab9565b1d1ca678108d9acef"><span class="std std-ref">ThemeElements::kPushButtonTextColor</span></a>.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-theme-painter-1aa1aff7d862b9782b47a79285293fec87"><span id="index-2"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <span class="n">drawBestMatchingFrame</span> <span class="p">(</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-theme-painter-1aa1aff7d862b9782b47a79285293fec87"><span id="index-2"></span><span></span><span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <span class="n">drawBestMatchingFrame</span> <span class="p">(</span>
     <a class="reference internal" href="struct_CCL_IGraphics.html#doxid-struct-c-c-l-1-1-i-graphics"><span class="std std-ref">IGraphics</span></a><span></span><span class="o">&amp;</span> <span class="n">graphics</span><span class="p">,</span>
     <a class="reference internal" href="struct_CCL_IImage.html#doxid-struct-c-c-l-1-1-i-image"><span class="std std-ref">IImage</span></a><span></span><span class="o">*</span> <span class="n">image</span><span class="p">,</span>
-    <span class="n">RectRef</span> <span class="n">rect</span><span class="p">,</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b1bd80c75d3f50bf5ba16e3dbeab34c"><span class="std std-ref">RectRef</span></a><span></span> <span class="n">rect</span><span class="p">,</span>
     <span class="k">const</span> <a class="reference internal" href="class_CCL_ImageMode.html#doxid-class-c-c-l-1-1-image-mode"><span class="std std-ref">ImageMode</span></a><span></span><span class="o">*</span> <span class="n">mode</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">,</span>
-    <span class="n">ColorRef</span> <span class="n">contextColor</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
-    <span class="n">tbool</span> <span class="n">scaleAlways</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-packagedocument-8cpp-1a45feb2e450b5db8437447fee5b826ccd"><span class="std std-ref">false</span></a><span></span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af43f4e2478c7f863264fc54bbf93162c"><span class="std std-ref">ColorRef</span></a><span></span> <span class="n">contextColor</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <span class="n">scaleAlways</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-packagedocument-8cpp-1a45feb2e450b5db8437447fee5b826ccd"><span class="std std-ref">false</span></a><span></span>
 <span class="p">)</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span></pre>
 <p>Draws the frame with the best matching resolution (with contextColor if applicable) from a MultiImage with frames of different sizes.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-theme-painter-1ae7723e091abdd6700d69572a35ceed53"><span id="index-3"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <span class="n">drawFrameCentered</span> <span class="p">(</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-theme-painter-1ae7723e091abdd6700d69572a35ceed53"><span id="index-3"></span><span></span><span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <span class="n">drawFrameCentered</span> <span class="p">(</span>
     <a class="reference internal" href="struct_CCL_IGraphics.html#doxid-struct-c-c-l-1-1-i-graphics"><span class="std std-ref">IGraphics</span></a><span></span><span class="o">&amp;</span> <span class="n">graphics</span><span class="p">,</span>
     <a class="reference internal" href="struct_CCL_IImage.html#doxid-struct-c-c-l-1-1-i-image"><span class="std std-ref">IImage</span></a><span></span><span class="o">*</span> <span class="n">image</span><span class="p">,</span>
-    <span class="n">RectRef</span> <span class="n">rect</span><span class="p">,</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b1bd80c75d3f50bf5ba16e3dbeab34c"><span class="std std-ref">RectRef</span></a><span></span> <span class="n">rect</span><span class="p">,</span>
     <span class="k">const</span> <a class="reference internal" href="class_CCL_ImageMode.html#doxid-class-c-c-l-1-1-image-mode"><span class="std std-ref">ImageMode</span></a><span></span><span class="o">*</span> <span class="n">mode</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">,</span>
-    <span class="n">ColorRef</span> <span class="n">contextColor</span> <span class="o">=</span> <span class="mi">0</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af43f4e2478c7f863264fc54bbf93162c"><span class="std std-ref">ColorRef</span></a><span></span> <span class="n">contextColor</span> <span class="o">=</span> <span class="mi">0</span>
 <span class="p">)</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span></pre>
-<p>Draws current frame of MultiImage centered (with contextColor if applicable)</p>
+<p>Draws current frame of MultiImage centered (with contextColor if applicable).</p>
 </section>
 </section>
 </section>
@@ -209,7 +210,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

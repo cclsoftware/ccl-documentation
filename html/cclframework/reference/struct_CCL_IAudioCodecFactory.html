@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::IAudioCodecFactory &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -24,7 +24,7 @@
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="struct CCL::IAudioComponent" href="struct_CCL_IAudioComponent.html" />
-    <link rel="prev" title="struct CCL::IAsyncStateModifier" href="struct_CCL_IAsyncStateModifier.html" />
+    <link rel="prev" title="enum CCL::AudioTransportEvent::Type" href="enum_CCL_AudioTransportEvent_Type.html" />
     <link href="../../_static/style.css" rel="stylesheet" type="text/css">
 
 </head>
@@ -62,47 +62,17 @@
 <li class="toctree-l2"><a class="reference internal" href="../tools.html">CCL Tools</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../cmdtools/index.html">CCL Command-line Tools</a></li>
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
-<li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
-<li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
-<li class="toctree-l4 current"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
-<li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
-<li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
-<li class="toctree-l4"><a class="reference internal" href="namespace_KernelHelper.html">namespace KernelHelper</a></li>
-<li class="toctree-l4"><a class="reference internal" href="namespace_PluginPresentation.html">namespace PluginPresentation</a></li>
-<li class="toctree-l4"><a class="reference internal" href="namespace_Tag.html">namespace Tag</a></li>
-<li class="toctree-l4"><a class="reference internal" href="struct_PresetSelectFilter.html">struct PresetSelectFilter</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_AsyncSequenceOperation.html">class AsyncSequenceOperation</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_ColorPaletteFile.html">class ColorPaletteFile</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_DetailListViewSorter.html">class DetailListViewSorter</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_DiagnosticListViewItem.html">class DiagnosticListViewItem</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_DocumentTemplateHandlerStub.html">class DocumentTemplateHandlerStub</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_EditHandlerHookStub.html">class EditHandlerHookStub</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_EditHandlerStub.html">class EditHandlerStub</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_InsertPresetDragHandler.html">class InsertPresetDragHandler</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_ListViewItemToTextFilter.html">class ListViewItemToTextFilter</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PlugInFavoritesFolderRenamer.html">class PlugInFavoritesFolderRenamer</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PlugInSortFolderRenamer.html">class PlugInSortFolderRenamer</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PlugInSorterByFolder.html">class PlugInSorterByFolder</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PlugInSorterBySubCategory.html">class PlugInSorterBySubCategory</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PlugInSorterByType.html">class PlugInSorterByType</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PlugInSorterByUserFolder.html">class PlugInSorterByUserFolder</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PlugInSorterByVendor.html">class PlugInSorterByVendor</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PresetDragFilter.html">class PresetDragFilter</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PresetLocation.html">class PresetLocation</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PresetMediatorStub.html">class PresetMediatorStub</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_PresetSortDraghandler.html">class PresetSortDraghandler</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_SetFocusAction.html">class SetFocusAction</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_ToolActionStub.html">class ToolActionStub</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_ToolConfigurationStub.html">class ToolConfigurationStub</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_ToolHelpStub.html">class ToolHelpStub</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_ToolModeStub.html">class ToolModeStub</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_ToolSetStub.html">class ToolSetStub</a></li>
-<li class="toctree-l4"><a class="reference internal" href="class_UnfocusAction.html">class UnfocusAction</a></li>
-<li class="toctree-l4"><a class="reference internal" href="global.html#overview">Overview</a></li>
-<li class="toctree-l4"><a class="reference internal" href="global.html#detailed-documentation">Detailed Documentation</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4 current"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_text.html">CCL-Text</a></li>
 </ul>
 </li>
+<li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
+<li class="toctree-l3"><a class="reference internal" href="global.html">Global Namespace</a></li>
 </ul>
 </li>
 </ul>
@@ -135,8 +105,8 @@
       <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
           <li class="breadcrumb-item"><a href="../index.html">CCL Cross-platform Framework</a></li>
           <li class="breadcrumb-item"><a href="index.html">API Reference</a></li>
-          <li class="breadcrumb-item"><a href="global.html">Global Namespace</a></li>
-          <li class="breadcrumb-item"><a href="namespace_CCL.html">namespace CCL</a></li>
+          <li class="breadcrumb-item"><a href="group_ccl.html">CCL</a></li>
+          <li class="breadcrumb-item"><a href="group_ccl_audio.html">CCL-Audio</a></li>
       <li class="breadcrumb-item active">struct CCL::IAudioCodecFactory</li>
       <li class="wy-breadcrumbs-aside">
       </li>
@@ -159,21 +129,21 @@
 <span class="p">{</span>
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a681d69624fc81de3ec185520e972f3db"><span class="std std-ref">getCodecCount</span></a><span></span> <span class="p">()</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">int</span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a681d69624fc81de3ec185520e972f3db"><span class="std std-ref">getCodecCount</span></a><span></span> <span class="p">()</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a85ecdaefd62e04c31d11a256c1836592"><span class="std std-ref">getCodecDescription</span></a><span></span> <span class="p">(</span>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a85ecdaefd62e04c31d11a256c1836592"><span class="std std-ref">getCodecDescription</span></a><span></span> <span class="p">(</span>
         <a class="reference internal" href="struct_CCL_AudioCodecDesc.html#doxid-struct-c-c-l-1-1-audio-codec-desc"><span class="std std-ref">AudioCodecDesc</span></a><span></span><span class="o">&amp;</span> <span class="n">description</span><span class="p">,</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">index</span>
+        <span class="kt">int</span> <span class="n">index</span>
     <span class="p">)</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a5e9d8a354a57b5a522596b245b9fb206"><span class="std std-ref">createDecoderInstance</span></a><span></span> <span class="p">(</span>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a5e9d8a354a57b5a522596b245b9fb206"><span class="std std-ref">createDecoderInstance</span></a><span></span> <span class="p">(</span>
         <a class="reference internal" href="struct_CCL_IAudioSource.html#doxid-struct-c-c-l-1-1-i-audio-source"><span class="std std-ref">IAudioSource</span></a><span></span><span class="o">*&amp;</span> <span class="n">source</span><span class="p">,</span>
         <a class="reference internal" href="struct_CCL_IStream.html#doxid-struct-c-c-l-1-1-i-stream"><span class="std std-ref">IStream</span></a><span></span><span class="o">&amp;</span> <span class="n">stream</span><span class="p">,</span>
         <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">contentType</span><span class="p">,</span>
         <span class="k">const</span> <a class="reference internal" href="struct_CCL_AudioContentFormat.html#doxid-struct-c-c-l-1-1-audio-content-format"><span class="std std-ref">AudioContentFormat</span></a><span></span><span class="o">&amp;</span> <span class="n">format</span>
     <span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a0f22fd5addc2d4e17f8b982a3fa90dcf"><span class="std std-ref">createEncoderInstance</span></a><span></span> <span class="p">(</span>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a0f22fd5addc2d4e17f8b982a3fa90dcf"><span class="std std-ref">createEncoderInstance</span></a><span></span> <span class="p">(</span>
         <a class="reference internal" href="struct_CCL_IAudioSink.html#doxid-struct-c-c-l-1-1-i-audio-sink"><span class="std std-ref">IAudioSink</span></a><span></span><span class="o">*&amp;</span> <span class="n">sink</span><span class="p">,</span>
         <a class="reference internal" href="struct_CCL_IStream.html#doxid-struct-c-c-l-1-1-i-stream"><span class="std std-ref">IStream</span></a><span></span><span class="o">&amp;</span> <span class="n">stream</span><span class="p">,</span>
         <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">contentType</span><span class="p">,</span>
@@ -185,9 +155,9 @@
 <pre class="highlight doxyrest-overview-inherited-code-block literal-block"><span></span><span class="k">public</span><span class="o">:</span>
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1a52b0b286e2edc4b84619cab377775332"><span class="std std-ref">queryInterface</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a58267aac189655034c41d5af20e85c79"><span class="std std-ref">UIDRef</span></a><span></span> <span class="n">iid</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">**</span> <span class="n">ptr</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">unsigned</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa13c59009a778d3f8cd5c5feb7d95c1d"><span class="std std-ref">retain</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">unsigned</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa71da12f0f00e99a88184441212183df"><span class="std std-ref">release</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1a52b0b286e2edc4b84619cab377775332"><span class="std std-ref">queryInterface</span></a><span></span> <span class="p">(</span>UIDRef<span></span> <span class="n">iid</span><span class="p">,</span> <span class="kt">void</span><span class="o">**</span> <span class="n">ptr</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">unsigned</span> <span class="kt">int</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa13c59009a778d3f8cd5c5feb7d95c1d"><span class="std std-ref">retain</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">unsigned</span> <span class="kt">int</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa71da12f0f00e99a88184441212183df"><span class="std std-ref">release</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
 </section>
 </section>
 <section id="detailed-documentation">
@@ -195,14 +165,14 @@
 <p>Creates IAudioSource/IAudioSink instances for decoding/encoding an <a class="reference internal" href="struct_CCL_IStream.html#doxid-struct-c-c-l-1-1-i-stream"><span class="std std-ref">IStream</span></a>.</p>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a681d69624fc81de3ec185520e972f3db"><span id="index-1"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <span class="n">getCodecCount</span> <span class="p">()</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a681d69624fc81de3ec185520e972f3db"><span id="index-1"></span><span></span><span class="k">virtual</span> <span class="kt">int</span> CCL_API<span></span> <span class="n">getCodecCount</span> <span class="p">()</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span></pre>
 <p>Get number of built-in codecs.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a85ecdaefd62e04c31d11a256c1836592"><span id="index-2"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <span class="n">getCodecDescription</span> <span class="p">(</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a85ecdaefd62e04c31d11a256c1836592"><span id="index-2"></span><span></span><span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <span class="n">getCodecDescription</span> <span class="p">(</span>
     <a class="reference internal" href="struct_CCL_AudioCodecDesc.html#doxid-struct-c-c-l-1-1-audio-codec-desc"><span class="std std-ref">AudioCodecDesc</span></a><span></span><span class="o">&amp;</span> <span class="n">description</span><span class="p">,</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">index</span>
+    <span class="kt">int</span> <span class="n">index</span>
 <span class="p">)</span> <span class="k">const</span> <span class="o">=</span> <span class="mi">0</span></pre>
 <p>Get description of built-in codec at given index.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a5e9d8a354a57b5a522596b245b9fb206"><span id="index-3"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <span class="n">createDecoderInstance</span> <span class="p">(</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a5e9d8a354a57b5a522596b245b9fb206"><span id="index-3"></span><span></span><span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <span class="n">createDecoderInstance</span> <span class="p">(</span>
     <a class="reference internal" href="struct_CCL_IAudioSource.html#doxid-struct-c-c-l-1-1-i-audio-source"><span class="std std-ref">IAudioSource</span></a><span></span><span class="o">*&amp;</span> <span class="n">source</span><span class="p">,</span>
     <a class="reference internal" href="struct_CCL_IStream.html#doxid-struct-c-c-l-1-1-i-stream"><span class="std std-ref">IStream</span></a><span></span><span class="o">&amp;</span> <span class="n">stream</span><span class="p">,</span>
     <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">contentType</span><span class="p">,</span>
@@ -210,7 +180,7 @@
 <span class="p">)</span> <span class="o">=</span> <span class="mi">0</span></pre>
 <p>Create new <a class="reference internal" href="struct_CCL_IAudioSource.html#doxid-struct-c-c-l-1-1-i-audio-source"><span class="std std-ref">IAudioSource</span></a> for decoding from the given stream.</p>
 <p>The stream is retained for the lifetime of the source.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a0f22fd5addc2d4e17f8b982a3fa90dcf"><span id="index-4"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <span class="n">createEncoderInstance</span> <span class="p">(</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-audio-codec-factory-1a0f22fd5addc2d4e17f8b982a3fa90dcf"><span id="index-4"></span><span></span><span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <span class="n">createEncoderInstance</span> <span class="p">(</span>
     <a class="reference internal" href="struct_CCL_IAudioSink.html#doxid-struct-c-c-l-1-1-i-audio-sink"><span class="std std-ref">IAudioSink</span></a><span></span><span class="o">*&amp;</span> <span class="n">sink</span><span class="p">,</span>
     <a class="reference internal" href="struct_CCL_IStream.html#doxid-struct-c-c-l-1-1-i-stream"><span class="std std-ref">IStream</span></a><span></span><span class="o">&amp;</span> <span class="n">stream</span><span class="p">,</span>
     <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">contentType</span><span class="p">,</span>
@@ -226,7 +196,7 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="struct_CCL_IAsyncStateModifier.html" class="btn btn-neutral float-left" title="struct CCL::IAsyncStateModifier" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="enum_CCL_AudioTransportEvent_Type.html" class="btn btn-neutral float-left" title="enum CCL::AudioTransportEvent::Type" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="struct_CCL_IAudioComponent.html" class="btn btn-neutral float-right" title="struct CCL::IAudioComponent" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
@@ -234,7 +204,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

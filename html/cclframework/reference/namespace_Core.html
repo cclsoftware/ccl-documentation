@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace Core &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4 current"><a class="current reference internal" href="#">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -327,10 +330,10 @@
 <span class="k">struct</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_static_min.html#doxid-struct-core-1-1static-min"><span class="std std-ref">static_min</span></a><span></span><span class="p">;</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="n">int64</span> <span class="n">base</span><span class="o">&gt;</span>
-<span class="k">struct</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_static_power-2.html#doxid-struct-core-1-1static-power-3-01base-00-010-01-4"><span class="std std-ref">static_power&lt;base, 0&gt;</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_static_power.html#doxid-struct-core-1-1static-power-3-01base-00-010-01-4"><span class="std std-ref">static_power&lt;base, 0&gt;</span></a><span></span><span class="p">;</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="n">int64</span> <span class="n">base</span><span class="p">,</span> <span class="kt">int</span> <span class="n">exponent</span><span class="o">&gt;</span>
-<span class="k">struct</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_static_power.html#doxid-struct-core-1-1static-power"><span class="std std-ref">static_power</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_static_power-2.html#doxid-struct-core-1-1static-power"><span class="std std-ref">static_power</span></a><span></span><span class="p">;</span>
 
 <span class="c1">// classes</span>
 
@@ -450,10 +453,10 @@
 <span class="k">class</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_Time.html#doxid-class-core-1-1-time"><span class="std std-ref">Time</span></a><span></span><span class="p">;</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="kt">bool</span> <span class="n">enabled</span><span class="o">&gt;</span>
-<span class="k">class</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_TimedInterval.html#doxid-class-core-1-1-timed-interval"><span class="std std-ref">TimedInterval</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_TimedInterval-2.html#doxid-class-core-1-1-timed-interval"><span class="std std-ref">TimedInterval</span></a><span></span><span class="p">;</span>
 
 <span class="k">template</span> <span class="o">&lt;&gt;</span>
-<span class="k">class</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_TimedInterval-2.html#doxid-class-core-1-1-timed-interval-3-01true-01-4"><span class="std std-ref">TimedInterval&lt;true&gt;</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_TimedInterval.html#doxid-class-core-1-1-timed-interval-3-01true-01-4"><span class="std std-ref">TimedInterval&lt;true&gt;</span></a><span></span><span class="p">;</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="k">class</span> <span class="n">T</span><span class="o">&gt;</span>
 <span class="k">class</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_TreeSet.html#doxid-class-core-1-1-tree-set"><span class="std std-ref">TreeSet</span></a><span></span><span class="p">;</span>
@@ -471,9 +474,10 @@
 
 <span class="c1">// global variables</span>
 
-<span class="k">static</span> <span class="k">constexpr</span> <span class="kt">int</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ade64afb962ea05805b84b7cf5ae41d9d"><span class="std std-ref">kMaxAudioStreamChannels</span></a><span></span> <span class="o">=</span> <span class="mi">32</span><span class="p">;</span>
-<span class="k">static</span> <span class="k">constexpr</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1134b580f8da4de94ca6b1de4d37975e"><span class="std std-ref">uint32</span></a><span></span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ab4f30f5c245e1924b9686635dcb44224"><span class="std std-ref">kAudioAllChannelsMask</span></a><span></span> <span class="o">=</span> <span class="mh">0xFFFFFFFF</span><span class="p">;</span>
-<span class="k">static</span> <span class="k">constexpr</span> <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1a3076e911bb186d64f8b0054699406216"><span></span><span class="n">kMaxAudioMeterChannels</span></span><span></span> <span class="o">=</span> <span class="mi">16</span><span class="p">;</span>
+<span class="k">static</span> <span class="kt">int</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ade64afb962ea05805b84b7cf5ae41d9d"><span class="std std-ref">kMaxAudioStreamChannels</span></a><span></span> <span class="o">=</span> <span class="mi">32</span><span class="p">;</span>
+<span class="k">static</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1134b580f8da4de94ca6b1de4d37975e"><span class="std std-ref">uint32</span></a><span></span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ab4f30f5c245e1924b9686635dcb44224"><span class="std std-ref">kAudioAllChannelsMask</span></a><span></span> <span class="o">=</span> <span class="mh">0xFFFFFFFF</span><span class="p">;</span>
+<span class="k">static</span> <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1a3076e911bb186d64f8b0054699406216"><span></span><span class="n">kMaxAudioMeterChannels</span></span><span></span> <span class="o">=</span> <span class="mi">16</span><span class="p">;</span>
+<span class="n">T</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a785687d252fee8488f94896a3236229b"><span class="std std-ref">ConstVector&lt; T &gt;::error</span></a><span></span><span class="p">;</span>
 
 <span class="c1">// global functions</span>
 
@@ -604,9 +608,9 @@
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span id="index-34"></span><span></span><span class="k">typedef</span> <span class="kt">float</span> <span class="n">CoordF</span></pre>
 <p>Float coordinate.</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span id="index-35"></span><span></span><span class="k">typedef</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_TPoint.html#doxid-struct-core-1-1-t-point"><span class="std std-ref">TPoint</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a486f4b30e604792d9e42a242641b6fc7"><span class="std std-ref">Coord</span></a><span></span><span class="o">&gt;</span> <span class="n">Point</span></pre>
-<p>Point with integer coordinates.</p>
+<p><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span class="std std-ref">Point</span></a> with integer coordinates.</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1abd5124ed2fd2940f3e41b54902898207"><span id="index-36"></span><span></span><span class="k">typedef</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_TPoint.html#doxid-struct-core-1-1-t-point"><span class="std std-ref">TPoint</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span><span class="o">&gt;</span> <span class="n">PointF</span></pre>
-<p>Point with float coordinates.</p>
+<p><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span class="std std-ref">Point</span></a> with float coordinates.</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1ad0f7a18bfc765de0dcf9ee877a40e53f"><span id="index-37"></span><span></span><span class="k">typedef</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_TRect.html#doxid-struct-core-1-1-t-rect"><span class="std std-ref">TRect</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a486f4b30e604792d9e42a242641b6fc7"><span class="std std-ref">Coord</span></a><span></span><span class="o">&gt;</span> <span class="n">Rect</span></pre>
 <p>Rectangle with integer coordinates.</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a2be910befeae2ad8b9c485bfecb7c6c0"><span id="index-38"></span><span></span><span class="k">typedef</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_TRect.html#doxid-struct-core-1-1-t-rect"><span class="std std-ref">TRect</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span><span class="o">&gt;</span> <span class="n">RectF</span></pre>
@@ -614,47 +618,49 @@
 </section>
 <section id="global-variables">
 <h3>Global Variables<a class="headerlink" href="#global-variables" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1ade64afb962ea05805b84b7cf5ae41d9d"><span id="index-39"></span><span></span><span class="k">static</span> <span class="k">constexpr</span> <span class="kt">int</span> <span class="n">kMaxAudioStreamChannels</span> <span class="o">=</span> <span class="mi">32</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1ade64afb962ea05805b84b7cf5ae41d9d"><span id="index-39"></span><span></span><span class="k">static</span> <span class="kt">int</span> <span class="n">kMaxAudioStreamChannels</span> <span class="o">=</span> <span class="mi">32</span></pre>
 <p>Maximum number of channels per audio stream.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1ab4f30f5c245e1924b9686635dcb44224"><span id="index-40"></span><span></span><span class="k">static</span> <span class="k">constexpr</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1134b580f8da4de94ca6b1de4d37975e"><span class="std std-ref">uint32</span></a><span></span> <span class="n">kAudioAllChannelsMask</span> <span class="o">=</span> <span class="mh">0xFFFFFFFF</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1ab4f30f5c245e1924b9686635dcb44224"><span id="index-40"></span><span></span><span class="k">static</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1134b580f8da4de94ca6b1de4d37975e"><span class="std std-ref">uint32</span></a><span></span> <span class="n">kAudioAllChannelsMask</span> <span class="o">=</span> <span class="mh">0xFFFFFFFF</span></pre>
 <p>Bitmask for all audio stream channels.</p>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a785687d252fee8488f94896a3236229b"><span id="index-41"></span><span></span><span class="n">T</span> <span class="n">ConstVector</span><span class="o">&lt;</span> <span class="n">T</span> <span class="o">&gt;::</span><span class="n">error</span></pre>
+<p>Abstraction for selecting between <a class="reference internal" href="../../corelibrary/reference/class_Core_FixedSizeVector.html#doxid-class-core-1-1-fixed-size-vector"><span class="std std-ref">FixedSizeVector</span></a> and <a class="reference internal" href="../../corelibrary/reference/class_Core_Vector.html#doxid-class-core-1-1-vector"><span class="std std-ref">Vector</span></a>.</p>
 </section>
 <section id="global-functions">
 <h3>Global Functions<a class="headerlink" href="#global-functions" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a720cd35605d8ea1434a14895f6065c62"><span id="index-41"></span><span></span><span class="kt">int</span> <span class="n">getAudioByteSize</span> <span class="p">(</span><span class="kt">int</span> <span class="n">numSamples</span><span class="p">,</span> <a class="reference internal" href="../../corelibrary/reference/enum_Core_AudioFloatType.html#doxid-namespace-core-1a415ec698f5b19a1f043b9d0fd8cb0049"><span class="std std-ref">AudioFloatType</span></a><span></span> <span class="n">type</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a720cd35605d8ea1434a14895f6065c62"><span id="index-42"></span><span></span><span class="kt">int</span> <span class="n">getAudioByteSize</span> <span class="p">(</span><span class="kt">int</span> <span class="n">numSamples</span><span class="p">,</span> <a class="reference internal" href="../../corelibrary/reference/enum_Core_AudioFloatType.html#doxid-namespace-core-1a415ec698f5b19a1f043b9d0fd8cb0049"><span class="std std-ref">AudioFloatType</span></a><span></span> <span class="n">type</span><span class="p">)</span></pre>
 <p>Get size of audio data in Bytes.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a14c3b7f0bd05c418d234ce5cdcf7dace"><span id="index-42"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a14c3b7f0bd05c418d234ce5cdcf7dace"><span id="index-43"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
 <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">is_power2</span> <span class="p">(</span><span class="n">T</span> <span class="n">x</span><span class="p">)</span></pre>
 <p>Checks if the given integer is a power of 2.</p>
 <p><a class="reference external" href="http://graphics.stanford.edu/~seander/bithacks.html#DetermineIfPowerOf2">http://graphics.stanford.edu/~seander/bithacks.html#DetermineIfPowerOf2</a></p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span id="index-43"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span id="index-44"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
 <span class="n">T</span> <span class="n">get_min</span> <span class="p">(</span><span class="n">T</span> <span class="n">a</span><span class="p">,</span> <span class="n">T</span> <span class="n">b</span><span class="p">)</span></pre>
 <p>Get minimum of two values.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1aa15200ba5467fafd365974253ffd9d55"><span id="index-44"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1aa15200ba5467fafd365974253ffd9d55"><span id="index-45"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
 <span class="n">T</span> <span class="n">get_max</span> <span class="p">(</span><span class="n">T</span> <span class="n">a</span><span class="p">,</span> <span class="n">T</span> <span class="n">b</span><span class="p">)</span></pre>
 <p>Get maximum of two values.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a9a820bd1a8a60bdb9848b15ab61a88df"><span id="index-45"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a9a820bd1a8a60bdb9848b15ab61a88df"><span id="index-46"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
 <span class="n">T</span> <span class="n">get_abs</span> <span class="p">(</span><span class="k">const</span> <span class="n">T</span> <span class="n">v</span><span class="p">)</span></pre>
 <p>Get the absolute value.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a758854e384f29c39e1830c5fbf78cd3f"><span id="index-46"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a758854e384f29c39e1830c5fbf78cd3f"><span id="index-47"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
 <span class="n">T</span> <span class="n">bound</span> <span class="p">(</span><span class="k">const</span> <span class="n">T</span> <span class="n">v</span><span class="p">,</span> <span class="k">const</span> <span class="n">T</span> <span class="n">vmin</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="k">const</span> <span class="n">T</span> <span class="n">vmax</span> <span class="o">=</span> <span class="mi">1</span><span class="p">)</span></pre>
 <p>Bound value between given minimum and maximum.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a7c9a6ebc4c1f40f93b9b4cd7283881f4"><span id="index-47"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a7c9a6ebc4c1f40f93b9b4cd7283881f4"><span id="index-48"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
 <span class="n">T</span> <span class="n">sign</span> <span class="p">(</span><span class="k">const</span> <span class="n">T</span> <span class="n">v</span><span class="p">)</span></pre>
 <p>Get the signum of a value.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a88da659f42eb1c695ee47f4a716b9bd2"><span id="index-48"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="kt">float</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a88da659f42eb1c695ee47f4a716b9bd2"><span id="index-49"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="kt">float</span><span class="o">&gt;</span>
 <span class="kt">int</span> <span class="n">round</span> <span class="p">(</span><span class="kt">float</span> <span class="n">v</span><span class="p">)</span></pre>
 <p>Round to the given floating point value to integer.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a987ec24ad851090b98e1335ed09f97db"><span id="index-49"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1a987ec24ad851090b98e1335ed09f97db"><span id="index-50"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
 <span class="kt">void</span> <span class="n">swap_vars</span> <span class="p">(</span><span class="n">T</span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span> <span class="n">T</span><span class="o">&amp;</span> <span class="n">b</span><span class="p">)</span></pre>
 <p>Swap the contents of two variables.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1abc7579691463dd5a7a726d9bb3cf349e"><span id="index-50"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">class</span> <span class="n">Interface</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1abc7579691463dd5a7a726d9bb3cf349e"><span id="index-51"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">class</span> <span class="n">Interface</span><span class="o">&gt;</span>
 <span class="n">Interface</span><span class="o">*</span> <span class="n">GetInterface</span> <span class="p">(</span>
     <a class="reference internal" href="../../corelibrary/reference/struct_Core_IPropertyHandler.html#doxid-struct-core-1-1-i-property-handler"><span class="std std-ref">IPropertyHandler</span></a><span></span><span class="o">*</span> <span class="n">handler</span><span class="p">,</span>
     <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a8843ae979c593705e7698724dce3540b"><span class="std std-ref">InterfaceID</span></a><span></span> <span class="n">iid</span>
 <span class="p">)</span></pre>
 <p>Helper to get additional interface.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1aa7f7f09a983024379a8411822781accb"><span id="index-51"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">class</span> <span class="n">Class</span><span class="p">,</span> <span class="k">class</span> <span class="n">Interface</span><span class="o">&gt;</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1aa7f7f09a983024379a8411822781accb"><span id="index-52"></span><span></span><span class="k">template</span>  <span class="o">&lt;</span><span class="k">class</span> <span class="n">Class</span><span class="p">,</span> <span class="k">class</span> <span class="n">Interface</span><span class="o">&gt;</span>
 <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">ImplementGetInterface</span> <span class="p">(</span>
     <span class="n">Class</span><span class="o">*</span> <span class="n">This</span><span class="p">,</span>
     <a class="reference internal" href="../../corelibrary/reference/struct_Core_Property.html#doxid-struct-core-1-1-property"><span class="std std-ref">Property</span></a><span></span><span class="o">&amp;</span> <span class="n">value</span><span class="p">,</span>
@@ -677,7 +683,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

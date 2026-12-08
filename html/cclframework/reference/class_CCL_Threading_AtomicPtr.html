@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class CCL::Threading::AtomicPtr &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -134,11 +135,11 @@
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1adbb7c22e9f9c9c164844c7eb4eb0079d"><span class="std std-ref">getPtr</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a804eec82b2a54168d6b20ca7e334cfb5"><span class="std std-ref">assign</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">ptr</span><span class="p">);</span>
-    <span class="n">tbool</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a6558211f50afd78f28c0da146db3e944"><span class="std std-ref">testAndSet</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">ptr</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">comperand</span><span class="p">);</span>
+    <span class="kt">void</span><span class="o">*</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1adbb7c22e9f9c9c164844c7eb4eb0079d"><span class="std std-ref">getPtr</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">void</span><span class="o">*</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a804eec82b2a54168d6b20ca7e334cfb5"><span class="std std-ref">assign</span></a><span></span> <span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">ptr</span><span class="p">);</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a6558211f50afd78f28c0da146db3e944"><span class="std std-ref">testAndSet</span></a><span></span> <span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">ptr</span><span class="p">,</span> <span class="kt">void</span><span class="o">*</span> <span class="n">comperand</span><span class="p">);</span>
     <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1ac34a13938612201ccf01b9d70b1eeae7"><span class="std std-ref">operator void *</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <span class="n">AtomicPtr</span><span class="o">&amp;</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1adbfcef5fad3a6755449ff516525c9c52"><span class="std std-ref">operator =</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">ptr</span><span class="p">);</span>
+    <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a8fda358a4e20dba9737e16fb631c1ac5"><span class="std std-ref">AtomicPtr</span></a><span></span><span class="o">&amp;</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1adbfcef5fad3a6755449ff516525c9c52"><span class="std std-ref">operator =</span></a><span></span> <span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">ptr</span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 <section id="detailed-documentation">
@@ -146,15 +147,15 @@
 <p>Thread- and MP-safe pointer variable.</p>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1adbb7c22e9f9c9c164844c7eb4eb0079d"><span id="index-1"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">getPtr</span> <span class="p">()</span> <span class="k">const</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1adbb7c22e9f9c9c164844c7eb4eb0079d"><span id="index-1"></span><span></span><span class="kt">void</span><span class="o">*</span> <span class="n">getPtr</span> <span class="p">()</span> <span class="k">const</span></pre>
 <p>Get current value.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a804eec82b2a54168d6b20ca7e334cfb5"><span id="index-2"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">assign</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">ptr</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a804eec82b2a54168d6b20ca7e334cfb5"><span id="index-2"></span><span></span><span class="kt">void</span><span class="o">*</span> <span class="n">assign</span> <span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">ptr</span><span class="p">)</span></pre>
 <p>Assign new value, returns old value.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a6558211f50afd78f28c0da146db3e944"><span id="index-3"></span><span></span><span class="n">tbool</span> <span class="n">testAndSet</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">ptr</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">comperand</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a6558211f50afd78f28c0da146db3e944"><span id="index-3"></span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <span class="n">testAndSet</span> <span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">ptr</span><span class="p">,</span> <span class="kt">void</span><span class="o">*</span> <span class="n">comperand</span><span class="p">)</span></pre>
 <p>Set only if current value equals comperand, returns true if value was set.</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1ac34a13938612201ccf01b9d70b1eeae7"><span id="index-4"></span><span></span><span class="k">operator</span> <span class="kt">void</span> <span class="o">*</span> <span class="p">()</span> <span class="k">const</span></pre>
 <p>Cast to plain pointer.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1adbfcef5fad3a6755449ff516525c9c52"><span id="index-5"></span><span></span><span class="n">AtomicPtr</span><span class="o">&amp;</span> <span class="k">operator</span> <span class="o">=</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">ptr</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1adbfcef5fad3a6755449ff516525c9c52"><span id="index-5"></span><a class="reference internal" href="#doxid-class-c-c-l-1-1-threading-1-1-atomic-ptr-1a8fda358a4e20dba9737e16fb631c1ac5"><span class="std std-ref">AtomicPtr</span></a><span></span><span class="o">&amp;</span> <span class="k">operator</span> <span class="o">=</span> <span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">ptr</span><span class="p">)</span></pre>
 <p>Assign plain pointer.</p>
 </section>
 </section>
@@ -172,7 +173,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

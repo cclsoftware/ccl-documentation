@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace Core::CoreSpinLock &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -24,7 +24,7 @@
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="namespace Core::Errors" href="namespace_Core_Errors.html" />
-    <link rel="prev" title="template struct Core::Bluetooth::TIDFilter&lt;0&gt;" href="struct_Core_Bluetooth_TIDFilter-2.html" />
+    <link rel="prev" title="template struct Core::Bluetooth::TIDFilter" href="struct_Core_Bluetooth_TIDFilter-2.html" />
     <link href="../../_static/style.css" rel="stylesheet" type="text/css">
 
 </head>
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -133,10 +134,10 @@
 
 <span class="c1">// global functions</span>
 
-<a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-core-spin-lock-1aa3b21853f890838c88d047d6c2786917"><span></span><span class="n">wait</span></span><span></span><span class="p">();</span>
-<a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-core-spin-lock-1af0e56de0e08d472c36285c530be4c1f1"><span></span><span class="n">tryLock</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">volatile</span></a><span></span><span class="o">&amp;</span> <span class="n">lock</span><span class="p">);</span>
-<a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <a class="reference internal" href="#doxid-namespace-core-1-1-core-spin-lock-1ae71f58893ee73feb1f4772da8a0c57bf"><span class="std std-ref">lock</span></a><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">volatile</span></a><span></span><span class="o">&amp;</span> <span class="n">lock</span><span class="p">);</span>
-<a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-core-spin-lock-1a8e04aed1c8a9a652d8fdb9d0b06b1696"><span></span><span class="n">unlock</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">volatile</span></a><span></span><span class="o">&amp;</span> <span class="n">lock</span><span class="p">);</span>
+<span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-core-spin-lock-1aa3b21853f890838c88d047d6c2786917"><span></span><span class="n">wait</span></span><span></span><span class="p">();</span>
+<span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-core-spin-lock-1af0e56de0e08d472c36285c530be4c1f1"><span></span><span class="n">tryLock</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <span class="k">volatile</span><span class="o">&amp;</span> <span class="n">lock</span><span class="p">);</span>
+<span class="kt">void</span> <a class="reference internal" href="#doxid-namespace-core-1-1-core-spin-lock-1ae71f58893ee73feb1f4772da8a0c57bf"><span class="std std-ref">lock</span></a><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <span class="k">volatile</span><span class="o">&amp;</span> <span class="n">lock</span><span class="p">);</span>
+<span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-core-spin-lock-1a8e04aed1c8a9a652d8fdb9d0b06b1696"><span></span><span class="n">unlock</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <span class="k">volatile</span><span class="o">&amp;</span> <span class="n">lock</span><span class="p">);</span>
 
 <span class="p">}</span> <span class="c1">// namespace CoreSpinLock</span></pre>
 </section>
@@ -144,7 +145,7 @@
 <span id="details-namespace-core-1-1-core-spin-lock"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
 <section id="global-functions">
 <h3>Global Functions<a class="headerlink" href="#global-functions" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1-1-core-spin-lock-1ae71f58893ee73feb1f4772da8a0c57bf"><span id="index-1"></span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="n">lock</span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">volatile</span></a><span></span><span class="o">&amp;</span> <span class="n">lock</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1-1-core-spin-lock-1ae71f58893ee73feb1f4772da8a0c57bf"><span id="index-1"></span><span></span><span class="kt">void</span> <span class="n">lock</span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a56f1a81c92849566ae864511088eb7e8"><span class="std std-ref">int32</span></a><span></span> <span class="k">volatile</span><span class="o">&amp;</span> <span class="n">lock</span><span class="p">)</span></pre>
 <p>Lock the spinlock.</p>
 <p>Exponential backoff is used here to improve the worst case when multiple high priority threads are trying to acquire the same lock and the system is very busy:</p>
 <p>Try to acquire the lock. If this fails, try to acquire the lock and wait in a loop of 10 cycles. If this fails, try to acquire the lock and wait 10 times in a loop of 1000 cycles. If this fails, yield.</p>
@@ -156,7 +157,7 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="struct_Core_Bluetooth_TIDFilter-2.html" class="btn btn-neutral float-left" title="template struct Core::Bluetooth::TIDFilter&lt;0&gt;" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="struct_Core_Bluetooth_TIDFilter-2.html" class="btn btn-neutral float-left" title="template struct Core::Bluetooth::TIDFilter" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="namespace_Core_Errors.html" class="btn btn-neutral float-right" title="namespace Core::Errors" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
@@ -164,7 +165,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

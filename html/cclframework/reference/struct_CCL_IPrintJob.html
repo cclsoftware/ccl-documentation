@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::IPrintJob &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -152,7 +155,7 @@
 </div>
 <section id="overview">
 <h2>Overview<a class="headerlink" href="#overview" title="Link to this heading"></a></h2>
-<p>Print Job (created via <a class="reference internal" href="struct_CCL_IPrintService.html#doxid-struct-c-c-l-1-1-i-print-service-1a6eb8c682c0bd8de9a8fef741fef9c507"><span class="std std-ref">IPrintService::createPrintJob</span></a>) <a class="reference internal" href="#details-struct-c-c-l-1-1-i-print-job"><span class="std std-ref">More…</span></a></p>
+<p>Print Job (created via <a class="reference internal" href="struct_CCL_IPrintService.html#doxid-struct-c-c-l-1-1-i-print-service-1a6eb8c682c0bd8de9a8fef741fef9c507"><span class="std std-ref">IPrintService::createPrintJob</span></a>). <a class="reference internal" href="#details-struct-c-c-l-1-1-i-print-job"><span class="std std-ref">More…</span></a></p>
 <pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="cp">#include</span> <span class="cpf">&lt;iprintservice.h&gt;</span>
 
 <span class="k">struct</span> <span class="nl">IPrintJob</span><span class="p">:</span> <span class="k">public</span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown"><span class="std std-ref">CCL::IUnknown</span></a><span></span>
@@ -163,7 +166,7 @@
 
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-print-job-1a641e87459a72318801a48e4bbd6089b4"><span class="std std-ref">run</span></a><span></span> <span class="p">(</span>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-print-job-1a641e87459a72318801a48e4bbd6089b4"><span class="std std-ref">run</span></a><span></span> <span class="p">(</span>
         <span class="k">const</span> <a class="reference internal" href="struct_CCL_PrinterDocumentInfo.html#doxid-struct-c-c-l-1-1-printer-document-info"><span class="std std-ref">PrinterDocumentInfo</span></a><span></span><span class="o">&amp;</span> <span class="n">docInfo</span><span class="p">,</span>
         <a class="reference internal" href="struct_CCL_IPageRenderer.html#doxid-struct-c-c-l-1-1-i-page-renderer"><span class="std std-ref">IPageRenderer</span></a><span></span><span class="o">*</span> <span class="n">renderer</span><span class="p">,</span>
         <a class="reference internal" href="enum_CCL_IPrintJob_JobMode.html#doxid-struct-c-c-l-1-1-i-print-job-1a4c55dcfd5f57d0f53d9d758724353fc1"><span class="std std-ref">JobMode</span></a><span></span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_IPrintJob_JobMode.html#doxid-struct-c-c-l-1-1-i-print-job-1a4c55dcfd5f57d0f53d9d758724353fc1a0b5840ce2ddbcb9963126b3ecbb12687"><span class="std std-ref">kJobModeNormal</span></a><span></span><span class="p">,</span>
@@ -175,17 +178,17 @@
 <pre class="highlight doxyrest-overview-inherited-code-block literal-block"><span></span><span class="k">public</span><span class="o">:</span>
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1a52b0b286e2edc4b84619cab377775332"><span class="std std-ref">queryInterface</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a58267aac189655034c41d5af20e85c79"><span class="std std-ref">UIDRef</span></a><span></span> <span class="n">iid</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">**</span> <span class="n">ptr</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">unsigned</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa13c59009a778d3f8cd5c5feb7d95c1d"><span class="std std-ref">retain</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">unsigned</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa71da12f0f00e99a88184441212183df"><span class="std std-ref">release</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
+    <span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1a52b0b286e2edc4b84619cab377775332"><span class="std std-ref">queryInterface</span></a><span></span> <span class="p">(</span>UIDRef<span></span> <span class="n">iid</span><span class="p">,</span> <span class="kt">void</span><span class="o">**</span> <span class="n">ptr</span><span class="p">)</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">unsigned</span> <span class="kt">int</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa13c59009a778d3f8cd5c5feb7d95c1d"><span class="std std-ref">retain</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">unsigned</span> <span class="kt">int</span> CCL_API<span></span> <a class="reference internal" href="struct_CCL_IUnknown.html#doxid-struct-c-c-l-1-1-i-unknown-1aa71da12f0f00e99a88184441212183df"><span class="std std-ref">release</span></a><span></span> <span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
 </section>
 </section>
 <section id="detailed-documentation">
 <span id="details-struct-c-c-l-1-1-i-print-job"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
-<p>Print Job (created via <a class="reference internal" href="struct_CCL_IPrintService.html#doxid-struct-c-c-l-1-1-i-print-service-1a6eb8c682c0bd8de9a8fef741fef9c507"><span class="std std-ref">IPrintService::createPrintJob</span></a>)</p>
+<p>Print Job (created via <a class="reference internal" href="struct_CCL_IPrintService.html#doxid-struct-c-c-l-1-1-i-print-service-1a6eb8c682c0bd8de9a8fef741fef9c507"><span class="std std-ref">IPrintService::createPrintJob</span></a>).</p>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-print-job-1a641e87459a72318801a48e4bbd6089b4"><span id="index-1"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> CCL_API<span></span> <span class="n">run</span> <span class="p">(</span>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-print-job-1a641e87459a72318801a48e4bbd6089b4"><span id="index-1"></span><span></span><span class="k">virtual</span> <span class="n">tresult</span> CCL_API<span></span> <span class="n">run</span> <span class="p">(</span>
     <span class="k">const</span> <a class="reference internal" href="struct_CCL_PrinterDocumentInfo.html#doxid-struct-c-c-l-1-1-printer-document-info"><span class="std std-ref">PrinterDocumentInfo</span></a><span></span><span class="o">&amp;</span> <span class="n">docInfo</span><span class="p">,</span>
     <a class="reference internal" href="struct_CCL_IPageRenderer.html#doxid-struct-c-c-l-1-1-i-page-renderer"><span class="std std-ref">IPageRenderer</span></a><span></span><span class="o">*</span> <span class="n">renderer</span><span class="p">,</span>
     <a class="reference internal" href="enum_CCL_IPrintJob_JobMode.html#doxid-struct-c-c-l-1-1-i-print-job-1a4c55dcfd5f57d0f53d9d758724353fc1"><span class="std std-ref">JobMode</span></a><span></span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_IPrintJob_JobMode.html#doxid-struct-c-c-l-1-1-i-print-job-1a4c55dcfd5f57d0f53d9d758724353fc1a0b5840ce2ddbcb9963126b3ecbb12687"><span class="std std-ref">kJobModeNormal</span></a><span></span><span class="p">,</span>
@@ -209,7 +212,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

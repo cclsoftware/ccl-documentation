@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class CCL::TextFormat &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -136,7 +137,7 @@
 
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-text-format-1a63890cdbfc38e1b6e9bf42f7f4bdbd89"><span></span><span class="n">TextFormat</span></span><span></span> <span class="p">(</span><span class="n">AlignmentRef</span> <span class="n">_alignment</span> <span class="o">=</span> <a class="reference internal" href="../../corelibrary/reference/enum_Core_Alignment_Flags.html#doxid-struct-core-1-1-alignment-1aa705cf7e79a21c2352b00ffe20cd295fa8ad54ef6b3b66557d8a2a196a356b165"><span class="std std-ref">Alignment::kLeftCenter</span></a><span></span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">_flags</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-text-format-1a63890cdbfc38e1b6e9bf42f7f4bdbd89"><span></span><span class="n">TextFormat</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a8905133c673a1c1da88029652633140b"><span class="std std-ref">AlignmentRef</span></a><span></span> <span class="n">_alignment</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_Alignment_Flags.html#doxid-struct-c-c-l-1-1-alignment-1aa705cf7e79a21c2352b00ffe20cd295fa8ad54ef6b3b66557d8a2a196a356b165"><span class="std std-ref">Alignment::kLeftCenter</span></a><span></span><span class="p">,</span> <span class="kt">int</span> <span class="n">_flags</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
     <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-text-format-1a192a18c4ecf46e849dada5c35d3f8f63"><span></span><span class="n">TextFormat</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a391513d7de0131f0849567c6ce494680"><span class="std std-ref">TextFormatRef</span></a><span></span> <span class="n">format</span><span class="p">);</span>
 
     <span class="c1">// methods</span>
@@ -148,8 +149,8 @@
 <pre class="highlight doxyrest-overview-inherited-code-block literal-block"><span></span><span class="k">public</span><span class="o">:</span>
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="../../corelibrary/reference/struct_Core_Alignment.html#doxid-struct-core-1-1-alignment"><span class="std std-ref">Alignment</span></a><span></span> <a class="reference internal" href="struct_CCL_PlainTextFormat.html#doxid-struct-c-c-l-1-1-plain-text-format-1af12690c11c1927663c4bc54faa181183"><span class="std std-ref">alignment</span></a><span></span> <span class="o">=</span> <a class="reference internal" href="../../corelibrary/reference/enum_Core_Alignment_Flags.html#doxid-struct-core-1-1-alignment-1aa705cf7e79a21c2352b00ffe20cd295fa8ad54ef6b3b66557d8a2a196a356b165"><span class="std std-ref">Alignment::kLeftCenter</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_PlainTextFormat.html#doxid-struct-c-c-l-1-1-plain-text-format-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span class="std std-ref">flags</span></a><span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
+    <a class="reference internal" href="../../corelibrary/reference/struct_Core_Alignment.html#doxid-struct-core-1-1-alignment"><span class="std std-ref">Alignment</span></a><span></span> <a class="reference internal" href="struct_CCL_PlainTextFormat.html#doxid-struct-c-c-l-1-1-plain-text-format-1af12690c11c1927663c4bc54faa181183"><span class="std std-ref">alignment</span></a><span></span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_Alignment_Flags.html#doxid-struct-c-c-l-1-1-alignment-1aa705cf7e79a21c2352b00ffe20cd295fa8ad54ef6b3b66557d8a2a196a356b165"><span class="std std-ref">Alignment::kLeftCenter</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_PlainTextFormat.html#doxid-struct-c-c-l-1-1-plain-text-format-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span class="std std-ref">flags</span></a><span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
 </section>
 </section>
 
@@ -165,7 +166,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

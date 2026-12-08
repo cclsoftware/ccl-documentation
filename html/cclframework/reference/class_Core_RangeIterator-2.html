@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>template class Core::RangeIterator&lt;CCL::Container, CCL::Iterator, Element&gt; &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -152,8 +155,10 @@
 </div>
 <section id="overview">
 <h2>Overview<a class="headerlink" href="#overview" title="Link to this heading"></a></h2>
-<p>Partial specialization of Core::RangeIterator&lt;&gt; for iterating a container given as an (abstract) reference. <a class="reference internal" href="#details-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4"><span class="std std-ref">More…</span></a></p>
-<pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="k">template</span> <span class="o">&lt;</span><span class="k">class</span> <span class="n">Element</span><span class="o">&gt;</span>
+<p>Partial specialization of <a class="reference internal" href="../../corelibrary/reference/class_Core_RangeIterator.html#doxid-class-core-1-1-range-iterator"><span class="std std-ref">Core::RangeIterator&lt;&gt;</span></a> for iterating a container given as an (abstract) reference. <a class="reference internal" href="#details-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4"><span class="std std-ref">More…</span></a></p>
+<pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="cp">#include</span> <span class="cpf">&lt;container.h&gt;</span>
+
+<span class="k">template</span> <span class="o">&lt;</span><span class="k">class</span> <span class="n">Element</span><span class="o">&gt;</span>
 <span class="k">class</span> <span class="n">RangeIterator</span><span class="o">&lt;</span><span class="n">CCL</span><span class="o">::</span><span class="n">Container</span><span class="p">,</span> <span class="n">CCL</span><span class="o">::</span><span class="n">Iterator</span><span class="p">,</span> <span class="n">Element</span><span class="o">&gt;</span>
 <span class="p">{</span>
 <span class="k">public</span><span class="o">:</span>
@@ -162,17 +167,21 @@
     <span class="doxyrest-code-target target" id="doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a523dd179a30060b34bb37a4b12c7a394"><span></span><span class="n">RangeIterator</span></span><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_CCL_Container.html#doxid-class-c-c-l-1-1-container"><span class="std std-ref">CCL::Container</span></a><span></span><span class="o">&amp;</span> <span class="n">container</span><span class="p">);</span>
     <span class="doxyrest-code-target target" id="doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a09453d9dec1e0561fc9c9d3f4ba6d105"><span></span><span class="n">RangeIterator</span></span><span></span> <span class="p">(</span><a class="reference internal" href="class_CCL_Iterator.html#doxid-class-c-c-l-1-1-iterator"><span class="std std-ref">CCL::Iterator</span></a><span></span><span class="o">*</span> <span class="n">iterator</span><span class="p">);</span>
     <span class="doxyrest-code-target target" id="doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a149b1e7b661a5ff73e54a1f1ae46e271"><span></span><span class="n">RangeIterator</span></span><span></span> <span class="p">();</span>
+    <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-range-iterator-1a74d60cf16cae278126e391a50eb82ff8"><span></span><span class="n">RangeIterator</span></span><span></span> <span class="p">(</span><span class="k">const</span> <span class="n">Container</span><span class="o">&amp;</span> <span class="n">container</span><span class="p">);</span>
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="../../corelibrary/reference/class_Core_RangeIterator.html#doxid-class-core-1-1-range-iterator"><span class="std std-ref">RangeIterator</span></a><span></span><span class="o">&amp;</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a3d1fe30be045f47b4e442a2f3aa29e32"><span></span><span class="k">operator</span> <span class="o">++</span></span><span></span> <span class="p">();</span>
+    <a class="reference internal" href="#doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a523dd179a30060b34bb37a4b12c7a394"><span class="std std-ref">RangeIterator</span></a><span></span><span class="o">&amp;</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a3d1fe30be045f47b4e442a2f3aa29e32"><span></span><span class="k">operator</span> <span class="o">++</span></span><span></span> <span class="p">();</span>
     <span class="n">Element</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a219b1fed44c4604d80663107fe362c14"><span></span><span class="k">operator</span> <span class="o">*</span></span><span></span> <span class="p">();</span>
-    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1aa79316f004b14d2e7752198da3b8cf58"><span></span><span class="k">operator</span> <span class="o">!=</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/class_Core_RangeIterator.html#doxid-class-core-1-1-range-iterator"><span class="std std-ref">RangeIterator</span></a><span></span><span class="o">&amp;</span> <span class="n">other</span><span class="p">);</span>
+    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1aa79316f004b14d2e7752198da3b8cf58"><span></span><span class="k">operator</span> <span class="o">!=</span></span><span></span> <span class="p">(</span><a class="reference internal" href="#doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a523dd179a30060b34bb37a4b12c7a394"><span class="std std-ref">RangeIterator</span></a><span></span><span class="o">&amp;</span> <span class="n">other</span><span class="p">);</span>
+    <a class="reference internal" href="#doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a523dd179a30060b34bb37a4b12c7a394"><span class="std std-ref">RangeIterator</span></a><span></span><span class="o">&amp;</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-range-iterator-1a3d1fe30be045f47b4e442a2f3aa29e32"><span></span><span class="k">operator</span> <span class="o">++</span></span><span></span> <span class="p">();</span>
+    <span class="n">Element</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-range-iterator-1a219b1fed44c4604d80663107fe362c14"><span></span><span class="k">operator</span> <span class="o">*</span></span><span></span> <span class="p">();</span>
+    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-range-iterator-1aa79316f004b14d2e7752198da3b8cf58"><span></span><span class="k">operator</span> <span class="o">!=</span></span><span></span> <span class="p">(</span><a class="reference internal" href="#doxid-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4-1a523dd179a30060b34bb37a4b12c7a394"><span class="std std-ref">RangeIterator</span></a><span></span><span class="o">&amp;</span> <span class="n">other</span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 <section id="detailed-documentation">
 <span id="details-class-core-1-1-range-iterator-3-01-c-c-l-1-1-container-00-01-c-c-l-1-1-iterator-00-01-element-01-4"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
-<p>Partial specialization of Core::RangeIterator&lt;&gt; for iterating a container given as an (abstract) reference.</p>
+<p>Partial specialization of <a class="reference internal" href="../../corelibrary/reference/class_Core_RangeIterator.html#doxid-class-core-1-1-range-iterator"><span class="std std-ref">Core::RangeIterator&lt;&gt;</span></a> for iterating a container given as an (abstract) reference.</p>
 <p>Creates iterator on heap via Container::newIterator ().</p>
 </section>
 </section>
@@ -189,7 +198,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

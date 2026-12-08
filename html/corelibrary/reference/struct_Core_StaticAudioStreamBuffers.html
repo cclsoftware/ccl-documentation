@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>template struct Core::StaticAudioStreamBuffers &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -139,12 +140,12 @@
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <span class="k">static</span> <span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-static-audio-stream-buffers-1a942ed8b180bd1b60223d73169dff0374"><span></span><span class="n">kSamplesPerStream</span></span><span></span> <span class="o">=</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">kChannelCount</span></a><span></span><span class="o">*</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">kSampleCount</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">float</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-static-audio-stream-buffers-1a8cc50d5a3ef26d970dda34c064786590"><span></span><span class="n">samples</span></span><span></span><span class="p">[</span><span class="n">kStreamCount</span> <span class="o">*</span><span class="n">kSamplesPerStream</span><span class="p">];</span>
+    <span class="k">static</span> <span class="k">const</span> <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-static-audio-stream-buffers-1a942ed8b180bd1b60223d73169dff0374"><span></span><span class="n">kSamplesPerStream</span></span><span></span> <span class="o">=</span> <span class="n">kChannelCount</span><span class="o">*</span> <span class="n">kSampleCount</span><span class="p">;</span>
+    <span class="kt">float</span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-static-audio-stream-buffers-1a8cc50d5a3ef26d970dda34c064786590"><span></span><span class="n">samples</span></span><span></span><span class="p">[</span><span class="n">kStreamCount</span> <span class="o">*</span><span class="n">kSamplesPerStream</span><span class="p">];</span>
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">float</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-static-audio-stream-buffers-1a25b7ab46b5657e5ceb6417c063930b15"><span></span><span class="n">getBuffer</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">streamIndex</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">channelIndex</span><span class="p">);</span>
+    <span class="kt">float</span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-static-audio-stream-buffers-1a25b7ab46b5657e5ceb6417c063930b15"><span></span><span class="n">getBuffer</span></span><span></span><span class="p">(</span><span class="kt">int</span> <span class="n">streamIndex</span><span class="p">,</span> <span class="kt">int</span> <span class="n">channelIndex</span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -160,7 +161,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

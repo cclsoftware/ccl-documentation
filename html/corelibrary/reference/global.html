@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Global Namespace &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -213,6 +214,7 @@
 <span class="k">struct</span> <a class="reference internal" href="struct_ResolveContext.html#doxid-struct-resolve-context"><span class="std std-ref">ResolveContext</span></a><span></span><span class="p">;</span>
 <span class="k">struct</span> <a class="reference internal" href="struct_SecBufferList.html#doxid-struct-sec-buffer-list"><span class="std std-ref">SecBufferList</span></a><span></span><span class="p">;</span>
 <span class="k">struct</span> <a class="reference internal" href="struct_TestStorable.html#doxid-struct-test-storable"><span class="std std-ref">TestStorable</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct___RegisterTreeSetTest.html#doxid-struct-register-tree-set-test"><span class="std std-ref">__RegisterTreeSetTest</span></a><span></span><span class="p">;</span>
 
 <span class="c1">// classes</span>
 
@@ -237,9 +239,10 @@
 <span class="k">static</span> <span class="k">const</span> <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-coreattributes-8cpp-1aa70be770e2345678ad357bca847d48fa"><span></span><span class="n">kAttrMediumPoolSize</span></span><span></span> <span class="o">=</span> <span class="mi">4000</span><span class="p">;</span>
 <span class="k">static</span> <span class="k">const</span> <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-coreattributes-8cpp-1ae34591431be5ab27c9f2d825f2861f2b"><span></span><span class="n">kAttrLargePoolSize</span></span><span></span> <span class="o">=</span> <span class="mi">10000</span><span class="p">;</span>
 <span class="k">static</span> <span class="k">const</span> <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-coreattributes-8cpp-1a860ca3cb496a172d1a961bc5c73b2879"><span></span><span class="n">kAttrSmallStringSize</span></span><span></span> <span class="o">=</span> <span class="mi">32</span><span class="p">;</span>
- <span class="doxyrest-code-target target" id="doxid-coreattributes-8cpp-1a87c55d4315d5d54c98d07e84b3c04f3c"><span></span><span class="n">CoreMemoryPool</span></span><span></span><span class="p">;</span>
+<span class="k">static</span> CoreMemoryPool<span></span> <span class="doxyrest-code-target target" id="doxid-coreattributes-8cpp-1a4b3c342a6b0db51881c7110b7a23e15c"><span></span><span class="n">gSmallStringPool</span></span><span></span><span class="p">(</span><span class="n">kAttrSmallStringSize</span><span class="p">,</span> <span class="n">kAttrPoolSize</span><span class="p">,</span> <span class="s">&quot;SmallStringPool&quot;</span><span class="p">);</span>
 <span class="k">const</span> <span class="kt">char</span> <span class="doxyrest-code-target target" id="doxid-corefiletest-8cpp-1a66c13e33f52191d56eccd7656b06310e"><span></span><span class="n">kTestString</span></span><span></span><span class="p">[]</span> <span class="o">=</span> <span class="s">&quot;Core File Test&quot;</span><span class="p">;</span>
 <span class="k">const</span> <span class="kt">char</span> <span class="doxyrest-code-target target" id="doxid-coresockettest-8cpp-1a133c381234895bf0f428d8b7392dfc7e"><span></span><span class="n">text</span></span><span></span><span class="p">[]</span> <span class="o">=</span> <span class="s">&quot;This is a test string</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">;</span>
+<span class="n">__RegisterTreeSetTest</span> <span class="doxyrest-code-target target" id="doxid-coretreesettest-8cpp-1a4855cf963e5d66da36d88b6dbe64cdf4"><span></span><span class="n">theRegisterTreeSetTestInitializer</span></span><span></span><span class="p">;</span>
 
 <span class="c1">// global functions</span>
 
@@ -283,43 +286,38 @@
 <span class="kt">void</span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-corenewoperatorstubs-8cpp-1acfad8f0764cf06b8abd170d8569a7b3f"><span></span><span class="k">operator</span> <span class="k">new</span></span><span></span> <span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span> <span class="n">size</span><span class="p">);</span>
 <span class="kt">void</span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-corenewoperatorstubs-8cpp-1a8fb4213ce34d87b1076be664d2e6ff53"><span></span><span class="k">operator</span> <span class="k">new</span><span class="p">[]</span></span><span></span> <span class="p">(</span><span class="n">std</span><span class="o">::</span><span class="kt">size_t</span> <span class="n">size</span><span class="p">);</span>
 
-<span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1a28ed6e53e00717a2c65c099577835169"><span></span><span class="n">DECLARE_JNI_CLASS_METHOD_CORE</span></span><span></span><span class="p">(</span>
-    <span class="kt">void</span><span class="p">,</span>
-    <span class="n">NsdDiscoveryHandler</span><span class="p">,</span>
-    <span class="n">onServiceFound</span><span class="p">,</span>
+<span class="n">JNIEXPORT</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1a1e8a0e3bfe6a23e2f0ecc49d5f5f43e3"><span></span><span class="n">Java_dev_ccl_core_NsdDiscoveryHandler_onServiceFound</span></span><span></span><span class="p">(</span>
+    <span class="n">JNIEnv</span><span class="o">*</span> <span class="n">env</span><span class="p">,</span>
+    <span class="n">jobject</span> <span class="n">This</span><span class="p">,</span>
     <a class="reference internal" href="namespace_Core_Java.html#doxid-namespace-core-1-1-java-1ab62e09750b64c04c5e37279977eb432b"><span class="std std-ref">JniIntPtr</span></a><span></span> <span class="n">nativeHandler</span><span class="p">,</span>
     <span class="n">jobject</span> <span class="n">serviceInfo</span>
 <span class="p">);</span>
 
-<span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1ad3f7f6f45d08dfddcccb5762c7825d3e"><span></span><span class="n">DECLARE_JNI_CLASS_METHOD_CORE</span></span><span></span><span class="p">(</span>
-    <span class="kt">void</span><span class="p">,</span>
-    <span class="n">NsdDiscoveryHandler</span><span class="p">,</span>
-    <span class="n">onServiceLost</span><span class="p">,</span>
+<span class="n">JNIEXPORT</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1aa41e34388baa72b5734f5295cadfabd3"><span></span><span class="n">Java_dev_ccl_core_NsdDiscoveryHandler_onServiceLost</span></span><span></span><span class="p">(</span>
+    <span class="n">JNIEnv</span><span class="o">*</span> <span class="n">env</span><span class="p">,</span>
+    <span class="n">jobject</span> <span class="n">This</span><span class="p">,</span>
     <a class="reference internal" href="namespace_Core_Java.html#doxid-namespace-core-1-1-java-1ab62e09750b64c04c5e37279977eb432b"><span class="std std-ref">JniIntPtr</span></a><span></span> <span class="n">nativeHandler</span><span class="p">,</span>
     <span class="n">jobject</span> <span class="n">serviceInfo</span>
 <span class="p">);</span>
 
-<span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1a12957dac1b86008ffb7d5b3554352344"><span></span><span class="n">DECLARE_JNI_CLASS_METHOD_CORE</span></span><span></span><span class="p">(</span>
-    <span class="kt">void</span><span class="p">,</span>
-    <span class="n">NsdResolveHandler</span><span class="p">,</span>
-    <span class="n">onServiceResolved</span><span class="p">,</span>
+<span class="n">JNIEXPORT</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1ac9a0f4bbe9c18e18eebe36190240bff4"><span></span><span class="n">Java_dev_ccl_core_NsdResolveHandler_onServiceResolved</span></span><span></span><span class="p">(</span>
+    <span class="n">JNIEnv</span><span class="o">*</span> <span class="n">env</span><span class="p">,</span>
+    <span class="n">jobject</span> <span class="n">This</span><span class="p">,</span>
     <a class="reference internal" href="namespace_Core_Java.html#doxid-namespace-core-1-1-java-1ab62e09750b64c04c5e37279977eb432b"><span class="std std-ref">JniIntPtr</span></a><span></span> <span class="n">nativeHandler</span><span class="p">,</span>
     <span class="n">jobject</span> <span class="n">serviceInfo</span>
 <span class="p">);</span>
 
-<span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1ac01adf1f7e6a1006558d3e872b8874a9"><span></span><span class="n">DECLARE_JNI_CLASS_METHOD_CORE</span></span><span></span><span class="p">(</span>
-    <span class="kt">void</span><span class="p">,</span>
-    <span class="n">NsdRegistrationHandler</span><span class="p">,</span>
-    <span class="n">onRegistrationFailed</span><span class="p">,</span>
+<span class="n">JNIEXPORT</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1a55d8ef6c38da3e932cc95973f6636854"><span></span><span class="n">Java_dev_ccl_core_NsdRegistrationHandler_onRegistrationFailed</span></span><span></span><span class="p">(</span>
+    <span class="n">JNIEnv</span><span class="o">*</span> <span class="n">env</span><span class="p">,</span>
+    <span class="n">jobject</span> <span class="n">This</span><span class="p">,</span>
     <a class="reference internal" href="namespace_Core_Java.html#doxid-namespace-core-1-1-java-1ab62e09750b64c04c5e37279977eb432b"><span class="std std-ref">JniIntPtr</span></a><span></span> <span class="n">nativeHandler</span><span class="p">,</span>
     <span class="n">jobject</span> <span class="n">serviceInfo</span><span class="p">,</span>
     <span class="kt">int</span> <span class="n">errorCode</span>
 <span class="p">);</span>
 
-<span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1a7afff33992448d6b1b3da9caff8b72a5"><span></span><span class="n">DECLARE_JNI_CLASS_METHOD_CORE</span></span><span></span><span class="p">(</span>
-    <span class="kt">void</span><span class="p">,</span>
-    <span class="n">NsdRegistrationHandler</span><span class="p">,</span>
-    <span class="n">onServiceRegistered</span><span class="p">,</span>
+<span class="n">JNIEXPORT</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-corediscovery-8android-8cpp-1a74c2b2d29b45fe02d1699eb74fa7a27d"><span></span><span class="n">Java_dev_ccl_core_NsdRegistrationHandler_onServiceRegistered</span></span><span></span><span class="p">(</span>
+    <span class="n">JNIEnv</span><span class="o">*</span> <span class="n">env</span><span class="p">,</span>
+    <span class="n">jobject</span> <span class="n">This</span><span class="p">,</span>
     <a class="reference internal" href="namespace_Core_Java.html#doxid-namespace-core-1-1-java-1ab62e09750b64c04c5e37279977eb432b"><span class="std std-ref">JniIntPtr</span></a><span></span> <span class="n">nativeHandler</span><span class="p">,</span>
     <span class="n">jobject</span> <span class="n">serviceInfo</span>
 <span class="p">);</span>
@@ -329,7 +327,7 @@
     <span class="n">SSLChannel</span><span class="p">,</span>
     <span class="n">writeEncrypted</span><span class="p">,</span>
     <a class="reference internal" href="namespace_Core_Java.html#doxid-namespace-core-1-1-java-1ab62e09750b64c04c5e37279977eb432b"><span class="std std-ref">JniIntPtr</span></a><span></span> <span class="n">nativeContext</span><span class="p">,</span>
-    <span class="n">jbyteArray</span> <span class="n">data</span><span class="p">,</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a60f329fb31d0f60069e8bfbb04b2cf7f"><span class="std std-ref">jbyteArray</span></a><span></span> <span class="n">data</span><span class="p">,</span>
     <span class="kt">int</span> <span class="n">count</span>
 <span class="p">);</span>
 
@@ -338,12 +336,14 @@
     <span class="n">SSLChannel</span><span class="p">,</span>
     <span class="n">readEncrypted</span><span class="p">,</span>
     <a class="reference internal" href="namespace_Core_Java.html#doxid-namespace-core-1-1-java-1ab62e09750b64c04c5e37279977eb432b"><span class="std std-ref">JniIntPtr</span></a><span></span> <span class="n">nativeContext</span><span class="p">,</span>
-    <span class="n">jbyteArray</span> <span class="n">data</span><span class="p">,</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a60f329fb31d0f60069e8bfbb04b2cf7f"><span class="std std-ref">jbyteArray</span></a><span></span> <span class="n">data</span><span class="p">,</span>
     <span class="kt">int</span> <span class="n">start</span><span class="p">,</span>
     <span class="kt">int</span> <span class="n">count</span>
 <span class="p">);</span>
 
 <span class="k">static</span> <span class="kt">void</span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-corethread-8android-8cpp-1a72540dc1e7659d17b1cbd1c45e362371"><span></span><span class="n">ThreadEntry</span></span><span></span><span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">param</span><span class="p">);</span>
+<span class="doxyrest-code-target target" id="doxid-corethread-8android-8cpp-1aa8e47a8feb380bc53fb7f30e56b36f37"><span></span><span class="n">DEFINE_INITIALIZER</span></span><span></span><span class="p">(</span><span class="n">AllocateAndroidRecursiveReadWriteLockLockStats</span><span class="p">);</span>
+<span class="doxyrest-code-target target" id="doxid-corethread-8android-8cpp-1ad0064bb0b08cfd048b969931ad6011be"><span></span><span class="n">DEFINE_TERMINATOR</span></span><span></span><span class="p">(</span><span class="n">ReleaseAndroidRecursiveReadWriteLockLockStats</span><span class="p">);</span>
 <span class="k">static</span> <span class="kt">void</span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-corethread-8cocoa-8cpp-1a9eddbc9815b11254ce5ea0cec93d19e9"><span></span><span class="n">CocoaThreadEntry</span></span><span></span><span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">param</span><span class="p">);</span>
 <span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-macosversion-8h-1ae816317cc9e74203fd7fa8a4d0592254"><span></span><span class="n">GetMacOSVersion</span></span><span></span><span class="p">(</span><span class="kt">int</span><span class="o">&amp;</span> <span class="n">major</span><span class="p">,</span> <span class="kt">int</span><span class="o">&amp;</span> <span class="n">minor</span><span class="p">,</span> <span class="kt">int</span><span class="o">&amp;</span> <span class="n">patch</span><span class="p">);</span>
 <span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-macosversion-8h-1a831f4a4fb1823ca6acb42eaa490bc281"><span></span><span class="n">IsAtLeastMacOSVersion</span></span><span></span><span class="p">(</span><span class="kt">int</span> <span class="n">wantMajor</span><span class="p">,</span> <span class="kt">int</span> <span class="n">wantMinor</span><span class="p">,</span> <span class="kt">int</span> <span class="n">wantPatch</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
@@ -480,21 +480,6 @@
 <span class="doxyrest-code-target target" id="doxid-corethread-8zephyr-8cpp-1a86eaee2ea2f947d8a4f1a9bd569316e6"><span></span><span class="n">LOG_MODULE_REGISTER</span></span><span></span><span class="p">(</span><span class="n">CoreThread</span><span class="p">,</span> <span class="n">LOG_LEVEL_DBG</span><span class="p">);</span>
 <span class="k">static</span> <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-corethread-8zephyr-8cpp-1a015697b4c79267a9d5286bab83ecc51f"><span></span><span class="n">ToNativePriority</span></span><span></span><span class="p">(</span>ThreadPriority<span></span> <span class="n">priority</span><span class="p">);</span>
 <span class="k">static</span> ThreadPriority<span></span> <span class="doxyrest-code-target target" id="doxid-corethread-8zephyr-8cpp-1abe00e664fb81c07b8c86ef7b3aa6ab58"><span></span><span class="n">FromNativePriority</span></span><span></span><span class="p">(</span><span class="kt">int</span> <span class="n">zephyrPrio</span><span class="p">);</span>
-<span class="doxyrest-code-target target" id="doxid-coreattributes-8cpp-1a2a1f3cfe56724fc591372533c66eddd1"><span></span><span class="n">DEFINE_OBJECTPOOL_SIZE</span></span><span></span><span class="p">(</span><span class="n">Attribute2</span><span class="p">,</span> CoreMemoryPool<span></span><span class="p">,</span> <span class="n">kAttrLargePoolSize</span><span class="p">);</span>
-
-<span class="n">kAttrPoolSize</span> <span class="doxyrest-code-target target" id="doxid-coreattributes-8cpp-1ac0d67029d19cef9a5f461f64b3efe3b9"><span></span><span class="n">DEFINE_OBJECTPOOL_SIZE</span></span><span></span><span class="p">(</span>
-    <span class="n">Attributes2</span><span class="p">,</span>
-    CoreMemoryPool<span></span><span class="p">,</span>
-    <span class="n">kAttrMediumPoolSize</span>
-<span class="p">);</span>
-
-<span class="k">static</span> <span class="n">kAttrPoolSize</span> <span class="k">static</span> <span class="n">kAttrPoolSize</span> CoreMemoryPool<span></span> <span class="doxyrest-code-target target" id="doxid-coreattributes-8cpp-1a1f864007f690ca0d128de444526e0842"><span></span><span class="n">gSmallStringPool</span></span><span></span><span class="p">(</span>
-    <span class="n">kAttrSmallStringSize</span><span class="p">,</span>
-    <span class="n">kAttrPoolSize</span><span class="p">,</span>
-    <span class="s">&quot;SmallStringPool&quot;</span>
-<span class="p">);</span>
-
-<span class="doxyrest-code-target target" id="doxid-corefile-8cpp-1adad427bbed0398ac736ede7e699d0598"><span></span><span class="n">DEFINE_STATIC_SINGLETON</span></span><span></span><span class="p">(</span><a class="reference internal" href="class_Core_Portable_FileIOManager.html#doxid-class-core-1-1-portable-1-1-file-i-o-manager"><span class="std std-ref">FileIOManager</span></a><span></span><span class="p">);</span>
 <span class="doxyrest-code-target target" id="doxid-corelogging-8cpp-1a74d98f06083abda177d3f334e487ccb7"><span></span><span class="n">DEFINE_STATIC_SINGLETON</span></span><span></span><span class="p">(</span><a class="reference internal" href="class_Core_Portable_Logger.html#doxid-class-core-1-1-portable-1-1-logger"><span class="std std-ref">Logger</span></a><span></span><span class="p">);</span>
 <span class="doxyrest-code-target target" id="doxid-corepersistence-8cpp-1a463d3473832a9fc8900af54d9f7fb78a"><span></span><span class="n">DEFINE_STATIC_SINGLETON</span></span><span></span><span class="p">(</span><a class="reference internal" href="class_Core_Portable_SettingFile.html#doxid-class-core-1-1-portable-1-1-setting-file"><span class="std std-ref">SettingFile</span></a><span></span><span class="p">);</span>
 <span class="doxyrest-code-target target" id="doxid-corepluginmanager-8cpp-1af8997d686059dbabfc9679ff76501a55"><span></span><span class="n">DEFINE_STATIC_SINGLETON</span></span><span></span><span class="p">(</span><a class="reference internal" href="class_Core_Portable_PluginManager.html#doxid-class-core-1-1-portable-1-1-plugin-manager"><span class="std std-ref">PluginManager</span></a><span></span><span class="p">);</span>
@@ -546,7 +531,7 @@ INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-targ
 <span class="doxyrest-code-target target" id="doxid-corethreadtest-8cpp-1a8bdb6868a2bb53c43e34e46bb40eee3e"><span></span><span class="n">DEFINE_INITIALIZER</span></span><span></span><span class="p">(</span><span class="n">RegisterLockTest</span><span class="p">);</span>
 <span class="doxyrest-code-target target" id="doxid-corethreadtest-8cpp-1ac54f3d935d5c793594b527c8b9e105ce"><span></span><span class="n">DEFINE_INITIALIZER</span></span><span></span><span class="p">(</span><span class="n">RegisterSignalTest</span><span class="p">);</span>
 <span class="doxyrest-code-target target" id="doxid-coretimetest-8cpp-1a7e72dc27d64e75e59db7a7f2650bd070"><span></span><span class="n">DEFINE_INITIALIZER</span></span><span></span><span class="p">(</span><span class="n">RegisterTimeTest</span><span class="p">);</span>
-<span class="doxyrest-code-target target" id="doxid-coretreesettest-8cpp-1ae76a830d831f2e0ab2c8e5a72594a03a"><span></span><span class="n">DEFINE_INITIALIZER</span></span><span></span><span class="p">(</span><span class="n">RegisterTreeSetTest</span><span class="p">);</span>
+<span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-coretreesettest-8cpp-1ab1c968fb53f3c1e1c409a42c8ef683d5"><span></span><span class="n">__initRegisterTreeSetTest</span></span><span></span><span class="p">();</span>
 <span class="k">static</span> <span class="k">static</span> <span class="doxyrest-code-target target" id="doxid-corevectortest-8cpp-1a593b056d30d5014e61c159c0d7a9aa90"><span></span><span class="n">DEFINE_CONTAINER_PREDICATE_OBJECT</span></span><span></span><span class="p">(</span><span class="n">EvenNumberPredicate</span><span class="p">,</span> <span class="kt">int</span><span class="p">,</span> <span class="n">i</span><span class="p">);</span>
 <span class="doxyrest-code-target target" id="doxid-corevectortest-8cpp-1aca80e2c3d3e6d4a6e424c0220471d19c"><span></span><span class="n">DEFINE_INITIALIZER</span></span><span></span><span class="p">(</span><span class="n">RegisterVectorTest</span><span class="p">);</span>
 
@@ -1018,7 +1003,7 @@ INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-targ
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-coreuid-8h-1a696ee086dd04423f4d062a0e8e92f322"><span id="index-31"></span><span></span><span class="cp">#define INLINE_UID(data1, data2, data3, a, b, c, d, e, f, g, h)</span></pre>
 <p>Macro for inline UID definition.</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-corebasicmacros-8h-1ac5382a75039a4fcb43dae702433561b2"><span id="index-32"></span><span></span><span class="cp">#define LAZYCAT(a, b)</span></pre>
-<p>Lazy concatenation (arguments are evaluated before concatenation)</p>
+<p>Lazy concatenation (arguments are evaluated before concatenation).</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-corelinkedlist-8h-1ae3fea5744f1ea4df21ed9cfec87708c8"><span id="index-33"></span><span></span><span class="cp">#define ListForEach(list, T, var)</span></pre>
 <p>Iterate trough list (realtime safe, no memory allocations).</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-corelinkedlist-8h-1a46e591ee751e875831ab9545a2ea8499"><span id="index-34"></span><span></span><span class="cp">#define ListForEachReverse(list, T, var)</span></pre>
@@ -1071,7 +1056,7 @@ INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-targ
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

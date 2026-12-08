@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>enum CCL::IImage::ImageType &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -128,7 +129,8 @@
 <span class="p">{</span>
     <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-image-1a3154c405c975616503bac23f51b78fc0a53db2e317b0964cdc100bd4c60f35c82"><span class="std std-ref">kScalable</span></a><span></span><span class="p">,</span>
     <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-image-1a3154c405c975616503bac23f51b78fc0a123ade97dc8cf64c0fbfa9ff39cc2981"><span class="std std-ref">kBitmap</span></a><span></span><span class="p">,</span>
-    <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-image-1a3154c405c975616503bac23f51b78fc0ab03f3b70eb897b0b0fb11371a6beb44a"><span class="std std-ref">kMultiple</span></a><span></span><span class="p">,</span>
+    <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-image-1a3154c405c975616503bac23f51b78fc0a7629fe706a0655f63ab03159ab9980d6"><span class="std std-ref">kMultiResolution</span></a><span></span><span class="p">,</span>
+    <a class="reference internal" href="#doxid-struct-c-c-l-1-1-i-image-1a3154c405c975616503bac23f51b78fc0a88387dbca6ffab23d1842430d9d3decf"><span class="std std-ref">kMultiFrame</span></a><span></span><span class="p">,</span>
 <span class="p">};</span></pre>
 </section>
 <section id="detailed-documentation">
@@ -140,8 +142,10 @@
 <p>scalable vector image</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-image-1a3154c405c975616503bac23f51b78fc0a123ade97dc8cf64c0fbfa9ff39cc2981"><span id="index-2"></span><span></span><span class="n">kBitmap</span></pre>
 <p>rastered bitmap</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-image-1a3154c405c975616503bac23f51b78fc0ab03f3b70eb897b0b0fb11371a6beb44a"><span id="index-3"></span><span></span><span class="n">kMultiple</span></pre>
-<p>image is container of multiple images</p>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-image-1a3154c405c975616503bac23f51b78fc0a7629fe706a0655f63ab03159ab9980d6"><span id="index-3"></span><span></span><span class="n">kMultiResolution</span></pre>
+<p>container of the same image in multiple resolutions</p>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-i-image-1a3154c405c975616503bac23f51b78fc0a88387dbca6ffab23d1842430d9d3decf"><span id="index-4"></span><span></span><span class="n">kMultiFrame</span></pre>
+<p>container of frames (e.g. states or animation)</p>
 </section>
 </section>
 </section>
@@ -158,7 +162,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

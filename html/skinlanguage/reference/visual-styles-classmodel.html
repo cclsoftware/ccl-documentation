@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Visual Styles Reference &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -110,7 +110,7 @@
 <h2>Classes<a class="headerlink" href="#classes" title="Link to this heading"></a></h2>
 <section id="bivstyle">
 <span id="visual-styles-classmodel-class-bivstyle"></span><h3>BIVStyle<a class="headerlink" href="#bivstyle" title="Link to this heading"></a></h3>
-<p><strong>Attributes (9)</strong></p>
+<p><strong>Attributes (14)</strong></p>
 <ul class="simple">
 <li><p><strong>background</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>)</p></li>
 <li><p><strong>icon</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>)</p></li>
@@ -119,6 +119,11 @@
 <li><p><strong>iconleading</strong> (<em>metric</em>): icon is drawn before the value instead of after it</p></li>
 <li><p><strong>iconoverlay</strong> (<em>metric</em>): the icon overlays the value instead of taking away space from it</p></li>
 <li><p><strong>iconvaluespacing</strong> (<em>metric</em>): distance between the icon and the value</p></li>
+<li><p><strong>padding</strong> (<em>string</em>): combined padding (left, right, top, bottom)</p></li>
+<li><p><strong>padding.bottom</strong> (<em>metric</em>): bottom padding</p></li>
+<li><p><strong>padding.left</strong> (<em>metric</em>): left padding</p></li>
+<li><p><strong>padding.right</strong> (<em>metric</em>): right padding</p></li>
+<li><p><strong>padding.top</strong> (<em>metric</em>): top padding</p></li>
 <li><p><strong>value</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>)</p></li>
 <li><p><strong>valuealign</strong> (<em>enum</em>): vertical alignment of the value within the content area, and horizontal alignment of the whole content (default: “textalign”)</p></li>
 </ul>
@@ -184,7 +189,7 @@ the “template” nor the “adaptive” attribute. Otherwise the color coloriz
 When no image is specified, a rectangular frame in color “forecolor” can be drawn with option “border”.
 For the content, a padding can be specified. The content can be an “icon”, “title” or both.</p>
 <p>See also: [<a class="reference internal" href="skin-elements-classmodel.html#skin-elements-classmodel-class-button"><span class="std std-ref">Button</span></a>]</p>
-<p><strong>Attributes (9)</strong></p>
+<p><strong>Attributes (14)</strong></p>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-bivstyle"><span class="std std-ref">BIVStyle</span></a>]</p>
 <ul class="simple">
 <li><p><strong>background</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>)</p></li>
@@ -194,6 +199,11 @@ For the content, a padding can be specified. The content can be an “icon”, �
 <li><p><strong>iconleading</strong> (<em>metric</em>): icon is drawn before the value instead of after it</p></li>
 <li><p><strong>iconoverlay</strong> (<em>metric</em>): the icon overlays the value instead of taking away space from it</p></li>
 <li><p><strong>iconvaluespacing</strong> (<em>metric</em>): distance between the icon and the value</p></li>
+<li><p><strong>padding</strong> (<em>string</em>): combined padding (left, right, top, bottom)</p></li>
+<li><p><strong>padding.bottom</strong> (<em>metric</em>): bottom padding</p></li>
+<li><p><strong>padding.left</strong> (<em>metric</em>): left padding</p></li>
+<li><p><strong>padding.right</strong> (<em>metric</em>): right padding</p></li>
+<li><p><strong>padding.top</strong> (<em>metric</em>): top padding</p></li>
 <li><p><strong>value</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>)</p></li>
 <li><p><strong>valuealign</strong> (<em>enum</em>): vertical alignment of the value within the content area, and horizontal alignment of the whole content (default: “textalign”)</p></li>
 </ul>
@@ -207,7 +217,7 @@ For the content, a padding can be specified. The content can be an “icon”, �
 <span id="visual-styles-classmodel-class-checkboxstyle"></span><h3>CheckBoxStyle<a class="headerlink" href="#checkboxstyle" title="Link to this heading"></a></h3>
 <p>Draws an image that shows the parameter state (typically a checkmark) and an additional title besides the image.</p>
 <p>See also: [<a class="reference internal" href="skin-elements-classmodel.html#skin-elements-classmodel-class-checkbox"><span class="std std-ref">CheckBox</span></a>]</p>
-<p><strong>Attributes (11)</strong></p>
+<p><strong>Attributes (16)</strong></p>
 <ul class="simple">
 <li><p><strong>checkboxrightside</strong> (<em>metric</em>): if this is set (“1”), the checkbox is drawn algined to the right side of the view rect</p></li>
 <li><p><strong>mixedicon</strong> (<em>image</em>): fallback when no mixedicon at the checkbox is defined</p></li>
@@ -221,6 +231,11 @@ For the content, a padding can be specified. The content can be an “icon”, �
 <li><p><strong>iconleading</strong> (<em>metric</em>): icon is drawn before the value instead of after it</p></li>
 <li><p><strong>iconoverlay</strong> (<em>metric</em>): the icon overlays the value instead of taking away space from it</p></li>
 <li><p><strong>iconvaluespacing</strong> (<em>metric</em>): distance between the icon and the value</p></li>
+<li><p><strong>padding</strong> (<em>string</em>): combined padding (left, right, top, bottom)</p></li>
+<li><p><strong>padding.bottom</strong> (<em>metric</em>): bottom padding</p></li>
+<li><p><strong>padding.left</strong> (<em>metric</em>): left padding</p></li>
+<li><p><strong>padding.right</strong> (<em>metric</em>): right padding</p></li>
+<li><p><strong>padding.top</strong> (<em>metric</em>): top padding</p></li>
 <li><p><strong>value</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>)</p></li>
 <li><p><strong>valuealign</strong> (<em>enum</em>): vertical alignment of the value within the content area, and horizontal alignment of the whole content (default: “textalign”)</p></li>
 </ul>
@@ -237,9 +252,14 @@ including the “button” image that indicates the popup.</p>
 <p>Only the value text differs: it comes from the edit parameter instead of the select parameter,
 and it is hidden while the ComboBox is edited, because the edit control draws it then.</p>
 <p>See also: [<a class="reference internal" href="skin-elements-classmodel.html#skin-elements-classmodel-class-combobox"><span class="std std-ref">ComboBox</span></a>]</p>
-<p><strong>Attributes (10)</strong></p>
+<p><strong>Attributes (15)</strong></p>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-textboxstyle"><span class="std std-ref">TextBoxStyle</span></a>]</p>
 <ul class="simple">
+<li><p><strong>padding</strong> (<em>string</em>): combined padding (left, right, top, bottom)</p></li>
+<li><p><strong>padding.bottom</strong> (<em>metric</em>): bottom padding</p></li>
+<li><p><strong>padding.left</strong> (<em>metric</em>): left padding</p></li>
+<li><p><strong>padding.right</strong> (<em>metric</em>): right padding</p></li>
+<li><p><strong>padding.top</strong> (<em>metric</em>): top padding</p></li>
 <li><p><strong>text</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>): the displayed string</p></li>
 </ul>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-basicstyle"><span class="std std-ref">BasicStyle</span></a>]</p>
@@ -371,9 +391,14 @@ If the DialogGroup has a title, it is drawn at the top edge.</p>
 <span id="visual-styles-classmodel-class-editboxstyle"></span><h3>EditBoxStyle<a class="headerlink" href="#editboxstyle" title="Link to this heading"></a></h3>
 <p>An EditBox is drawn just like a TextBox.</p>
 <p>See also: [<a class="reference internal" href="skin-elements-classmodel.html#skin-elements-classmodel-class-editbox"><span class="std std-ref">EditBox</span></a>]</p>
-<p><strong>Attributes (10)</strong></p>
+<p><strong>Attributes (15)</strong></p>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-textboxstyle"><span class="std std-ref">TextBoxStyle</span></a>]</p>
 <ul class="simple">
+<li><p><strong>padding</strong> (<em>string</em>): combined padding (left, right, top, bottom)</p></li>
+<li><p><strong>padding.bottom</strong> (<em>metric</em>): bottom padding</p></li>
+<li><p><strong>padding.left</strong> (<em>metric</em>): left padding</p></li>
+<li><p><strong>padding.right</strong> (<em>metric</em>): right padding</p></li>
+<li><p><strong>padding.top</strong> (<em>metric</em>): top padding</p></li>
 <li><p><strong>text</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>): the displayed string</p></li>
 </ul>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-basicstyle"><span class="std std-ref">BasicStyle</span></a>]</p>
@@ -646,8 +671,9 @@ If the DialogGroup has a title, it is drawn at the top edge.</p>
 <section id="menucontrolstyle">
 <span id="visual-styles-classmodel-class-menucontrolstyle"></span><h3>MenuControlStyle<a class="headerlink" href="#menucontrolstyle" title="Link to this heading"></a></h3>
 <p>A MenuControl is a custom implementation of a menu (e.g. a context menu).</p>
-<p><strong>Attributes (32)</strong></p>
+<p><strong>Attributes (33)</strong></p>
 <ul class="simple">
+<li><p><strong>alignviewitems</strong> (<em>metric</em>): indent view items by the space that the check mark or icon column adds to the titles of regular items</p></li>
 <li><p><strong>bordercolor</strong> (<em>color</em>): used to draw a border around the whole menu</p></li>
 <li><p><strong>checkmarkicon</strong> (<em>image</em>): a checkmark icon drawn after a checked item</p></li>
 <li><p><strong>checkmarkwidth</strong> (<em>metric</em>): width (in points) used to draw the checkmark icon</p></li>
@@ -796,7 +822,7 @@ If the DialogGroup has a title, it is drawn at the top edge.</p>
 </section>
 <section id="renderatom">
 <span id="visual-styles-classmodel-class-renderatom"></span><h3>RenderAtom<a class="headerlink" href="#renderatom" title="Link to this heading"></a></h3>
-<p><strong>Attributes (18)</strong></p>
+<p><strong>Attributes (20)</strong></p>
 <ul class="simple">
 <li><p><strong>bordercolor</strong> (<em>color</em>)</p></li>
 <li><p><strong>borderleftbottomradius</strong> (<em>metric</em>)</p></li>
@@ -811,6 +837,8 @@ If the DialogGroup has a title, it is drawn at the top edge.</p>
 <li><p><strong>contrastcolortransparent</strong> (<em>color</em>)</p></li>
 <li><p><strong>image</strong> (<em>image</em>)</p></li>
 <li><p><strong>imageframe</strong> (<em>metric</em>)</p></li>
+<li><p><strong>maxfontsize</strong> (<em>metric</em>)</p></li>
+<li><p><strong>minfontsize</strong> (<em>metric</em>)</p></li>
 <li><p><strong>offsetx</strong> (<em>metric</em>)</p></li>
 <li><p><strong>offsety</strong> (<em>metric</em>)</p></li>
 <li><p><strong>opacity</strong> (<em>metric</em>)</p></li>
@@ -953,7 +981,7 @@ If the DialogGroup has a title, it is drawn at the top edge.</p>
 <li><p><strong>borderSize</strong> (<em>metric</em>): size (in pixels) of an optional border</p></li>
 <li><p><strong>buttonSize</strong> (<em>metric</em>): size of scroll buttons in pixels. For example: width for a vertical button.</p></li>
 <li><p><strong>buttonSpacing</strong> (<em>metric</em>): spacing between scroll buttons and scrollview edge</p></li>
-<li><p><strong>inertialDuration</strong> (<em>metric</em>): duration in seconds for inertial motion after user release the scrollview (not supported on all platforms)</p></li>
+<li><p><strong>inertialDuration</strong> (<em>metric</em>): maximum duration in seconds of the inertial motion after the user releases the scrollview (default: 3; not supported on all platforms)</p></li>
 <li><p><strong>scrollBarSize</strong> (<em>metric</em>): size of scrollbars in pixels. For example: width for a vertical bar.</p></li>
 <li><p><strong>snapDepth</strong> (<em>metric</em>): limits the view recursion depth for option “snapviewsdeep” (default: unlimited)</p></li>
 </ul>
@@ -1021,9 +1049,14 @@ When the parameter provides an image itself, the “value” atom draws this ima
 “contrastcolorbright” or a “contrastcoloralphablend”. Unlike a Button or a TextBox, a SelectBox never
 draws them in the color of the parameter itself.</p>
 <p>See also: [<a class="reference internal" href="skin-elements-classmodel.html#skin-elements-classmodel-class-selectbox"><span class="std std-ref">SelectBox</span></a>]</p>
-<p><strong>Attributes (10)</strong></p>
+<p><strong>Attributes (15)</strong></p>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-textboxstyle"><span class="std std-ref">TextBoxStyle</span></a>]</p>
 <ul class="simple">
+<li><p><strong>padding</strong> (<em>string</em>): combined padding (left, right, top, bottom)</p></li>
+<li><p><strong>padding.bottom</strong> (<em>metric</em>): bottom padding</p></li>
+<li><p><strong>padding.left</strong> (<em>metric</em>): left padding</p></li>
+<li><p><strong>padding.right</strong> (<em>metric</em>): right padding</p></li>
+<li><p><strong>padding.top</strong> (<em>metric</em>): top padding</p></li>
 <li><p><strong>text</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>): the displayed string</p></li>
 </ul>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-basicstyle"><span class="std std-ref">BasicStyle</span></a>]</p>
@@ -1137,8 +1170,13 @@ A frame around it is defined by “background.bordercolor” and “background.b
 four “background.border[left,right,top,bottom]radius” metrics - the radii also clip the background
 The text is drawn with an optional “padding”.</p>
 <p>See also: [<a class="reference internal" href="skin-elements-classmodel.html#skin-elements-classmodel-class-textbox"><span class="std std-ref">TextBox</span></a>]</p>
-<p><strong>Attributes (10)</strong></p>
+<p><strong>Attributes (15)</strong></p>
 <ul class="simple">
+<li><p><strong>padding</strong> (<em>string</em>): combined padding (left, right, top, bottom)</p></li>
+<li><p><strong>padding.bottom</strong> (<em>metric</em>): bottom padding</p></li>
+<li><p><strong>padding.left</strong> (<em>metric</em>): left padding</p></li>
+<li><p><strong>padding.right</strong> (<em>metric</em>): right padding</p></li>
+<li><p><strong>padding.top</strong> (<em>metric</em>): top padding</p></li>
 <li><p><strong>text</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>): the displayed string</p></li>
 </ul>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-basicstyle"><span class="std std-ref">BasicStyle</span></a>]</p>
@@ -1341,9 +1379,14 @@ The text is drawn with an optional “padding”.</p>
 <span id="visual-styles-classmodel-class-valueboxstyle"></span><h3>ValueBoxStyle<a class="headerlink" href="#valueboxstyle" title="Link to this heading"></a></h3>
 <p>Drawn like an EditBox.</p>
 <p>See also: [<a class="reference internal" href="skin-elements-classmodel.html#skin-elements-classmodel-class-valuebox"><span class="std std-ref">ValueBox</span></a>]</p>
-<p><strong>Attributes (10)</strong></p>
+<p><strong>Attributes (15)</strong></p>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-textboxstyle"><span class="std std-ref">TextBoxStyle</span></a>]</p>
 <ul class="simple">
+<li><p><strong>padding</strong> (<em>string</em>): combined padding (left, right, top, bottom)</p></li>
+<li><p><strong>padding.bottom</strong> (<em>metric</em>): bottom padding</p></li>
+<li><p><strong>padding.left</strong> (<em>metric</em>): left padding</p></li>
+<li><p><strong>padding.right</strong> (<em>metric</em>): right padding</p></li>
+<li><p><strong>padding.top</strong> (<em>metric</em>): top padding</p></li>
 <li><p><strong>text</strong> (<a class="reference internal" href="#visual-styles-classmodel-class-renderatom"><span class="std std-ref">RenderAtom</span></a>): the displayed string</p></li>
 </ul>
 <p>Inherited from [<a class="reference internal" href="#visual-styles-classmodel-class-basicstyle"><span class="std std-ref">BasicStyle</span></a>]</p>
@@ -1748,7 +1791,7 @@ if no image is available, “backcolor” is used.</p>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

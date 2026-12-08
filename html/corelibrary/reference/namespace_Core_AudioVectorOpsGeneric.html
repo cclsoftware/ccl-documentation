@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace Core::AudioVectorOpsGeneric &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -132,70 +133,70 @@
 
 <span class="c1">// global functions</span>
 
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1abdc69386122c075556313546186996b3"><span></span><span class="n">vectorClear</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1aacdc525d6f7bddb3ae95d5c311bd06a1"><span class="std std-ref">float32</span></a><span></span> <span class="n">dst</span><span class="p">[],</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span><span class="p">);</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a5b525e72909bc07a48490a409343c752"><span></span><span class="n">vectorClear</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a232fad1b0d6dcc7c16aabde98b2e2a80"><span class="std std-ref">float64</span></a><span></span> <span class="n">dst</span><span class="p">[],</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span><span class="p">);</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1ad0d3e174822fd06eb05b4349186e0895"><span></span><span class="n">vectorCopy</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1aacdc525d6f7bddb3ae95d5c311bd06a1"><span class="std std-ref">float32</span></a><span></span> <span class="n">dst</span><span class="p">[],</span> <span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1aacdc525d6f7bddb3ae95d5c311bd06a1"><span class="std std-ref">float32</span></a><span></span> <span class="n">src</span><span class="p">[],</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span><span class="p">);</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1ac55d42ec7543de82e149e44520f2dbf1"><span></span><span class="n">vectorCopy</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a232fad1b0d6dcc7c16aabde98b2e2a80"><span class="std std-ref">float64</span></a><span></span> <span class="n">dst</span><span class="p">[],</span> <span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a232fad1b0d6dcc7c16aabde98b2e2a80"><span class="std std-ref">float64</span></a><span></span> <span class="n">src</span><span class="p">[],</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span><span class="p">);</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1abdc69386122c075556313546186996b3"><span></span><span class="n">vectorClear</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1aacdc525d6f7bddb3ae95d5c311bd06a1"><span class="std std-ref">float32</span></a><span></span> <span class="n">dst</span><span class="p">[],</span> <span class="kt">int</span> <span class="n">numSamples</span><span class="p">);</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a5b525e72909bc07a48490a409343c752"><span></span><span class="n">vectorClear</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a232fad1b0d6dcc7c16aabde98b2e2a80"><span class="std std-ref">float64</span></a><span></span> <span class="n">dst</span><span class="p">[],</span> <span class="kt">int</span> <span class="n">numSamples</span><span class="p">);</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1ad0d3e174822fd06eb05b4349186e0895"><span></span><span class="n">vectorCopy</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1aacdc525d6f7bddb3ae95d5c311bd06a1"><span class="std std-ref">float32</span></a><span></span> <span class="n">dst</span><span class="p">[],</span> <span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1aacdc525d6f7bddb3ae95d5c311bd06a1"><span class="std std-ref">float32</span></a><span></span> <span class="n">src</span><span class="p">[],</span> <span class="kt">int</span> <span class="n">numSamples</span><span class="p">);</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1ac55d42ec7543de82e149e44520f2dbf1"><span></span><span class="n">vectorCopy</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a232fad1b0d6dcc7c16aabde98b2e2a80"><span class="std std-ref">float64</span></a><span></span> <span class="n">dst</span><span class="p">[],</span> <span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a232fad1b0d6dcc7c16aabde98b2e2a80"><span class="std std-ref">float64</span></a><span></span> <span class="n">src</span><span class="p">[],</span> <span class="kt">int</span> <span class="n">numSamples</span><span class="p">);</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="k">typename</span> <span class="n">TDst</span><span class="p">,</span> <span class="k">typename</span> <span class="n">TSrc</span><span class="o">&gt;</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a686f2f39020b8369d6fa7115c14d885a"><span></span><span class="n">vectorConvert</span></span><span></span><span class="p">(</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">TDst</span></a><span></span> <span class="n">dst</span><span class="p">[],</span>
-    <span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">TSrc</span></a><span></span> <span class="n">src</span><span class="p">[],</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a686f2f39020b8369d6fa7115c14d885a"><span></span><span class="n">vectorConvert</span></span><span></span><span class="p">(</span>
+    <span class="n">TDst</span> <span class="n">dst</span><span class="p">[],</span>
+    <span class="k">const</span> <span class="n">TSrc</span> <span class="n">src</span><span class="p">[],</span>
+    <span class="kt">int</span> <span class="n">numSamples</span>
 <span class="p">);</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="k">typename</span> <span class="n">TDst</span><span class="p">,</span> <span class="k">typename</span> <span class="n">TSrc</span><span class="o">&gt;</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1aed3382446ad6632e2f52efa2a104f267"><span></span><span class="n">vectorAdd</span></span><span></span><span class="p">(</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">TDst</span></a><span></span> <span class="n">dst</span><span class="p">[],</span>
-    <span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">TSrc</span></a><span></span> <span class="n">src</span><span class="p">[],</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1aed3382446ad6632e2f52efa2a104f267"><span></span><span class="n">vectorAdd</span></span><span></span><span class="p">(</span>
+    <span class="n">TDst</span> <span class="n">dst</span><span class="p">[],</span>
+    <span class="k">const</span> <span class="n">TSrc</span> <span class="n">src</span><span class="p">[],</span>
+    <span class="kt">int</span> <span class="n">numSamples</span>
 <span class="p">);</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="k">typename</span> <span class="n">TDst</span><span class="p">,</span> <span class="k">typename</span> <span class="n">TSrc</span><span class="o">&gt;</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1ac655f3eec26890abc06711e8f5180ece"><span></span><span class="n">vectorAddScaled</span></span><span></span><span class="p">(</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">TDst</span></a><span></span> <span class="n">dst</span><span class="p">[],</span>
-    <span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">TSrc</span></a><span></span> <span class="n">src</span><span class="p">[],</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span><span class="p">,</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">float</span></a><span></span> <span class="n">gain</span> <span class="o">=</span> <span class="mf">1.</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">f</span></a><span></span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1ac655f3eec26890abc06711e8f5180ece"><span></span><span class="n">vectorAddScaled</span></span><span></span><span class="p">(</span>
+    <span class="n">TDst</span> <span class="n">dst</span><span class="p">[],</span>
+    <span class="k">const</span> <span class="n">TSrc</span> <span class="n">src</span><span class="p">[],</span>
+    <span class="kt">int</span> <span class="n">numSamples</span><span class="p">,</span>
+    <span class="kt">float</span> <span class="n">gain</span> <span class="o">=</span> <span class="mf">1.f</span>
 <span class="p">);</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1adfb4a3587ec3bd787e5542c35272820a"><span></span><span class="n">vectorRamp</span></span><span></span><span class="p">(</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1adfb4a3587ec3bd787e5542c35272820a"><span></span><span class="n">vectorRamp</span></span><span></span><span class="p">(</span>
     <span class="n">T</span> <span class="n">dst</span><span class="p">[],</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span><span class="p">,</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">float</span></a><span></span> <span class="n">startGain</span><span class="p">,</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">float</span></a><span></span> <span class="n">endGain</span><span class="p">,</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">maxRampSamples</span>
+    <span class="kt">int</span> <span class="n">numSamples</span><span class="p">,</span>
+    <span class="kt">float</span> <span class="n">startGain</span><span class="p">,</span>
+    <span class="kt">float</span> <span class="n">endGain</span><span class="p">,</span>
+    <span class="kt">int</span> <span class="n">maxRampSamples</span>
 <span class="p">);</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a95e48346a9b360db266b22d5b3b2ce52"><span></span><span class="n">vectorGetMin</span></span><span></span><span class="p">(</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a95e48346a9b360db266b22d5b3b2ce52"><span></span><span class="n">vectorGetMin</span></span><span></span><span class="p">(</span>
     <span class="n">T</span><span class="o">&amp;</span> <span class="n">result</span><span class="p">,</span>
     <span class="k">const</span> <span class="n">T</span> <span class="n">src</span><span class="p">[],</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span>
+    <span class="kt">int</span> <span class="n">numSamples</span>
 <span class="p">);</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a6e6d69914e7e3ef13cd9846f330b3857"><span></span><span class="n">vectorGetMax</span></span><span></span><span class="p">(</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a6e6d69914e7e3ef13cd9846f330b3857"><span></span><span class="n">vectorGetMax</span></span><span></span><span class="p">(</span>
     <span class="n">T</span><span class="o">&amp;</span> <span class="n">result</span><span class="p">,</span>
     <span class="k">const</span> <span class="n">T</span> <span class="n">src</span><span class="p">[],</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span>
+    <span class="kt">int</span> <span class="n">numSamples</span>
 <span class="p">);</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a11736062265025fee6aabec800009b85"><span></span><span class="n">vectorGetMinMax</span></span><span></span><span class="p">(</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a11736062265025fee6aabec800009b85"><span></span><span class="n">vectorGetMinMax</span></span><span></span><span class="p">(</span>
     <span class="n">T</span><span class="o">&amp;</span> <span class="n">minPeak</span><span class="p">,</span>
     <span class="n">T</span><span class="o">&amp;</span> <span class="n">maxPeak</span><span class="p">,</span>
     <span class="k">const</span> <span class="n">T</span> <span class="n">src</span><span class="p">[],</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span>
+    <span class="kt">int</span> <span class="n">numSamples</span>
 <span class="p">);</span>
 
 <span class="k">template</span> <span class="o">&lt;</span><span class="k">typename</span> <span class="n">T</span><span class="o">&gt;</span>
-INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a838c6b20cbb2f068b45c3aff6b30979c"><span></span><span class="n">vectorGetPeakRms</span></span><span></span><span class="p">(</span>
+INLINE<span></span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-audio-vector-ops-generic-1a838c6b20cbb2f068b45c3aff6b30979c"><span></span><span class="n">vectorGetPeakRms</span></span><span></span><span class="p">(</span>
     <span class="n">T</span><span class="o">&amp;</span> <span class="n">peak</span><span class="p">,</span>
     <span class="n">T</span><span class="o">&amp;</span> <span class="n">rms</span><span class="p">,</span>
     <span class="k">const</span> <span class="n">T</span> <span class="n">src</span><span class="p">[],</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">numSamples</span>
+    <span class="kt">int</span> <span class="n">numSamples</span>
 <span class="p">);</span>
 
 <span class="p">}</span> <span class="c1">// namespace AudioVectorOpsGeneric</span></pre>
@@ -213,7 +214,7 @@ INLINE<span></span> <a class="reference internal" href="namespace_Core.html#doxi
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

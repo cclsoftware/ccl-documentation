@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace Core::Portable::AuthorizationPolicy &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -128,6 +129,31 @@
 <span id="doxid-namespace-core-1-1-portable-1-1-authorization-policy"></span><span id="index-0"></span><h1>namespace Core::Portable::AuthorizationPolicy<a class="headerlink" href="#namespace-core-portable-authorizationpolicy" title="Link to this heading"></a></h1>
 <div class="toctree-wrapper compound">
 </div>
+<pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="k">namespace</span> <span class="n">AuthorizationPolicy</span> <span class="p">{</span>
+
+<span class="c1">// global variables</span>
+
+<span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1a3653ad5b5d1873c23e07193e5d039bce"><span></span><span class="n">kTypeID</span></span><span></span> <span class="o">=</span> <span class="s">&quot;__typeid&quot;</span><span class="p">;</span>
+<span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1a3125ecc5db55f4e5031c66af4b532c8f"><span></span><span class="n">kSID</span></span><span></span> <span class="o">=</span> <span class="s">&quot;sid&quot;</span><span class="p">;</span>
+<span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1abdea2824522127f33138c769dc4070a3"><span></span><span class="n">kChildren</span></span><span></span> <span class="o">=</span> <span class="s">&quot;children&quot;</span><span class="p">;</span>
+<span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1a4fc5e65b26378745a8da09ce129d8eba"><span></span><span class="n">kAny</span></span><span></span> <span class="o">=</span> <span class="s">&quot;*&quot;</span><span class="p">;</span>
+<span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1ae74542535459912397339dc6c111d259"><span></span><span class="n">kResource</span></span><span></span> <span class="o">=</span> <span class="s">&quot;AuthResource&quot;</span><span class="p">;</span>
+<span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1abfdbc876f6bae8ae610223bfe55dd0eb"><span></span><span class="n">kClient</span></span><span></span> <span class="o">=</span> <span class="s">&quot;AuthClient&quot;</span><span class="p">;</span>
+<span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1a2f650d00591046e2752d308aef50eda1"><span></span><span class="n">kAccessDenied</span></span><span></span> <span class="o">=</span> <span class="s">&quot;AccessDenied&quot;</span><span class="p">;</span>
+<span class="k">const</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1a743d300e493d6d3992eacdaa3666d243"><span></span><span class="n">kAccessAllowed</span></span><span></span> <span class="o">=</span> <span class="s">&quot;AccessAllowed&quot;</span><span class="p">;</span>
+
+<span class="c1">// global functions</span>
+
+<span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1a6a4febcfb1c84c62e34825dbe7a93ae5"><span></span><span class="n">findItemOfType</span></span><span></span><span class="p">(</span>
+    <span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">parent</span><span class="p">,</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">sid</span><span class="p">,</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">typeId</span>
+<span class="p">);</span>
+
+<span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1a21de30d038e1e47c679bb0afacae9a3d"><span></span><span class="n">findMatchingItem</span></span><span></span><span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">parent</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">sid</span><span class="p">);</span>
+<span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-authorization-policy-1aaf73785e7917cace9e4b56fc1b7035e5"><span></span><span class="n">checkAccess</span></span><span></span><span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">parent</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">sid</span><span class="p">);</span>
+
+<span class="p">}</span> <span class="c1">// namespace AuthorizationPolicy</span></pre>
 </section>
 
 
@@ -142,7 +168,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

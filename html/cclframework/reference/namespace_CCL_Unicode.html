@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace CCL::Unicode &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -120,7 +121,43 @@
 <span id="doxid-namespace-c-c-l-1-1-unicode"></span><span id="index-0"></span><h1>namespace CCL::Unicode<a class="headerlink" href="#namespace-ccl-unicode" title="Link to this heading"></a></h1>
 <div class="toctree-wrapper compound">
 </div>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading"></a></h2>
+<p><a class="reference internal" href="#doxid-namespace-c-c-l-1-1-unicode"><span class="std std-ref">Unicode</span></a> character classification and conversion. <a class="reference internal" href="#details-namespace-c-c-l-1-1-unicode"><span class="std std-ref">More…</span></a></p>
+<pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="k">namespace</span> <span class="n">Unicode</span> <span class="p">{</span>
+
+<span class="c1">// global variables</span>
+
+<span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1ae01a8859d3d4cada0efc6eb960042f15"><span></span><span class="n">kZeroWidthSpace</span></span><span></span> <span class="o">=</span> <span class="mh">0x200B</span><span class="p">;</span>
+<span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1aa05fad808b9e26378dec056eff6d8cab"><span></span><span class="n">kInfinity</span></span><span></span> <span class="o">=</span> <span class="mh">0x221E</span><span class="p">;</span>
+<span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <a class="reference internal" href="#doxid-namespace-c-c-l-1-1-unicode-1aae4eac5dac76da812760699caaae15d2"><span class="std std-ref">kIdeographicSpace</span></a><span></span> <span class="o">=</span> <span class="mh">0x3000</span><span class="p">;</span>
+
+<span class="c1">// global functions</span>
+
+<a class="reference internal" href="struct_CCL_IUnicodeUtilities.html#doxid-struct-c-c-l-1-1-i-unicode-utilities"><span class="std std-ref">IUnicodeUtilities</span></a><span></span><span class="o">&amp;</span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1a79f723afc241692dfff1684dfb868d04"><span></span><span class="n">Utilities</span></span><span></span> <span class="p">();</span>
+<a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1a43ca057b2a742088e13078a8ab710cd4"><span></span><span class="n">isAlpha</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1a517ef34f64e965c02fb0a2d67fce70ce"><span></span><span class="n">isAlphaNumeric</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1a489ad473c7ffd9b48146ab3af2c7d30b"><span></span><span class="n">isWhitespace</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1ae337520fc8c7b2b5c2c4e0a85902df82"><span></span><span class="n">isDigit</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1aee8eba4d8388eead32701f73311a368e"><span></span><span class="n">isASCII</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1a551e79a878bc6f625d52aed910bed46c"><span></span><span class="n">isPrintable</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1a12b2019babc30d03f78e6ce0221d76ce"><span></span><span class="n">isLowercase</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1a0e26da1cab944f40f52b1dc0fc155471"><span></span><span class="n">isUppercase</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1a0cbd9b7abb23698dbac892f19eaad6ae"><span></span><span class="n">isFullWidth</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1aae13d4454d2bac7e76885c03b205757e"><span></span><span class="n">toLowercase</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+<a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-unicode-1a73016b201d39fe396ff27aff2a22855a"><span></span><span class="n">toUppercase</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">c</span><span class="p">);</span>
+
+<span class="p">}</span> <span class="c1">// namespace Unicode</span></pre>
+</section>
+<section id="detailed-documentation">
+<span id="details-namespace-c-c-l-1-1-unicode"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
 <p><a class="reference internal" href="#doxid-namespace-c-c-l-1-1-unicode"><span class="std std-ref">Unicode</span></a> character classification and conversion.</p>
+<section id="global-variables">
+<h3>Global Variables<a class="headerlink" href="#global-variables" title="Link to this heading"></a></h3>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-c-c-l-1-1-unicode-1aae4eac5dac76da812760699caaae15d2"><span id="index-1"></span><span></span><span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">kIdeographicSpace</span> <span class="o">=</span> <span class="mh">0x3000</span></pre>
+<p>part of CJK Symbols and Punctuation <a class="reference internal" href="#doxid-namespace-c-c-l-1-1-unicode"><span class="std std-ref">Unicode</span></a> block</p>
+</section>
+</section>
 </section>
 
 
@@ -135,7 +172,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

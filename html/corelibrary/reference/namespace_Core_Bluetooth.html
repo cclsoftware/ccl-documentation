@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace Core::Bluetooth &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -166,15 +167,15 @@
 <span class="k">struct</span> <a class="reference internal" href="struct_Core_Bluetooth_IGattPeripheralService.html#doxid-struct-core-1-1-bluetooth-1-1-i-gatt-peripheral-service"><span class="std std-ref">IGattPeripheralService</span></a><span></span><span class="p">;</span>
 <span class="k">struct</span> <a class="reference internal" href="struct_Core_Bluetooth_IGattPeripheralServiceObserver.html#doxid-struct-core-1-1-bluetooth-1-1-i-gatt-peripheral-service-observer"><span class="std std-ref">IGattPeripheralServiceObserver</span></a><span></span><span class="p">;</span>
 
-<span class="k">template</span> <span class="o">&lt;</span><span class="kt">int</span> <span class="n">kNumIds</span><span class="o">&gt;</span>
-<span class="k">struct</span> <a class="reference internal" href="struct_Core_Bluetooth_TIDFilter.html#doxid-struct-core-1-1-bluetooth-1-1-t-i-d-filter"><span class="std std-ref">TIDFilter</span></a><span></span><span class="p">;</span>
-
 <span class="k">template</span> <span class="o">&lt;&gt;</span>
-<span class="k">struct</span> <a class="reference internal" href="struct_Core_Bluetooth_TIDFilter-2.html#doxid-struct-core-1-1-bluetooth-1-1-t-i-d-filter-3-010-01-4"><span class="std std-ref">TIDFilter&lt;0&gt;</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_Core_Bluetooth_TIDFilter.html#doxid-struct-core-1-1-bluetooth-1-1-t-i-d-filter-3-010-01-4"><span class="std std-ref">TIDFilter&lt;0&gt;</span></a><span></span><span class="p">;</span>
+
+<span class="k">template</span> <span class="o">&lt;</span><span class="kt">int</span> <span class="n">kNumIds</span><span class="o">&gt;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_Core_Bluetooth_TIDFilter-2.html#doxid-struct-core-1-1-bluetooth-1-1-t-i-d-filter"><span class="std std-ref">TIDFilter</span></a><span></span><span class="p">;</span>
 
 <span class="c1">// global variables</span>
 
-<a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">constexpr</span></a><span></span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-bluetooth-1ae83590c9b2aec7ad2c4871b7ae6e3703"><span></span><span class="n">kAttributeCapacity</span></span><span></span> <span class="o">=</span> <span class="mi">512</span><span class="p">;</span>
+<span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-bluetooth-1ae83590c9b2aec7ad2c4871b7ae6e3703"><span></span><span class="n">kAttributeCapacity</span></span><span></span> <span class="o">=</span> <span class="mi">512</span><span class="p">;</span>
 <span class="k">static</span> <span class="k">const</span> <a class="reference internal" href="struct_Core_UIDBytes.html#doxid-struct-core-1-1-u-i-d-bytes"><span class="std std-ref">UIDBytes</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-bluetooth-1adff387180891d8f606d14667412321b1"><span></span><span class="n">kUserDescription</span></span><span></span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-coreuid-8h-1a696ee086dd04423f4d062a0e8e92f322"><span class="std std-ref">INLINE_UID</span></a><span></span><span class="p">(</span><span class="mh">0x00002901</span><span class="p">,</span> <span class="mh">0x0000</span><span class="p">,</span> <span class="mh">0x1000</span><span class="p">,</span> <span class="mh">0x80</span><span class="p">,</span> <span class="mh">0x00</span><span class="p">,</span> <span class="mh">0x00</span><span class="p">,</span> <span class="mh">0x80</span><span class="p">,</span> <span class="mh">0x5f</span><span class="p">,</span> <span class="mh">0x9b</span><span class="p">,</span> <span class="mh">0x34</span><span class="p">,</span> <span class="mh">0xfb</span><span class="p">);</span>
 <span class="k">static</span> <span class="k">const</span> <a class="reference internal" href="struct_Core_UIDBytes.html#doxid-struct-core-1-1-u-i-d-bytes"><span class="std std-ref">UIDBytes</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-bluetooth-1a6dd9807bc415d89af49e86b3881bceb4"><span></span><span class="n">kServiceChanged</span></span><span></span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-coreuid-8h-1a696ee086dd04423f4d062a0e8e92f322"><span class="std std-ref">INLINE_UID</span></a><span></span><span class="p">(</span><span class="mh">0x00002a05</span><span class="p">,</span> <span class="mh">0x0000</span><span class="p">,</span> <span class="mh">0x1000</span><span class="p">,</span> <span class="mh">0x80</span><span class="p">,</span> <span class="mh">0x00</span><span class="p">,</span> <span class="mh">0x00</span><span class="p">,</span> <span class="mh">0x80</span><span class="p">,</span> <span class="mh">0x5f</span><span class="p">,</span> <span class="mh">0x9b</span><span class="p">,</span> <span class="mh">0x34</span><span class="p">,</span> <span class="mh">0xfb</span><span class="p">);</span>
 
@@ -193,7 +194,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

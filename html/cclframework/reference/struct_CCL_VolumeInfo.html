@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::VolumeInfo &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -132,13 +133,13 @@
 
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1ac765329451135abec74c45e1897abf26"><span class="std std-ref">type</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span class="std std-ref">flags</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1ac765329451135abec74c45e1897abf26"><span class="std std-ref">type</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span class="std std-ref">flags</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1aefb496121fe8b5b569fb17eb19ae52a1"><span class="std std-ref">subType</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1aec69fbfab86b7473c3e6ccea79368f0f"><span class="std std-ref">label</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1a590f04c87cb4bd10d2c386d7c424af66"><span class="std std-ref">serialNumber</span></a><span></span><span class="p">;</span>
-    <span class="n">uint64</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1a7d14e7f9d0fa7aec2a81b79e8623f27f"><span class="std std-ref">bytesTotal</span></a><span></span><span class="p">;</span>
-    <span class="n">uint64</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1acbb1ba8556651d7b00d268c01c7c5029"><span class="std std-ref">bytesFree</span></a><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a29940ae63ec06c9998bba873e25407ad"><span class="std std-ref">uint64</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1a7d14e7f9d0fa7aec2a81b79e8623f27f"><span class="std std-ref">bytesTotal</span></a><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a29940ae63ec06c9998bba873e25407ad"><span class="std std-ref">uint64</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-volume-info-1acbb1ba8556651d7b00d268c01c7c5029"><span class="std std-ref">bytesFree</span></a><span></span><span class="p">;</span>
 <span class="p">};</span></pre>
 </section>
 <section id="detailed-documentation">
@@ -146,9 +147,9 @@
 <p>Basic volume information.</p>
 <section id="fields">
 <h3>Fields<a class="headerlink" href="#fields" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1ac765329451135abec74c45e1897abf26"><span id="index-1"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">type</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1ac765329451135abec74c45e1897abf26"><span id="index-1"></span><span></span><span class="kt">int</span> <span class="n">type</span></pre>
 <p>see <a class="reference internal" href="enum_CCL_VolumeInfo_Type.html#doxid-struct-c-c-l-1-1-volume-info-1a1d1cfd8ffb84e947f82999c682b666a7"><span class="std std-ref">VolumeInfo::Type</span></a></p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span id="index-2"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">flags</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1ac8bf36fe0577cba66bccda3a6f7e80a4"><span id="index-2"></span><span></span><span class="kt">int</span> <span class="n">flags</span></pre>
 <p>volume flags (defined by file system)</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1aefb496121fe8b5b569fb17eb19ae52a1"><span id="index-3"></span><a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <span class="n">subType</span></pre>
 <p>volume sub type (defined by file system)</p>
@@ -156,9 +157,9 @@
 <p>volume label</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1a590f04c87cb4bd10d2c386d7c424af66"><span id="index-5"></span><a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <span class="n">serialNumber</span></pre>
 <p>serial number</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1a7d14e7f9d0fa7aec2a81b79e8623f27f"><span id="index-6"></span><span></span><span class="n">uint64</span> <span class="n">bytesTotal</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1a7d14e7f9d0fa7aec2a81b79e8623f27f"><span id="index-6"></span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a29940ae63ec06c9998bba873e25407ad"><span class="std std-ref">uint64</span></a><span></span> <span class="n">bytesTotal</span></pre>
 <p>total size in bytes</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1acbb1ba8556651d7b00d268c01c7c5029"><span id="index-7"></span><span></span><span class="n">uint64</span> <span class="n">bytesFree</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-volume-info-1acbb1ba8556651d7b00d268c01c7c5029"><span id="index-7"></span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a29940ae63ec06c9998bba873e25407ad"><span class="std std-ref">uint64</span></a><span></span> <span class="n">bytesFree</span></pre>
 <p>number of bytes free</p>
 </section>
 </section>
@@ -176,7 +177,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

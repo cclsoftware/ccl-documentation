@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class Core::Platform::AzureLock &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -135,18 +136,18 @@
 <span class="k">public</span><span class="o">:</span>
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-platform-1-1-azure-lock-1ad81318257fd78328c5c86fa6a3a861dd"><span></span><span class="n">lock</span></span><span></span><span class="p">();</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-platform-1-1-azure-lock-1a1bce49fa09aede86e245a3197d056e33"><span></span><span class="n">tryLock</span></span><span></span><span class="p">();</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-platform-1-1-azure-lock-1a333677ac769a10df2775f24893e07c21"><span></span><span class="n">unlock</span></span><span></span><span class="p">();</span>
+    <span class="k">virtual</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-platform-1-1-azure-lock-1ad81318257fd78328c5c86fa6a3a861dd"><span></span><span class="n">lock</span></span><span></span><span class="p">();</span>
+    <span class="k">virtual</span> <span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-platform-1-1-azure-lock-1a1bce49fa09aede86e245a3197d056e33"><span></span><span class="n">tryLock</span></span><span></span><span class="p">();</span>
+    <span class="k">virtual</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-platform-1-1-azure-lock-1a333677ac769a10df2775f24893e07c21"><span></span><span class="n">unlock</span></span><span></span><span class="p">();</span>
 <span class="p">};</span></pre>
 <section id="inherited-members">
 <h2>Inherited Members<a class="headerlink" href="#inherited-members" title="Link to this heading"></a></h2>
 <pre class="highlight doxyrest-overview-inherited-code-block literal-block"><span></span><span class="k">public</span><span class="o">:</span>
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <a class="reference internal" href="struct_Core_Platform_ILock.html#doxid-struct-core-1-1-platform-1-1-i-lock-1a820f01a693f2f9a8afeb0d62061c1382"><span class="std std-ref">lock</span></a><span></span><span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">bool</span></a><span></span> <a class="reference internal" href="struct_Core_Platform_ILock.html#doxid-struct-core-1-1-platform-1-1-i-lock-1a27ff470ee4f47edaabea29dc27a63544"><span class="std std-ref">tryLock</span></a><span></span><span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <a class="reference internal" href="struct_Core_Platform_ILock.html#doxid-struct-core-1-1-platform-1-1-i-lock-1a31262d17e02fcf1524984b10d72dee3e"><span class="std std-ref">unlock</span></a><span></span><span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
+    <span class="k">virtual</span> <span class="kt">void</span> <a class="reference internal" href="struct_Core_Platform_ILock.html#doxid-struct-core-1-1-platform-1-1-i-lock-1a820f01a693f2f9a8afeb0d62061c1382"><span class="std std-ref">lock</span></a><span></span><span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">bool</span> <a class="reference internal" href="struct_Core_Platform_ILock.html#doxid-struct-core-1-1-platform-1-1-i-lock-1a27ff470ee4f47edaabea29dc27a63544"><span class="std std-ref">tryLock</span></a><span></span><span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+    <span class="k">virtual</span> <span class="kt">void</span> <a class="reference internal" href="struct_Core_Platform_ILock.html#doxid-struct-core-1-1-platform-1-1-i-lock-1a31262d17e02fcf1524984b10d72dee3e"><span class="std std-ref">unlock</span></a><span></span><span class="p">()</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span></pre>
 </section>
 </section>
 
@@ -162,7 +163,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

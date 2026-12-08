@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class CCL::StringBuilder &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -134,9 +135,9 @@
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="#doxid-class-c-c-l-1-1-string-builder-1a0849cdc6b1292303f75ea924378518c7"><span class="std std-ref">PROPERTY_VARIABLE</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">maxItems</span></a><span></span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">MaxItems</span></a><span></span><span class="p">);</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">ItemSeparator</span></a><span></span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-string-builder-1a3c544d8b5584bd41b97e39c6eccf4fdb"><span class="std std-ref">PROPERTY_STRING</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">moreItemsMarker</span></a><span></span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">moreItemsMarker</span></a><span></span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-string-builder-1aeace8326c1fc8446b26dcbbd283d5e16"><span class="std std-ref">addItem</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">text</span><span class="p">);</span>
+    <a class="reference internal" href="#doxid-class-c-c-l-1-1-string-builder-1a0849cdc6b1292303f75ea924378518c7"><span class="std std-ref">PROPERTY_VARIABLE</span></a><span></span> <span class="p">(</span><span class="kt">int</span><span class="p">,</span> <span class="n">maxItems</span><span class="p">,</span> <span class="n">MaxItems</span><span class="p">);</span>
+    <span class="n">ItemSeparator</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-string-builder-1a3c544d8b5584bd41b97e39c6eccf4fdb"><span class="std std-ref">PROPERTY_STRING</span></a><span></span> <span class="p">(</span><span class="n">moreItemsMarker</span><span class="p">,</span> <span class="n">moreItemsMarker</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">void</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-string-builder-1aeace8326c1fc8446b26dcbbd283d5e16"><span class="std std-ref">addItem</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">text</span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 <section id="detailed-documentation">
@@ -144,12 +145,12 @@
 <p>Appends text items to a string, stops when a given number of items is reached.</p>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-string-builder-1a0849cdc6b1292303f75ea924378518c7"><span id="index-1"></span><span></span><span class="n">PROPERTY_VARIABLE</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">maxItems</span></a><span></span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">MaxItems</span></a><span></span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-string-builder-1a0849cdc6b1292303f75ea924378518c7"><span id="index-1"></span><span></span><span class="n">PROPERTY_VARIABLE</span> <span class="p">(</span><span class="kt">int</span><span class="p">,</span> <span class="n">maxItems</span><span class="p">,</span> <span class="n">MaxItems</span><span class="p">)</span></pre>
 <p><a class="reference internal" href="namespace_CCL_Configuration.html#doxid-namespace-c-c-l-1-1-configuration"><span class="std std-ref">Configuration</span></a>.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-string-builder-1a3c544d8b5584bd41b97e39c6eccf4fdb"><span id="index-2"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">ItemSeparator</span></a><span></span> <span class="n">PROPERTY_STRING</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">moreItemsMarker</span></a><span></span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">moreItemsMarker</span></a><span></span><span class="p">)</span> <span class="k">const</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-string-builder-1a3c544d8b5584bd41b97e39c6eccf4fdb"><span id="index-2"></span><span></span><span class="n">ItemSeparator</span> <span class="n">PROPERTY_STRING</span> <span class="p">(</span><span class="n">moreItemsMarker</span><span class="p">,</span> <span class="n">moreItemsMarker</span><span class="p">)</span> <span class="k">const</span></pre>
 <p>&lt; string between items, default: “n”</p>
 <p>Check if at least maxItems were added.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-string-builder-1aeace8326c1fc8446b26dcbbd283d5e16"><span id="index-3"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="n">addItem</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">text</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-string-builder-1aeace8326c1fc8446b26dcbbd283d5e16"><span id="index-3"></span><span></span><span class="kt">void</span> <span class="n">addItem</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">text</span><span class="p">)</span></pre>
 <p>Add a text item if possible.</p>
 </section>
 </section>
@@ -167,7 +168,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

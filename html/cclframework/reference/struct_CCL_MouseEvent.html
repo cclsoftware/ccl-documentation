@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::MouseEvent &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -133,23 +134,23 @@
 
     <span class="c1">// fields</span>
 
-    <span class="n">Point</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-mouse-event-1ac5067f30c15a95aad0acbe4a9f8dc222"><span></span><span class="n">where</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-mouse-event-1a17f9b290f4998412f1edbd23a5b23573"><span class="std std-ref">dragged</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-mouse-event-1a87980f62cbb8c25fc14c24efcebe9df5"><span class="std std-ref">doubleClicked</span></a><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span class="std std-ref">Point</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-mouse-event-1ac5067f30c15a95aad0acbe4a9f8dc222"><span></span><span class="n">where</span></span><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-mouse-event-1a17f9b290f4998412f1edbd23a5b23573"><span class="std std-ref">dragged</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-mouse-event-1a87980f62cbb8c25fc14c24efcebe9df5"><span class="std std-ref">doubleClicked</span></a><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
     <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-mouse-event-1a54e4dea609b6ab0a6820040b7ab67743"><span></span><span class="n">MouseEvent</span></span><span></span> <span class="p">(</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_MouseEvent_EventType.html#doxid-struct-c-c-l-1-1-mouse-event-1a2628ea8d12e8b2563c32f05dc7fff6faaba136c12d0f4bdd27b096ba72ef65d66"><span class="std std-ref">kMouseDown</span></a><span></span><span class="p">,</span>
-        <span class="k">const</span> <span class="n">Point</span><span class="o">&amp;</span> <span class="n">where</span> <span class="o">=</span> <span class="n">Point</span> <span class="p">(),</span>
+        <span class="kt">int</span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_MouseEvent_EventType.html#doxid-struct-c-c-l-1-1-mouse-event-1a2628ea8d12e8b2563c32f05dc7fff6faaba136c12d0f4bdd27b096ba72ef65d66"><span class="std std-ref">kMouseDown</span></a><span></span><span class="p">,</span>
+        <span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span class="std std-ref">Point</span></a><span></span><span class="o">&amp;</span> <span class="n">where</span> <span class="o">=</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span class="std std-ref">Point</span></a><span></span> <span class="p">(),</span>
         <span class="k">const</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span><span class="o">&amp;</span> <span class="n">keys</span> <span class="o">=</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span> <span class="p">(),</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <span class="n">eventTime</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="kt">double</span> <span class="n">eventTime</span> <span class="o">=</span> <span class="mi">0</span>
     <span class="p">);</span>
 
     <span class="c1">// methods</span>
 
-    <span class="n">tbool</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-mouse-event-1aa759a682d6b9b1f05f8ee49042b8ac81"><span class="std std-ref">wasTouchEvent</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <span class="n">tbool</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-mouse-event-1ae0c04fdaa59c5a21e81b8c6c8f2ae907"><span class="std std-ref">wasPenEvent</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-mouse-event-1aa759a682d6b9b1f05f8ee49042b8ac81"><span class="std std-ref">wasTouchEvent</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-mouse-event-1ae0c04fdaa59c5a21e81b8c6c8f2ae907"><span class="std std-ref">wasPenEvent</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
 <span class="p">};</span></pre>
 <section id="inherited-members">
 <h3>Inherited Members<a class="headerlink" href="#inherited-members" title="Link to this heading"></a></h3>
@@ -165,9 +166,9 @@
 
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
+    <span class="kt">double</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span> <a class="reference internal" href="struct_CCL_PointerEvent.html#doxid-struct-c-c-l-1-1-pointer-event-1ad1ed518a41e322c9aa88d498e56e7134"><span class="std std-ref">keys</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="enum_CCL_PointerEvent_InputDevice.html#doxid-struct-c-c-l-1-1-pointer-event-1a81b904903f4bfc430f4794bc3849503b"><span class="std std-ref">InputDevice</span></a><span></span> <a class="reference internal" href="struct_CCL_PointerEvent.html#doxid-struct-c-c-l-1-1-pointer-event-1adad8f029dad2ef9032900aff17a91ea1"><span class="std std-ref">inputDevice</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="struct_CCL_PointerEvent_PenInfo.html#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info"><span class="std std-ref">PenInfo</span></a><span></span> <a class="reference internal" href="struct_CCL_PointerEvent.html#doxid-struct-c-c-l-1-1-pointer-event-1a22373f02a7aecf79a93c759c42ba0f15"><span class="std std-ref">penInfo</span></a><span></span><span class="p">;</span>
@@ -183,19 +184,18 @@
 <section id="detailed-documentation">
 <span id="details-struct-c-c-l-1-1-mouse-event"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
 <p>Mouse Event.</p>
-<p>&lt;&gt;</p>
 <section id="fields">
 <h3>Fields<a class="headerlink" href="#fields" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-mouse-event-1a17f9b290f4998412f1edbd23a5b23573"><span id="index-1"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">dragged</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-mouse-event-1a17f9b290f4998412f1edbd23a5b23573"><span id="index-1"></span><span></span><span class="kt">int</span> <span class="n">dragged</span></pre>
 <p>-1: not checked yet, 0: not dragged, 1: dragged</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-mouse-event-1a87980f62cbb8c25fc14c24efcebe9df5"><span id="index-2"></span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">doubleClicked</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-mouse-event-1a87980f62cbb8c25fc14c24efcebe9df5"><span id="index-2"></span><span></span><span class="kt">int</span> <span class="n">doubleClicked</span></pre>
 <p>-1: not checked yet, 0: no doubleclick, 1: doubleClicked</p>
 </section>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-mouse-event-1aa759a682d6b9b1f05f8ee49042b8ac81"><span id="index-3"></span><span></span><span class="n">tbool</span> <span class="n">wasTouchEvent</span> <span class="p">()</span> <span class="k">const</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-mouse-event-1aa759a682d6b9b1f05f8ee49042b8ac81"><span id="index-3"></span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <span class="n">wasTouchEvent</span> <span class="p">()</span> <span class="k">const</span></pre>
 <p>mouse event originates from a touch event</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-mouse-event-1ae0c04fdaa59c5a21e81b8c6c8f2ae907"><span id="index-4"></span><span></span><span class="n">tbool</span> <span class="n">wasPenEvent</span> <span class="p">()</span> <span class="k">const</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-mouse-event-1ae0c04fdaa59c5a21e81b8c6c8f2ae907"><span id="index-4"></span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a0014d6e5b33789d09adacc8785563998"><span class="std std-ref">tbool</span></a><span></span> <span class="n">wasPenEvent</span> <span class="p">()</span> <span class="k">const</span></pre>
 <p>mouse event originates from a pen event</p>
 </section>
 </section>
@@ -213,7 +213,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

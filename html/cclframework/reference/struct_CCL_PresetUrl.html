@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::PresetUrl &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -126,9 +127,9 @@
 <span class="p">{</span>
     <span class="c1">// methods</span>
 
-    <span class="k">static</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-preset-url-1a4b94dffd939ede0b565404bb9a234fa7"><span></span><span class="n">setSubPresetIndex</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IUrl.html#doxid-struct-c-c-l-1-1-i-url"><span class="std std-ref">IUrl</span></a><span></span><span class="o">&amp;</span> <span class="n">url</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">presetIndex</span><span class="p">);</span>
-    <span class="k">static</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-preset-url-1a8c29e5f9c50d69dbf890185bb236ac07"><span></span><span class="n">getSubPresetIndex</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1aa15c234174ac53794430248181764561"><span class="std std-ref">UrlRef</span></a><span></span> <span class="n">url</span><span class="p">);</span>
-    <span class="k">static</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-preset-url-1a11ea778fa0faaf9789fcfdeca9a4ed5d"><span></span><span class="n">removeSubPresetIndex</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IUrl.html#doxid-struct-c-c-l-1-1-i-url"><span class="std std-ref">IUrl</span></a><span></span><span class="o">&amp;</span> <span class="n">url</span><span class="p">);</span>
+    <span class="k">static</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-preset-url-1a4b94dffd939ede0b565404bb9a234fa7"><span></span><span class="n">setSubPresetIndex</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IUrl.html#doxid-struct-c-c-l-1-1-i-url"><span class="std std-ref">IUrl</span></a><span></span><span class="o">&amp;</span> <span class="n">url</span><span class="p">,</span> <span class="kt">int</span> <span class="n">presetIndex</span><span class="p">);</span>
+    <span class="k">static</span> <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-preset-url-1a8c29e5f9c50d69dbf890185bb236ac07"><span></span><span class="n">getSubPresetIndex</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1aa15c234174ac53794430248181764561"><span class="std std-ref">UrlRef</span></a><span></span> <span class="n">url</span><span class="p">);</span>
+    <span class="k">static</span> <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-preset-url-1a11ea778fa0faaf9789fcfdeca9a4ed5d"><span></span><span class="n">removeSubPresetIndex</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IUrl.html#doxid-struct-c-c-l-1-1-i-url"><span class="std std-ref">IUrl</span></a><span></span><span class="o">&amp;</span> <span class="n">url</span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -144,7 +145,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

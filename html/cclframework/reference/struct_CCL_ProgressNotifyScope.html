@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::ProgressNotifyScope &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -120,7 +121,6 @@
 <span id="doxid-struct-c-c-l-1-1-progress-notify-scope"></span><span id="index-0"></span><h1>struct CCL::ProgressNotifyScope<a class="headerlink" href="#struct-ccl-progressnotifyscope" title="Link to this heading"></a></h1>
 <div class="toctree-wrapper compound">
 </div>
-<p>&lt;&gt;</p>
 <pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="cp">#include</span> <span class="cpf">&lt;iprogress.h&gt;</span>
 
 <span class="k">struct</span> <span class="n">ProgressNotifyScope</span>
@@ -136,14 +136,14 @@
     <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-progress-notify-scope-1a611bfe11e2615e8096bb5614e1c840c4"><span></span><span class="n">ProgressNotifyScope</span></span><span></span> <span class="p">(</span>
         <a class="reference internal" href="struct_CCL_IProgressProvider.html#doxid-struct-c-c-l-1-1-i-progress-provider"><span class="std std-ref">IProgressProvider</span></a><span></span><span class="o">*</span> <span class="n">progressProvider</span><span class="p">,</span>
         <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1ad320823c69b1ca0765cac9648adfc907"><span class="std std-ref">StringRef</span></a><span></span> <span class="n">title</span><span class="p">,</span>
-        <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">canCancel</span> <span class="o">=</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">true</span></a><span></span>
+        <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">canCancel</span> <span class="o">=</span> <span class="nb">true</span>
     <span class="p">);</span>
 
     <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-progress-notify-scope-1a361710f000d33b4917df5e925b2eb651"><span></span><span class="n">ProgressNotifyScope</span></span><span></span> <span class="p">(</span><span class="n">ProgressNotifyScope</span><span class="o">&amp;</span> <span class="n">parent</span><span class="p">);</span>
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-progress-notify-scope-1a6dfe1abe0d1eb3ddc1ca081de98b5342"><span></span><span class="n">finish</span></span><span></span> <span class="p">();</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-progress-notify-scope-1a6dfe1abe0d1eb3ddc1ca081de98b5342"><span></span><span class="n">finish</span></span><span></span> <span class="p">();</span>
     <a class="reference internal" href="struct_CCL_IProgressNotify.html#doxid-struct-c-c-l-1-1-i-progress-notify"><span class="std std-ref">IProgressNotify</span></a><span></span><span class="o">*</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-progress-notify-scope-1a399c5f699975af40e3d64d3161c962d2"><span></span><span class="k">operator</span> <span class="o">-&gt;</span></span><span></span> <span class="p">();</span>
     <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-progress-notify-scope-1aa37c126b23a9b97e8540ead576444a3e"><span></span><span class="k">operator</span> <span class="n">IProgressNotify</span> <span class="o">*</span></span><span></span> <span class="p">();</span>
 <span class="p">};</span></pre>
@@ -161,7 +161,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class Core::Text::GraphemeIterator &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -138,16 +139,16 @@
 <span class="k">public</span><span class="o">:</span>
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1ae4ec391eca85112c92c0fb40f6ea57ad"><span></span><span class="n">GraphemeIterator</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1ae28fd978239d1b874239a7573f522d"><span class="std std-ref">UStringPtr</span></a><span></span> <span class="n">text</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">length</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">position</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1ae4ec391eca85112c92c0fb40f6ea57ad"><span></span><span class="n">GraphemeIterator</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1ae28fd978239d1b874239a7573f522d"><span class="std std-ref">UStringPtr</span></a><span></span> <span class="n">text</span><span class="p">,</span> <span class="kt">int</span> <span class="n">length</span><span class="p">,</span> <span class="kt">int</span> <span class="n">position</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a6c9c9aa34f1ae28cd7a4f150e2df8201"><span></span><span class="n">getPosition</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a1aa68f77243229daea38d59bc5145d35"><span></span><span class="n">setPosition</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">position</span><span class="p">);</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a98ea3b074965cad61c303d5000dcb997"><span></span><span class="n">isStart</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1ad432828bdefcb0fd7791f5f9cd7e95a2"><span></span><span class="n">isEnd</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-class-core-1-1-text-1-1-grapheme-iterator-1a4311a28891c362d4d0dd4f748beba33b"><span class="std std-ref">next</span></a><span></span><span class="p">();</span>
-    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-class-core-1-1-text-1-1-grapheme-iterator-1a454464bf1955139acdfb0e695d8664bd"><span class="std std-ref">previous</span></a><span></span><span class="p">();</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a6c9c9aa34f1ae28cd7a4f150e2df8201"><span></span><span class="n">getPosition</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a1aa68f77243229daea38d59bc5145d35"><span></span><span class="n">setPosition</span></span><span></span><span class="p">(</span><span class="kt">int</span> <span class="n">position</span><span class="p">);</span>
+    <span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a98ea3b074965cad61c303d5000dcb997"><span></span><span class="n">isStart</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1ad432828bdefcb0fd7791f5f9cd7e95a2"><span></span><span class="n">isEnd</span></span><span></span><span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="#doxid-class-core-1-1-text-1-1-grapheme-iterator-1a4311a28891c362d4d0dd4f748beba33b"><span class="std std-ref">next</span></a><span></span><span class="p">();</span>
+    <span class="kt">int</span> <a class="reference internal" href="#doxid-class-core-1-1-text-1-1-grapheme-iterator-1a454464bf1955139acdfb0e695d8664bd"><span class="std std-ref">previous</span></a><span></span><span class="p">();</span>
 <span class="p">};</span></pre>
 </section>
 <section id="detailed-documentation">
@@ -156,9 +157,9 @@
 <p>Treats emoji with modifiers, ZWJ sequences, flags, and combining marks as atomic units. The position is given in UTF-16 code units.</p>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a4311a28891c362d4d0dd4f748beba33b"><span id="index-1"></span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">next</span><span class="p">()</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a4311a28891c362d4d0dd4f748beba33b"><span id="index-1"></span><span></span><span class="kt">int</span> <span class="n">next</span><span class="p">()</span></pre>
 <p>Move to next grapheme cluster boundary, returns new position.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a454464bf1955139acdfb0e695d8664bd"><span id="index-2"></span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ae7c9cd658cc6c090cff428a3e43f7ba5"><span class="std std-ref">int</span></a><span></span> <span class="n">previous</span><span class="p">()</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-core-1-1-text-1-1-grapheme-iterator-1a454464bf1955139acdfb0e695d8664bd"><span id="index-2"></span><span></span><span class="kt">int</span> <span class="n">previous</span><span class="p">()</span></pre>
 <p>Move to previous grapheme cluster boundary, returns new position.</p>
 </section>
 </section>
@@ -176,7 +177,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

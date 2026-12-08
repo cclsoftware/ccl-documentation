@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::Profiler::TimeAccumulator &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -126,35 +127,35 @@
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a0f9095a22b8368b9fc147fe97f745290"><span></span><span class="n">elapsed</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a15a0c65c166603403af08bd98b38f7fd"><span></span><span class="n">variance</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a45314566a84a31f43e6435d1eb24d4ec"><span></span><span class="n">start</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a1d10e252e778731e59f0f71afd7e727e"><span></span><span class="n">iterations</span></span><span></span><span class="p">;</span>
+    <span class="kt">double</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a0f9095a22b8368b9fc147fe97f745290"><span></span><span class="n">elapsed</span></span><span></span><span class="p">;</span>
+    <span class="kt">double</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a15a0c65c166603403af08bd98b38f7fd"><span></span><span class="n">variance</span></span><span></span><span class="p">;</span>
+    <span class="kt">double</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a45314566a84a31f43e6435d1eb24d4ec"><span></span><span class="n">start</span></span><span></span><span class="p">;</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a1d10e252e778731e59f0f71afd7e727e"><span></span><span class="n">iterations</span></span><span></span><span class="p">;</span>
     <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1ab3f078684998b83967d507d0f453f454"><span></span><span class="n">verbose</span></span><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1af48d1cdcc19171a4cf25a161f9f9c1b7"><span></span><span class="n">TimeAccumulator</span></span><span></span> <span class="p">(</span><span class="n">CStringPtr</span> <span class="n">name</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">,</span> <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">verbose</span> <span class="o">=</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">true</span></a><span></span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1af48d1cdcc19171a4cf25a161f9f9c1b7"><span></span><span class="n">TimeAccumulator</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">name</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">,</span> <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">verbose</span> <span class="o">=</span> <span class="nb">true</span><span class="p">);</span>
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1ab0bdf5cca484fb2ba637c39384b27fb2"><span></span><span class="n">begin</span></span><span></span> <span class="p">();</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1aaf81d3fdaf258088d7692fa70cece087"><span></span><span class="n">end</span></span><span></span> <span class="p">();</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a6396a868c5e086271e604699603ed7b6"><span></span><span class="n">getStdDev</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a6ff4474e698c3b9266d32047ab55eab4"><span></span><span class="n">getAverage</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1ad20897c5c8bd47f5d4005989bead0e55"><span></span><span class="n">reset</span></span><span></span> <span class="p">();</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a388f572c62279f839ee138a9afbdeeb5"><span></span><span class="n">print</span></span><span></span> <span class="p">();</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1ab0bdf5cca484fb2ba637c39384b27fb2"><span></span><span class="n">begin</span></span><span></span> <span class="p">();</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1aaf81d3fdaf258088d7692fa70cece087"><span></span><span class="n">end</span></span><span></span> <span class="p">();</span>
+    <span class="kt">double</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a6396a868c5e086271e604699603ed7b6"><span></span><span class="n">getStdDev</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">double</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a6ff4474e698c3b9266d32047ab55eab4"><span></span><span class="n">getAverage</span></span><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1ad20897c5c8bd47f5d4005989bead0e55"><span></span><span class="n">reset</span></span><span></span> <span class="p">();</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-profiler-1-1-time-accumulator-1a388f572c62279f839ee138a9afbdeeb5"><span></span><span class="n">print</span></span><span></span> <span class="p">();</span>
 <span class="p">};</span></pre>
 <section id="inherited-members">
 <h2>Inherited Members<a class="headerlink" href="#inherited-members" title="Link to this heading"></a></h2>
 <pre class="highlight doxyrest-overview-inherited-code-block literal-block"><span></span><span class="k">public</span><span class="o">:</span>
     <span class="c1">// fields</span>
 
-    <span class="n">CStringPtr</span> <a class="reference internal" href="struct_CCL_Profiler_Primitive.html#doxid-struct-c-c-l-1-1-profiler-1-1-primitive-1aeeb0db1c59c8b0f0f13d8cfa611b203d"><span class="std std-ref">name</span></a><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <a class="reference internal" href="struct_CCL_Profiler_Primitive.html#doxid-struct-c-c-l-1-1-profiler-1-1-primitive-1aeeb0db1c59c8b0f0f13d8cfa611b203d"><span class="std std-ref">name</span></a><span></span><span class="p">;</span>
 
     <span class="c1">// methods</span>
 
-    <span class="n">CStringPtr</span> <a class="reference internal" href="struct_CCL_Profiler_Primitive.html#doxid-struct-c-c-l-1-1-profiler-1-1-primitive-1acbea4c315198e69750d71b210bb6da3c"><span class="std std-ref">getName</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span></pre>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <a class="reference internal" href="struct_CCL_Profiler_Primitive.html#doxid-struct-c-c-l-1-1-profiler-1-1-primitive-1acbea4c315198e69750d71b210bb6da3c"><span class="std std-ref">getName</span></a><span></span> <span class="p">()</span> <span class="k">const</span><span class="p">;</span></pre>
 </section>
 </section>
 
@@ -170,7 +171,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

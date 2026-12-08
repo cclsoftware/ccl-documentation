@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class CCL::FontParamHelper &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -157,7 +160,7 @@
 <span class="k">public</span><span class="o">:</span>
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-font-param-helper-1a383e621c74469e4a4a81e92e6aadeaca"><span></span><span class="n">FontParamHelper</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">collectFlags</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-font-param-helper-1a383e621c74469e4a4a81e92e6aadeaca"><span></span><span class="n">FontParamHelper</span></span><span></span> <span class="p">(</span><span class="kt">int</span> <span class="n">collectFlags</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
     <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-font-param-helper-1a1e3a60226f6c83db2ff57d2393b672a5"><span></span><span class="n">FontParamHelper</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IFontTable.html#doxid-struct-c-c-l-1-1-i-font-table"><span class="std std-ref">IFontTable</span></a><span></span><span class="o">*</span> <span class="n">fontTable</span><span class="p">);</span>
 
     <span class="c1">// methods</span>
@@ -168,9 +171,9 @@
         <span class="k">const</span> <a class="reference internal" href="class_CCL_Font.html#doxid-class-c-c-l-1-1-font"><span class="std std-ref">Font</span></a><span></span><span class="o">&amp;</span> <span class="n">font</span>
     <span class="p">)</span> <span class="k">const</span><span class="p">;</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-font-param-helper-1af7d3d9a2f315bf23c1551010aeada146"><span></span><span class="n">updateFonts</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">fontParam</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-font-param-helper-1a369722924242805aee68511adb66ac5a"><span></span><span class="n">updateStyles</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">styleParam</span><span class="p">,</span> <span class="k">const</span> <a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">fontParam</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">tresult</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-font-param-helper-1a8f2665b8b15d3127b44886c3386bc032"><span></span><span class="n">getExampleText</span></span><span></span> <span class="p">(</span><a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span><span class="o">&amp;</span> <span class="n">text</span><span class="p">,</span> <a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">fontParam</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-font-param-helper-1af7d3d9a2f315bf23c1551010aeada146"><span></span><span class="n">updateFonts</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">fontParam</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-font-param-helper-1a369722924242805aee68511adb66ac5a"><span></span><span class="n">updateStyles</span></span><span></span> <span class="p">(</span><a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">styleParam</span><span class="p">,</span> <span class="k">const</span> <a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">fontParam</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <span class="n">tresult</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-font-param-helper-1a8f2665b8b15d3127b44886c3386bc032"><span></span><span class="n">getExampleText</span></span><span></span> <span class="p">(</span><a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span><span class="o">&amp;</span> <span class="n">text</span><span class="p">,</span> <a class="reference internal" href="struct_CCL_IParameter.html#doxid-struct-c-c-l-1-1-i-parameter"><span class="std std-ref">IParameter</span></a><span></span><span class="o">*</span> <span class="n">fontParam</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -186,7 +189,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

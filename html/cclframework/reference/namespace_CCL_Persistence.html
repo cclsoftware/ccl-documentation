@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace CCL::Persistence &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -154,7 +157,7 @@
 
 <span class="c1">// typedefs</span>
 
-<span class="k">typedef</span> <span class="n">int64</span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-persistence-1a50a2ecee30493aceeed9ce6feaf392e3"><span></span><span class="n">ObjectID</span></span><span></span><span class="p">;</span>
+<span class="k">typedef</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-persistence-1a50a2ecee30493aceeed9ce6feaf392e3"><span></span><span class="n">ObjectID</span></span><span></span><span class="p">;</span>
 <span class="k">typedef</span> <span class="n">CompareExpression</span> <span class="o">&lt;</span><a class="reference internal" href="enum_CCL_Persistence_IExpression_Type.html#doxid-struct-c-c-l-1-1-persistence-1-1-i-expression-1a1d1cfd8ffb84e947f82999c682b666a7a12be6b794a3055020b3d64ae5e14ec13"><span class="std std-ref">IExpression::kEquals</span></a><span></span><span class="o">&gt;</span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-persistence-1aaccbcae6fa38450fa2609c1b784c0ef5"><span></span><span class="n">EqualsExpression</span></span><span></span><span class="p">;</span>
 <span class="k">typedef</span> <span class="n">CompareExpression</span> <span class="o">&lt;</span><a class="reference internal" href="enum_CCL_Persistence_IExpression_Type.html#doxid-struct-c-c-l-1-1-persistence-1-1-i-expression-1a1d1cfd8ffb84e947f82999c682b666a7af9e6c7ebd4845bfb7bf8af942a61720a"><span class="std std-ref">IExpression::kNonEquals</span></a><span></span><span class="o">&gt;</span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-persistence-1af10096e8f7f249a2e094882977904760"><span></span><span class="n">NonEqualsExpression</span></span><span></span><span class="p">;</span>
 <span class="k">typedef</span> <span class="n">CompareExpression</span> <span class="o">&lt;</span><a class="reference internal" href="enum_CCL_Persistence_IExpression_Type.html#doxid-struct-c-c-l-1-1-persistence-1-1-i-expression-1a1d1cfd8ffb84e947f82999c682b666a7a523ab2336648fdecca97590193b1da94"><span class="std std-ref">IExpression::kGreaterThan</span></a><span></span><span class="o">&gt;</span> <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-persistence-1a9be4173bc928cca41f225face228bb4d"><span></span><span class="n">GreaterExpression</span></span><span></span><span class="p">;</span>
@@ -168,7 +171,7 @@
 
 <span class="k">enum</span>
 <span class="p">{</span>
-    <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-persistence-1a6b7b47dd702d9e331586d485013fd1eaa5ce9b39cea863f16458b374d2a3a0814"><span></span><span class="n">kInvalidOID</span></span><span></span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span>
+    <span class="doxyrest-code-target target" id="doxid-namespace-c-c-l-1-1-persistence-1a6e0ff0311854a6c18425bcab269ddcbfa5ce9b39cea863f16458b374d2a3a0814"><span></span><span class="n">kInvalidOID</span></span><span></span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span>
 <span class="p">};</span>
 
 <span class="k">enum</span> <a class="reference internal" href="enum_CCL_Persistence_MemberFlags.html#doxid-namespace-c-c-l-1-1-persistence-1a193de71a9c64f0fd2ae0991857a93366"><span class="std std-ref">MemberFlags</span></a><span></span><span class="p">;</span>
@@ -231,7 +234,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::PointF4D &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -120,22 +121,22 @@
 <span id="doxid-struct-c-c-l-1-1-point-f4-d"></span><span id="index-0"></span><h1>struct CCL::PointF4D<a class="headerlink" href="#struct-ccl-pointf4d" title="Link to this heading"></a></h1>
 <div class="toctree-wrapper compound">
 </div>
-<p>4D Point with float coordinates.</p>
+<p>4D <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1af09b631d934be68e1425207de8710b39"><span class="std std-ref">Point</span></a> with float coordinates.</p>
 <pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="cp">#include</span> <span class="cpf">&lt;point3d.h&gt;</span>
 
 <span class="k">struct</span> <span class="n">PointF4D</span>
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <span class="n">CoordF</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a106398817bc9f58b8f6be6675bde30e3"><span></span><span class="n">x</span></span><span></span><span class="p">;</span>
-    <span class="n">CoordF</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a6a352f0b73ee60be9d2de27c22f4942e"><span></span><span class="n">y</span></span><span></span><span class="p">;</span>
-    <span class="n">CoordF</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a71731227dcfb56cec5d293da553f20e6"><span></span><span class="n">z</span></span><span></span><span class="p">;</span>
-    <span class="n">CoordF</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a89b0ccab769d12c25de7b0aaf7538041"><span></span><span class="n">w</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a106398817bc9f58b8f6be6675bde30e3"><span></span><span class="n">x</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a6a352f0b73ee60be9d2de27c22f4942e"><span></span><span class="n">y</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a71731227dcfb56cec5d293da553f20e6"><span></span><span class="n">z</span></span><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a89b0ccab769d12c25de7b0aaf7538041"><span></span><span class="n">w</span></span><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
-    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a6e80d07751eb25bd0ef8340fc723e185"><span></span><span class="n">PointF4D</span></span><span></span> <span class="p">(</span><span class="n">CoordF</span> <span class="n">x</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">CoordF</span> <span class="n">y</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">CoordF</span> <span class="n">z</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="n">CoordF</span> <span class="n">w</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
-    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1aeb82c47aae07104e285c53a5646d91d0"><span></span><span class="n">PointF4D</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a005df6ff49c9032ccefbee3c0ff596c2"><span class="std std-ref">PointF3DRef</span></a><span></span> <span class="n">rhs</span><span class="p">,</span> <span class="n">CoordF</span> <span class="n">w</span> <span class="o">=</span> <span class="mi">1</span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1a6e80d07751eb25bd0ef8340fc723e185"><span></span><span class="n">PointF4D</span></span><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span> <span class="n">x</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span> <span class="n">y</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span> <span class="n">z</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span> <span class="n">w</span> <span class="o">=</span> <span class="mi">0</span><span class="p">);</span>
+    <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-point-f4-d-1aeb82c47aae07104e285c53a5646d91d0"><span></span><span class="n">PointF4D</span></span><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a005df6ff49c9032ccefbee3c0ff596c2"><span class="std std-ref">PointF3DRef</span></a><span></span> <span class="n">rhs</span><span class="p">,</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1ac6d72fc2af20980d49027afb0cd9a3cd"><span class="std std-ref">CoordF</span></a><span></span> <span class="n">w</span> <span class="o">=</span> <span class="mi">1</span><span class="p">);</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -151,7 +152,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Introduction &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -106,34 +106,35 @@
              
   <section id="introduction">
 <h1>Introduction<a class="headerlink" href="#introduction" title="Link to this heading"></a></h1>
-<p>The Core Library is a self-contained part of the CCL Cross-platform Framework. It can be used for small cross-platform software projects, or for application development on RTOS-based embedded platforms with limited memory and processing resources. It follows the same design principles as its bigger sibling to make it easy for developers to switch between firmware and desktop/mobile app development.</p>
-<p>The library has a dedicated low-level abstraction so that adding support for new platforms is straightforward. As of 2026, the following operating systems are supported out of the box:</p>
+<p>The Core Library is a self-contained part of Crystal Class Library (CCL). It can be used for small cross-platform software projects, or for application development on RTOS-based embedded platforms with limited memory and processing resources. It follows the same design principles as CCL, making it easy for developers to move between firmware and desktop/mobile app development.</p>
+<p>The library has a dedicated low-level platform abstraction layer, which makes adding support for new platforms straightforward. As of 2026, the following platforms are supported out of the box:</p>
 <ul class="simple">
 <li><p>Windows (based on Win32)</p></li>
 <li><p>macOS and iOS/iPadOS (based on Cocoa)</p></li>
 <li><p>Linux (desktop and embedded)</p></li>
-<li><p>Android (via JNI, requires all of CCL)</p></li>
+<li><p>Android (via JNI, requires the full CCL framework)</p></li>
+<li><p>WebAssembly (based on Emscripten)</p></li>
 <li><p>Zephyr</p></li>
 <li><p>Azure RTOS</p></li>
 <li><p>Little Kernel</p></li>
 <li><p>CMSIS RTOS</p></li>
 <li><p>CrossWorks Tasking Library (CTL)</p></li>
 </ul>
-<p>The first version of CCL was created by Matthias Juwan in 1999. The framework is distributed and maintained by CCL Software Licensing GmbH. PreSonus is a contributor since 2009. For more information and licensing terms and conditions, please visit <a class="reference external" href="https://ccl.dev">ccl.dev</a>.</p>
+<p>The first version of CCL was created by Matthias Juwan in 1999. The framework is distributed and maintained by CCL Software Licensing GmbH, with PreSonus contributing to its development since 2009. For more information, including licensing terms, visit <a class="reference external" href="https://ccl.dev">ccl.dev</a>.</p>
 <section id="relation-between-core-and-ccl">
 <h2>Relation between Core and CCL<a class="headerlink" href="#relation-between-core-and-ccl" title="Link to this heading"></a></h2>
-<p>Most classes in the <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="reference/group_core.html#doxid-group-core"><span class="std std-ref"><span class="pre">Core</span></span></a></code> namespace are either imported into the <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../cclframework/reference/group_ccl.html#doxid-group-ccl"><span class="std std-ref"><span class="pre">CCL</span></span></a></code> namespace or serve as base classes for their equivalents in CCL. Any changes made to <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="reference/group_core.html#doxid-group-core"><span class="std std-ref"><span class="pre">Core</span></span></a></code> classes need to be checked for compatibility with CCL. The naming scheme and folder structure might seem at little awkward at first, but it illustrates the module relationship between the framework libraries, and it is used to avoid name clashes at class and filename level.</p>
-<p>Here’s a quick, non-exhaustive overview of the folder and class relationships:</p>
+<p>Most classes in the <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="reference/group_core.html#doxid-group-core"><span class="std std-ref"><span class="pre">Core</span></span></a></code> namespace are either imported into the <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../cclframework/reference/group_ccl.html#doxid-group-ccl"><span class="std std-ref"><span class="pre">CCL</span></span></a></code> namespace or serve as base classes for their equivalents in CCL. Any changes made to <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="reference/group_core.html#doxid-group-core"><span class="std std-ref"><span class="pre">Core</span></span></a></code> classes must be checked for compatibility with CCL. The naming scheme and folder structure might seem a little awkward at first, but they reflect the relationships between the framework libraries and avoid name clashes at the class and file name level.</p>
+<p>Here’s a quick, non-exhaustive overview of the folder and library relationships:</p>
 <ul class="simple">
-<li><p>Files from “core/public” can be referenced from files in “ccl/public”</p></li>
-<li><p>Files in “core/gui” correspond to the <strong>cclgui</strong> shared library</p></li>
-<li><p>Files in “core/system” correspond to the <strong>cclsystem</strong> shared library</p></li>
-<li><p>Files in “core/network” correspond to the <strong>cclnet</strong> shared library</p></li>
-<li><p>Files in “core/text” correspond to the <strong>ccltext</strong> shared library</p></li>
+<li><p>Files in <code class="docutils literal notranslate"><span class="pre">core/public</span></code> can be included from <code class="docutils literal notranslate"><span class="pre">ccl/public</span></code></p></li>
+<li><p>Files in <code class="docutils literal notranslate"><span class="pre">core/gui</span></code> correspond to the <strong>cclgui</strong> dynamic library</p></li>
+<li><p>Files in <code class="docutils literal notranslate"><span class="pre">core/system</span></code> correspond to the <strong>cclsystem</strong> dynamic library</p></li>
+<li><p>Files in <code class="docutils literal notranslate"><span class="pre">core/network</span></code> correspond to the <strong>cclnet</strong> dynamic library</p></li>
+<li><p>Files in <code class="docutils literal notranslate"><span class="pre">core/text</span></code> correspond to the <strong>ccltext</strong> dynamic library</p></li>
 </ul>
 <section id="core-portable">
 <h3>Core::Portable<a class="headerlink" href="#core-portable" title="Link to this heading"></a></h3>
-<p>Contains classes for standalone use (without all of CCL) or use in embedded systems. Implementations are platform-agnostic. Uses simplified CCL equivalent types to fit firmware development needs.</p>
+<p>Contains classes for standalone use (without the full CCL framework) or for use on embedded systems. The implementations are platform-agnostic and use simplified equivalents of CCL types to suit firmware development.</p>
 </section>
 <section id="core-platform">
 <h3>Core::Platform<a class="headerlink" href="#core-platform" title="Link to this heading"></a></h3>
@@ -152,19 +153,19 @@
 <tr class="row-even"><td><p><em>shared</em></p></td>
 <td><p>Common APIs.</p></td>
 </tr>
-<tr class="row-odd"><td><p><em>shared/[platform]</em></p></td>
-<td><p>Platform specific classes wrapping native implementations.</p></td>
+<tr class="row-odd"><td><p><em>[platform]</em></p></td>
+<td><p>Platform-specific classes wrapping native implementations.</p></td>
 </tr>
-<tr class="row-even"><td><p><em>shared/[multi-platform]</em></p></td>
-<td><p>Additional wrappers leveraging standard multi-platform libraries or interfaces.</p></td>
+<tr class="row-even"><td><p><em>shared/[library]</em></p></td>
+<td><p>Additional wrappers leveraging standard multi-platform libraries or interfaces (e.g. POSIX, OpenSSL, lwIP, CMSIS).</p></td>
 </tr>
 </tbody>
 </table>
-<p>API subsets and their implementation are defined in <em>platform/corefeatures.h</em>.</p>
+<p>The available API subsets and their implementations are configured in <em>platform/corefeatures.h</em>.</p>
 </section>
 <section id="linking">
 <h3>Linking<a class="headerlink" href="#linking" title="Link to this heading"></a></h3>
-<p>The Core Library is linked statically to <strong>ccltext</strong>, <strong>cclsystem</strong> and <strong>cclnet</strong>, but it is typically not linked to individual applications. A desktop or mobile application can use classes from “core/public” directly. All other classes are considered hidden implementation details of the framework and application code needs to be based on “official” CCL APIs.</p>
+<p>The Core Library is linked statically into <strong>ccltext</strong>, <strong>cclsystem</strong>, and <strong>cclnet</strong>, but it is typically not linked into individual applications. A desktop or mobile application can use classes from <code class="docutils literal notranslate"><span class="pre">core/public</span></code> directly. All other classes are internal implementation details of the framework; application code should use the public CCL APIs instead.</p>
 <p>Examples:</p>
 <ul class="simple">
 <li><p><code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="reference/namespace_Core_Threads.html#doxid-namespace-core-1-1-threads"><span class="std std-ref"><span class="pre">Core::Threads</span></span></a></code> namespace is imported into <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../cclframework/reference/namespace_CCL_Threading.html#doxid-namespace-c-c-l-1-1-threading"><span class="std std-ref"><span class="pre">CCL::Threading</span></span></a></code> namespace</p></li>
@@ -175,7 +176,6 @@
 <li><p><code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../cclframework/reference/class_CCL_CString.html#doxid-class-c-c-l-1-1-c-string"><span class="std std-ref"><span class="pre">CCL::CString</span></span></a></code> is derived from <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="reference/class_Core_CStringTraits.html#doxid-class-core-1-1-c-string-traits"><span class="std std-ref"><span class="pre">Core::CStringTraits</span></span></a></code></p></li>
 <li><p><code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../cclframework/reference/class_CCL_MutableCString.html#doxid-class-c-c-l-1-1-mutable-c-string"><span class="std std-ref"><span class="pre">CCL::MutableCString</span></span></a></code> is derived from <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="reference/class_Core_MutableCStringTraits.html#doxid-class-core-1-1-mutable-c-string-traits"><span class="std std-ref"><span class="pre">Core::MutableCStringTraits</span></span></a></code></p></li>
 <li><p><code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="reference/class_Core_Vector.html#doxid-class-core-1-1-vector"><span class="std std-ref"><span class="pre">Core::Vector</span></span></a></code> and <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="reference/class_Core_LinkedList.html#doxid-class-core-1-1-linked-list"><span class="std std-ref"><span class="pre">Core::LinkedList</span></span></a></code> are imported directly into the <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../cclframework/reference/group_ccl.html#doxid-group-ccl"><span class="std std-ref"><span class="pre">CCL</span></span></a></code> namespace</p></li>
-<li><p>etc.</p></li>
 </ul>
 </section>
 </section>
@@ -193,7 +193,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Profiling &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -206,7 +206,7 @@
 <span class="p">}</span>
 </pre></div>
 </div>
-<p>In this example the application uses the <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../reference/class_Core_Portable_PerformanceProfiler.html#doxid-class-core-1-1-portable-1-1-performance-profiler"><span class="std std-ref"><span class="pre">Core::Portable::PerformanceProfiler</span></span></a></code> class to gather information about the performance of the two threads that process realtime data and draw graphics. In each thread the <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../reference/class_Core_TimedInterval.html#doxid-class-core-1-1-timed-interval"><span class="std std-ref"><span class="pre">Core::TimedInterval</span></span></a></code> template class is used to automatically start and stop profiling the code in the current scope. The <code class="docutils literal notranslate"><span class="pre">interval</span></code> object takes a pointer to the <code class="docutils literal notranslate"><span class="pre">PerformanceProfiler</span></code> class that receives the profiling data and an identifier.</p>
+<p>In this example the application uses the <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../reference/class_Core_Portable_PerformanceProfiler.html#doxid-class-core-1-1-portable-1-1-performance-profiler"><span class="std std-ref"><span class="pre">Core::Portable::PerformanceProfiler</span></span></a></code> class to gather information about the performance of the two threads that process realtime data and draw graphics. In each thread the <code class="doxyrest-cref docutils literal notranslate"><a class="reference internal" href="../reference/class_Core_TimedInterval-2.html#doxid-class-core-1-1-timed-interval"><span class="std std-ref"><span class="pre">Core::TimedInterval</span></span></a></code> template class is used to automatically start and stop profiling the code in the current scope. The <code class="docutils literal notranslate"><span class="pre">interval</span></code> object takes a pointer to the <code class="docutils literal notranslate"><span class="pre">PerformanceProfiler</span></code> class that receives the profiling data and an identifier.</p>
 <p>After the application ran for a sufficient amount of time, the <code class="docutils literal notranslate"><span class="pre">main</span></code> function uses a <code class="doxyrest-cref docutils literal notranslate"><span class="pre">Core::Portable::ProfilerData</span></code> object to fetch the counter information collected so far. For each counter the <code class="doxyrest-cref docutils literal notranslate"><span class="pre">Core::Portable::ProfilerData::getField</span></code> function is returns several data items, for instance, the average execution time in microseconds and its upper and lower bounds which is then printed to the console.</p>
 </section>
 </section>
@@ -223,7 +223,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

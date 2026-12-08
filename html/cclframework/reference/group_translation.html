@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Translation &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -134,15 +135,15 @@
 <span id="details-group-translation"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
 <p>Examples:</p>
 <pre class="highlight literal-block">BEGIN_XSTRINGS<span></span> <span class="p">(</span><span class="s">&quot;MyScope&quot;</span><span class="p">)</span>
-    XSTRING<span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">ThisIsATest</span></a><span></span><span class="p">,</span> <span class="s">&quot;</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">This</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">is</span></a><span></span> <span class="n">a</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">test</span></a><span></span><span class="s">&quot;)</span>
+    XSTRING<span></span> <span class="p">(</span><span class="n">ThisIsATest</span><span class="p">,</span> <span class="s">&quot;This is a test&quot;</span><span class="p">)</span>
 END_XSTRINGS<span></span>
 
-<a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">translatedFromConstant</span></a><span></span> <span class="o">=</span> XSTR<span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">ThisIsATest</span></a><span></span><span class="p">);</span>
+<a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <span class="n">translatedFromConstant</span> <span class="o">=</span> XSTR<span></span> <span class="p">(</span><span class="n">ThisIsATest</span><span class="p">);</span>
 
-<a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">stringToBeTranslated</span></a><span></span><span class="p">;</span>
-<a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">translatedOnTheFly</span></a><span></span> <span class="o">=</span> TRANSLATE<span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">stringToBeTranslated</span></a><span></span><span class="p">);</span>
+<a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <span class="n">stringToBeTranslated</span><span class="p">;</span>
+<a class="reference internal" href="class_CCL_String.html#doxid-class-c-c-l-1-1-string"><span class="std std-ref">String</span></a><span></span> <span class="n">translatedOnTheFly</span> <span class="o">=</span> TRANSLATE<span></span> <span class="p">(</span><span class="n">stringToBeTranslated</span><span class="p">);</span>
 
-<span class="n">CStringPtr</span> <a class="reference internal" href="global.html#doxid-configuration-8cpp-1a6dd412a7f6115234ae7bfc2eea0de113"><span class="std std-ref">key</span></a><span></span> <span class="o">=</span> XSTR_REF<span></span><span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">ThisIsATest</span></a><span></span><span class="p">).</span><span class="n">getKey</span> <span class="p">();</span></pre>
+<a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <a class="reference internal" href="global.html#doxid-configuration-8cpp-1a6dd412a7f6115234ae7bfc2eea0de113"><span class="std std-ref">key</span></a><span></span> <span class="o">=</span> XSTR_REF<span></span><span class="p">(</span><span class="n">ThisIsATest</span><span class="p">).</span><span class="n">getKey</span> <span class="p">();</span></pre>
 </section>
 </section>
 
@@ -158,7 +159,7 @@ END_XSTRINGS<span></span>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

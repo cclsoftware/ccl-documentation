@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>class CCL::CoreStream &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -134,10 +135,10 @@
 
     <span class="c1">// methods</span>
 
-    <span class="k">virtual</span> <span class="n">int64</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-core-stream-1a4e2b15074d3866b4722c2ca07be829ad"><span class="std std-ref">getPosition</span></a><span></span> <span class="p">();</span>
-    <span class="n">int64</span> <span class="doxyrest-code-target target" id="doxid-class-c-c-l-1-1-core-stream-1aa28010a571a2a4d403dc005e273bf5b1"><span></span><span class="n">setPosition</span></span><span></span> <span class="p">(</span><span class="n">int64</span> <span class="n">pos</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">mode</span><span class="p">);</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-core-stream-1a5a477a3a2eaff497ea5dcfeab442dced"><span class="std std-ref">readBytes</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">buffer</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">size</span><span class="p">);</span>
-    <span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-core-stream-1a3ef46a65d44377bc3195054dc2f76629"><span class="std std-ref">writeBytes</span></a><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">buffer</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">size</span><span class="p">);</span>
+    <span class="k">virtual</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-core-stream-1a4e2b15074d3866b4722c2ca07be829ad"><span class="std std-ref">getPosition</span></a><span></span> <span class="p">();</span>
+    <span class="k">virtual</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-core-stream-1aa28010a571a2a4d403dc005e273bf5b1"><span class="std std-ref">setPosition</span></a><span></span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="n">pos</span><span class="p">,</span> <span class="kt">int</span> <span class="n">mode</span><span class="p">);</span>
+    <span class="k">virtual</span> <span class="kt">int</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-core-stream-1a5a477a3a2eaff497ea5dcfeab442dced"><span class="std std-ref">readBytes</span></a><span></span> <span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">buffer</span><span class="p">,</span> <span class="kt">int</span> <span class="n">size</span><span class="p">);</span>
+    <span class="k">virtual</span> <span class="kt">int</span> <a class="reference internal" href="#doxid-class-c-c-l-1-1-core-stream-1a3ef46a65d44377bc3195054dc2f76629"><span class="std std-ref">writeBytes</span></a><span></span> <span class="p">(</span><span class="k">const</span> <span class="kt">void</span><span class="o">*</span> <span class="n">buffer</span><span class="p">,</span> <span class="kt">int</span> <span class="n">size</span><span class="p">);</span>
 <span class="p">};</span></pre>
 <section id="inherited-members">
 <h3>Inherited Members<a class="headerlink" href="#inherited-members" title="Link to this heading"></a></h3>
@@ -158,16 +159,19 @@
 <section id="detailed-documentation">
 <span id="details-class-c-c-l-1-1-core-stream"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
 <p><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core"><span class="std std-ref">Core</span></a> stream adapter class.</p>
-<p>&lt;&gt;</p>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-core-stream-1a4e2b15074d3866b4722c2ca07be829ad"><span id="index-1"></span><span></span><span class="k">virtual</span> <span class="n">int64</span> <span class="n">getPosition</span> <span class="p">()</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-core-stream-1a4e2b15074d3866b4722c2ca07be829ad"><span id="index-1"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="n">getPosition</span> <span class="p">()</span></pre>
 <p>Get current read/write position.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-core-stream-1a5a477a3a2eaff497ea5dcfeab442dced"><span id="index-2"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">readBytes</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">buffer</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">size</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-core-stream-1aa28010a571a2a4d403dc005e273bf5b1"><span id="index-2"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="n">setPosition</span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1aecfc3c54bd29ad5964e1c1c3ccbf89df"><span class="std std-ref">int64</span></a><span></span> <span class="n">pos</span><span class="p">,</span> <span class="kt">int</span> <span class="n">mode</span><span class="p">)</span></pre>
+<p>Set current read/write position.</p>
+<p class="rubric">See also:</p>
+<p>SeekMode</p>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-core-stream-1a5a477a3a2eaff497ea5dcfeab442dced"><span id="index-3"></span><span></span><span class="k">virtual</span> <span class="kt">int</span> <span class="n">readBytes</span> <span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">buffer</span><span class="p">,</span> <span class="kt">int</span> <span class="n">size</span><span class="p">)</span></pre>
 <p>Read data from stream.</p>
 <p class="rubric">Returns:</p>
 <p>number of bytes read or -1 for error</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-core-stream-1a3ef46a65d44377bc3195054dc2f76629"><span id="index-3"></span><span></span><span class="k">virtual</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">writeBytes</span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">void</span></a><span></span><span class="o">*</span> <span class="n">buffer</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">size</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-c-c-l-1-1-core-stream-1a3ef46a65d44377bc3195054dc2f76629"><span id="index-4"></span><span></span><span class="k">virtual</span> <span class="kt">int</span> <span class="n">writeBytes</span> <span class="p">(</span><span class="k">const</span> <span class="kt">void</span><span class="o">*</span> <span class="n">buffer</span><span class="p">,</span> <span class="kt">int</span> <span class="n">size</span><span class="p">)</span></pre>
 <p>Write data to stream.</p>
 <p class="rubric">Returns:</p>
 <p>number of bytes written or -1 for error</p>
@@ -187,7 +191,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

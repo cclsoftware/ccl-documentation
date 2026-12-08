@@ -1,0 +1,272 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CCL-Audio &mdash; CCL Cross-platform Framework Documentation</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
+      <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
+      <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-sphinx_rtd_theme.css?v=b6ca47bd" />
+
+  
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=7f41d439"></script>
+      <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../../_static/target-highlight.js?v=df7d332b"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="namespace CCL::AudioContentTypes" href="namespace_CCL_AudioContentTypes.html" />
+    <link rel="prev" title="class CCL::RootComponent" href="class_CCL_RootComponent.html" />
+    <link href="../../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #293F50" >
+
+          
+          
+          <a href="../../index.html">
+            
+              <img src="../../_static/logo.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Using CCL</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../cclstartguide/index.html">Getting Started with CCL</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../cmakeguide/index.html">CMake Guide</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../index.html">CCL Cross-platform Framework</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../introduction.html">Introduction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../building.html">Building CCL</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../howtos.html">CCL How-tos</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tutorials/index.html">Tutorials</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../details/index.html">CCL in Detail</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../tools.html">CCL Tools</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../cmdtools/index.html">CCL Command-line Tools</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
+<li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4 current"><a class="current reference internal" href="#">CCL-Audio</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_text.html">CCL-Text</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
+<li class="toctree-l3"><a class="reference internal" href="global.html">Global Namespace</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../skinlanguage/index.html">CCL Skin Definition Language</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../corelibrary/index.html">Core Library</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../coreskin/reference/core-skin-elements-classmodel.html">Core Skin Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../extension/index.html">Extension Developer Documentation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Maintaining CCL</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../codestyle/index.html">Coding Conventions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../codereviewguide/index.html">Code Review Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../cclmaintainer/index.html">CCL Maintainer Guide</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #293F50" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">CCL Cross-platform Framework Documentation</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="../index.html">CCL Cross-platform Framework</a></li>
+          <li class="breadcrumb-item"><a href="index.html">API Reference</a></li>
+          <li class="breadcrumb-item"><a href="group_ccl.html">CCL</a></li>
+      <li class="breadcrumb-item active">CCL-Audio</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="ccl-audio">
+<span id="doxid-group-ccl-audio"></span><span id="index-0"></span><h1>CCL-Audio<a class="headerlink" href="#ccl-audio" title="Link to this heading"></a></h1>
+<div class="toctree-wrapper compound">
+</div>
+<p>Audio interfaces and building blocks (ccl/public/audio, ccl/extras/audio).</p>
+<pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="c1">// namespaces</span>
+
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioContentTypes.html#doxid-namespace-c-c-l-1-1-audio-content-types"><span class="std std-ref">CCL::AudioContentTypes</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioDataOpsGeneric.html#doxid-namespace-c-c-l-1-1-audio-data-ops-generic"><span class="std std-ref">CCL::AudioDataOpsGeneric</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioDeviceOptions.html#doxid-namespace-c-c-l-1-1-audio-device-options"><span class="std std-ref">CCL::AudioDeviceOptions</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioParamID.html#doxid-namespace-c-c-l-1-1-audio-param-i-d"><span class="std std-ref">CCL::AudioParamID</span></a><span></span><span class="p">;</span>
+    <span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioParamID_Generator.html#doxid-namespace-c-c-l-1-1-audio-param-i-d-1-1-generator"><span class="std std-ref">CCL::AudioParamID::Generator</span></a><span></span><span class="p">;</span>
+    <span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioParamID_Oscillator.html#doxid-namespace-c-c-l-1-1-audio-param-i-d-1-1-oscillator"><span class="std std-ref">CCL::AudioParamID::Oscillator</span></a><span></span><span class="p">;</span>
+    <span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioParamID_NoiseGenerator.html#doxid-namespace-c-c-l-1-1-audio-param-i-d-1-1-noise-generator"><span class="std std-ref">CCL::AudioParamID::NoiseGenerator</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioPeakDetection.html#doxid-namespace-c-c-l-1-1-audio-peak-detection"><span class="std std-ref">CCL::AudioPeakDetection</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioSampleOpsGeneric.html#doxid-namespace-c-c-l-1-1-audio-sample-ops-generic"><span class="std std-ref">CCL::AudioSampleOpsGeneric</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_AudioVectorOpsGeneric.html#doxid-namespace-c-c-l-1-1-audio-vector-ops-generic"><span class="std std-ref">CCL::AudioVectorOpsGeneric</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_ClassID.html#doxid-namespace-c-c-l-1-1-class-i-d"><span class="std std-ref">CCL::ClassID</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_CurveNames.html#doxid-namespace-c-c-l-1-1-curve-names"><span class="std std-ref">CCL::CurveNames</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_Format.html#doxid-namespace-c-c-l-1-1-format"><span class="std std-ref">CCL::Format</span></a><span></span><span class="p">;</span>
+<span class="k">namespace</span> <a class="reference internal" href="namespace_CCL_SpeakerDef.html#doxid-namespace-c-c-l-1-1-speaker-def"><span class="std std-ref">CCL::SpeakerDef</span></a><span></span><span class="p">;</span>
+
+<span class="c1">// structs</span>
+
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioBlockSizeRange.html#doxid-struct-c-c-l-1-1-audio-block-size-range"><span class="std std-ref">CCL::AudioBlockSizeRange</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioCallbackContext.html#doxid-struct-c-c-l-1-1-audio-callback-context"><span class="std std-ref">CCL::AudioCallbackContext</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioCodecDesc.html#doxid-struct-c-c-l-1-1-audio-codec-desc"><span class="std std-ref">CCL::AudioCodecDesc</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioContentFormat.html#doxid-struct-c-c-l-1-1-audio-content-format"><span class="std std-ref">CCL::AudioContentFormat</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioDeviceComponentDesc.html#doxid-struct-c-c-l-1-1-audio-device-component-desc"><span class="std std-ref">CCL::AudioDeviceComponentDesc</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioLayoutHelper.html#doxid-struct-c-c-l-1-1-audio-layout-helper"><span class="std std-ref">CCL::AudioLayoutHelper</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioParamData.html#doxid-struct-c-c-l-1-1-audio-param-data"><span class="std std-ref">CCL::AudioParamData</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioParamEvent.html#doxid-struct-c-c-l-1-1-audio-param-event"><span class="std std-ref">CCL::AudioParamEvent</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioParamValue.html#doxid-struct-c-c-l-1-1-audio-param-value"><span class="std std-ref">CCL::AudioParamValue</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioPeakDrawArgs.html#doxid-struct-c-c-l-1-1-audio-peak-draw-args"><span class="std std-ref">CCL::AudioPeakDrawArgs</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioPeakDrawIterator.html#doxid-struct-c-c-l-1-1-audio-peak-draw-iterator"><span class="std std-ref">CCL::AudioPeakDrawIterator</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioProcessConfiguration.html#doxid-struct-c-c-l-1-1-audio-process-configuration"><span class="std std-ref">CCL::AudioProcessConfiguration</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioProcessContext.html#doxid-struct-c-c-l-1-1-audio-process-context"><span class="std std-ref">CCL::AudioProcessContext</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioProcessData.html#doxid-struct-c-c-l-1-1-audio-process-data"><span class="std std-ref">CCL::AudioProcessData</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioStreamDescription.html#doxid-struct-c-c-l-1-1-audio-stream-description"><span class="std std-ref">CCL::AudioStreamDescription</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_AudioTransportEvent.html#doxid-struct-c-c-l-1-1-audio-transport-event"><span class="std std-ref">CCL::AudioTransportEvent</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioCodecFactory.html#doxid-struct-c-c-l-1-1-i-audio-codec-factory"><span class="std std-ref">CCL::IAudioCodecFactory</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioComponent.html#doxid-struct-c-c-l-1-1-i-audio-component"><span class="std std-ref">CCL::IAudioComponent</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioContent.html#doxid-struct-c-c-l-1-1-i-audio-content"><span class="std std-ref">CCL::IAudioContent</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioDeviceFactory.html#doxid-struct-c-c-l-1-1-i-audio-device-factory"><span class="std std-ref">CCL::IAudioDeviceFactory</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioDeviceNotificationCallback.html#doxid-struct-c-c-l-1-1-i-audio-device-notification-callback"><span class="std std-ref">CCL::IAudioDeviceNotificationCallback</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioDeviceSpecifics.html#doxid-struct-c-c-l-1-1-i-audio-device-specifics"><span class="std std-ref">CCL::IAudioDeviceSpecifics</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioDisplayLatency.html#doxid-struct-c-c-l-1-1-i-audio-display-latency"><span class="std std-ref">CCL::IAudioDisplayLatency</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioFormatProvider.html#doxid-struct-c-c-l-1-1-i-audio-format-provider"><span class="std std-ref">CCL::IAudioFormatProvider</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioGainNode.html#doxid-struct-c-c-l-1-1-i-audio-gain-node"><span class="std std-ref">CCL::IAudioGainNode</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioGraph.html#doxid-struct-c-c-l-1-1-i-audio-graph"><span class="std std-ref">CCL::IAudioGraph</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioInputNode.html#doxid-struct-c-c-l-1-1-i-audio-input-node"><span class="std std-ref">CCL::IAudioInputNode</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioMeterClient.html#doxid-struct-c-c-l-1-1-i-audio-meter-client"><span class="std std-ref">CCL::IAudioMeterClient</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioMeterNode.html#doxid-struct-c-c-l-1-1-i-audio-meter-node"><span class="std std-ref">CCL::IAudioMeterNode</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioMeterSource.html#doxid-struct-c-c-l-1-1-i-audio-meter-source"><span class="std std-ref">CCL::IAudioMeterSource</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioNode.html#doxid-struct-c-c-l-1-1-i-audio-node"><span class="std std-ref">CCL::IAudioNode</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioOutputNode.html#doxid-struct-c-c-l-1-1-i-audio-output-node"><span class="std std-ref">CCL::IAudioOutputNode</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioPanNode.html#doxid-struct-c-c-l-1-1-i-audio-pan-node"><span class="std std-ref">CCL::IAudioPanNode</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioProcessCallback.html#doxid-struct-c-c-l-1-1-i-audio-process-callback"><span class="std std-ref">CCL::IAudioProcessCallback</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioProcessor.html#doxid-struct-c-c-l-1-1-i-audio-processor"><span class="std std-ref">CCL::IAudioProcessor</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioProcessorNode.html#doxid-struct-c-c-l-1-1-i-audio-processor-node"><span class="std std-ref">CCL::IAudioProcessorNode</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioRecordHandler.html#doxid-struct-c-c-l-1-1-i-audio-record-handler"><span class="std std-ref">CCL::IAudioRecordHandler</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioSink.html#doxid-struct-c-c-l-1-1-i-audio-sink"><span class="std std-ref">CCL::IAudioSink</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioSource.html#doxid-struct-c-c-l-1-1-i-audio-source"><span class="std std-ref">CCL::IAudioSource</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioSourceNode.html#doxid-struct-c-c-l-1-1-i-audio-source-node"><span class="std std-ref">CCL::IAudioSourceNode</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioStreamLayout.html#doxid-struct-c-c-l-1-1-i-audio-stream-layout"><span class="std std-ref">CCL::IAudioStreamLayout</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioTransport.html#doxid-struct-c-c-l-1-1-i-audio-transport"><span class="std std-ref">CCL::IAudioTransport</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioTransportClient.html#doxid-struct-c-c-l-1-1-i-audio-transport-client"><span class="std std-ref">CCL::IAudioTransportClient</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioTransportClock.html#doxid-struct-c-c-l-1-1-i-audio-transport-clock"><span class="std std-ref">CCL::IAudioTransportClock</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IAudioTransportObserver.html#doxid-struct-c-c-l-1-1-i-audio-transport-observer"><span class="std std-ref">CCL::IAudioTransportObserver</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IBufferedAudioSink.html#doxid-struct-c-c-l-1-1-i-buffered-audio-sink"><span class="std std-ref">CCL::IBufferedAudioSink</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IBufferedAudioSource.html#doxid-struct-c-c-l-1-1-i-buffered-audio-source"><span class="std std-ref">CCL::IBufferedAudioSource</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IConvertingAudioSink.html#doxid-struct-c-c-l-1-1-i-converting-audio-sink"><span class="std std-ref">CCL::IConvertingAudioSink</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IConvertingAudioSource.html#doxid-struct-c-c-l-1-1-i-converting-audio-source"><span class="std std-ref">CCL::IConvertingAudioSource</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IResamplingAudioSink.html#doxid-struct-c-c-l-1-1-i-resampling-audio-sink"><span class="std std-ref">CCL::IResamplingAudioSink</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IResamplingAudioSource.html#doxid-struct-c-c-l-1-1-i-resampling-audio-source"><span class="std std-ref">CCL::IResamplingAudioSource</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IWrappedAudioSink.html#doxid-struct-c-c-l-1-1-i-wrapped-audio-sink"><span class="std std-ref">CCL::IWrappedAudioSink</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_IWrappedAudioSource.html#doxid-struct-c-c-l-1-1-i-wrapped-audio-source"><span class="std std-ref">CCL::IWrappedAudioSource</span></a><span></span><span class="p">;</span>
+<span class="k">struct</span> <a class="reference internal" href="struct_CCL_PeakPoint.html#doxid-struct-c-c-l-1-1-peak-point"><span class="std std-ref">CCL::PeakPoint</span></a><span></span><span class="p">;</span>
+
+<span class="c1">// classes</span>
+
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioComponentBase.html#doxid-class-c-c-l-1-1-audio-component-base"><span class="std std-ref">CCL::AudioComponentBase</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioDataBuffer.html#doxid-class-c-c-l-1-1-audio-data-buffer"><span class="std std-ref">CCL::AudioDataBuffer</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioDeviceSession.html#doxid-class-c-c-l-1-1-audio-device-session"><span class="std std-ref">CCL::AudioDeviceSession</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioDeviceSetup.html#doxid-class-c-c-l-1-1-audio-device-setup"><span class="std std-ref">CCL::AudioDeviceSetup</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioFaderDBCurve.html#doxid-class-c-c-l-1-1-audio-fader-d-b-curve"><span class="std std-ref">CCL::AudioFaderDBCurve</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioFaderGainCurve.html#doxid-class-c-c-l-1-1-audio-fader-gain-curve"><span class="std std-ref">CCL::AudioFaderGainCurve</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioFileBase.html#doxid-class-c-c-l-1-1-audio-file-base"><span class="std std-ref">CCL::AudioFileBase</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioFileSink.html#doxid-class-c-c-l-1-1-audio-file-sink"><span class="std std-ref">CCL::AudioFileSink</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioFileSource.html#doxid-class-c-c-l-1-1-audio-file-source"><span class="std std-ref">CCL::AudioFileSource</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioFrequencyCurve.html#doxid-class-c-c-l-1-1-audio-frequency-curve"><span class="std std-ref">CCL::AudioFrequencyCurve</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioLivePeakBuilder.html#doxid-class-c-c-l-1-1-audio-live-peak-builder"><span class="std std-ref">CCL::AudioLivePeakBuilder</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioMeterBuffer.html#doxid-class-c-c-l-1-1-audio-meter-buffer"><span class="std std-ref">CCL::AudioMeterBuffer</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioMeterComponent.html#doxid-class-c-c-l-1-1-audio-meter-component"><span class="std std-ref">CCL::AudioMeterComponent</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioMeterSettings.html#doxid-class-c-c-l-1-1-audio-meter-settings"><span class="std std-ref">CCL::AudioMeterSettings</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioMeterView.html#doxid-class-c-c-l-1-1-audio-meter-view"><span class="std std-ref">CCL::AudioMeterView</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPeakBuffer.html#doxid-class-c-c-l-1-1-audio-peak-buffer"><span class="std std-ref">CCL::AudioPeakBuffer</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPeakBufferReader.html#doxid-class-c-c-l-1-1-audio-peak-buffer-reader"><span class="std std-ref">CCL::AudioPeakBufferReader</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPeakBuilder.html#doxid-class-c-c-l-1-1-audio-peak-builder"><span class="std std-ref">CCL::AudioPeakBuilder</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPeakBuilderSink.html#doxid-class-c-c-l-1-1-audio-peak-builder-sink"><span class="std std-ref">CCL::AudioPeakBuilderSink</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPeakFile.html#doxid-class-c-c-l-1-1-audio-peak-file"><span class="std std-ref">CCL::AudioPeakFile</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPeakPainter.html#doxid-class-c-c-l-1-1-audio-peak-painter"><span class="std std-ref">CCL::AudioPeakPainter</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPeakRenderer.html#doxid-class-c-c-l-1-1-audio-peak-renderer"><span class="std std-ref">CCL::AudioPeakRenderer</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPeakScaler.html#doxid-class-c-c-l-1-1-audio-peak-scaler"><span class="std std-ref">CCL::AudioPeakScaler</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPeakSource.html#doxid-class-c-c-l-1-1-audio-peak-source"><span class="std std-ref">CCL::AudioPeakSource</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPlayer.html#doxid-class-c-c-l-1-1-audio-player"><span class="std std-ref">CCL::AudioPlayer</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioPlayerComponent.html#doxid-class-c-c-l-1-1-audio-player-component"><span class="std std-ref">CCL::AudioPlayerComponent</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioProcessorBase.html#doxid-class-c-c-l-1-1-audio-processor-base"><span class="std std-ref">CCL::AudioProcessorBase</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioRecorder.html#doxid-class-c-c-l-1-1-audio-recorder"><span class="std std-ref">CCL::AudioRecorder</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioRecorderComponent.html#doxid-class-c-c-l-1-1-audio-recorder-component"><span class="std std-ref">CCL::AudioRecorderComponent</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioScratchBuffer.html#doxid-class-c-c-l-1-1-audio-scratch-buffer"><span class="std std-ref">CCL::AudioScratchBuffer</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioScratchDataBuffer.html#doxid-class-c-c-l-1-1-audio-scratch-data-buffer"><span class="std std-ref">CCL::AudioScratchDataBuffer</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioSourcePeakReader.html#doxid-class-c-c-l-1-1-audio-source-peak-reader"><span class="std std-ref">CCL::AudioSourcePeakReader</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioStream.html#doxid-class-c-c-l-1-1-audio-stream"><span class="std std-ref">CCL::AudioStream</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioStreamLayout.html#doxid-class-c-c-l-1-1-audio-stream-layout"><span class="std std-ref">CCL::AudioStreamLayout</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioTransport.html#doxid-class-c-c-l-1-1-audio-transport"><span class="std std-ref">CCL::AudioTransport</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioTransportComponent.html#doxid-class-c-c-l-1-1-audio-transport-component"><span class="std std-ref">CCL::AudioTransportComponent</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioWaveform.html#doxid-class-c-c-l-1-1-audio-waveform"><span class="std std-ref">CCL::AudioWaveform</span></a><span></span><span class="p">;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_AudioWaveformView.html#doxid-class-c-c-l-1-1-audio-waveform-view"><span class="std std-ref">CCL::AudioWaveformView</span></a><span></span><span class="p">;</span>
+
+<span class="k">template</span> <span class="o">&lt;</span><span class="k">class</span> <span class="n">TPool</span><span class="p">,</span> <span class="k">class</span> <span class="n">TResult</span><span class="o">&gt;</span>
+<span class="k">class</span> <a class="reference internal" href="class_CCL_ScopedScratchBuffer.html#doxid-class-c-c-l-1-1-scoped-scratch-buffer"><span class="std std-ref">CCL::ScopedScratchBuffer</span></a><span></span><span class="p">;</span></pre>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="class_CCL_RootComponent.html" class="btn btn-neutral float-left" title="class CCL::RootComponent" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="namespace_CCL_AudioContentTypes.html" class="btn btn-neutral float-right" title="namespace CCL::AudioContentTypes" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

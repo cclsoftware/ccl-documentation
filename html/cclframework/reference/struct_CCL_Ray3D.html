@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::Ray3D &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -138,8 +139,8 @@
 
     <span class="c1">// methods</span>
 
-    <a class="reference internal" href="struct_CCL_PointF3D.html#doxid-struct-c-c-l-1-1-point-f3-d"><span class="std std-ref">PointF3D</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-ray3-d-1acf8c81c12c66cab8a622f16da2a2893d"><span class="std std-ref">operator *</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">t</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
-    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-ray3-d-1aa7d46130dd440448b57aba902f1e8c24"><span class="std std-ref">intersectsSphere</span></a><span></span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span><span class="o">&amp;</span> <span class="n">hitDistance</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a005df6ff49c9032ccefbee3c0ff596c2"><span class="std std-ref">PointF3DRef</span></a><span></span> <span class="n">center</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">radius</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <a class="reference internal" href="struct_CCL_PointF3D.html#doxid-struct-c-c-l-1-1-point-f3-d"><span class="std std-ref">PointF3D</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-ray3-d-1acf8c81c12c66cab8a622f16da2a2893d"><span class="std std-ref">operator *</span></a><span></span> <span class="p">(</span><span class="kt">float</span> <span class="n">t</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
+    <a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-ray3-d-1aa7d46130dd440448b57aba902f1e8c24"><span class="std std-ref">intersectsSphere</span></a><span></span> <span class="p">(</span><span class="kt">float</span><span class="o">&amp;</span> <span class="n">hitDistance</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a005df6ff49c9032ccefbee3c0ff596c2"><span class="std std-ref">PointF3DRef</span></a><span></span> <span class="n">center</span><span class="p">,</span> <span class="kt">float</span> <span class="n">radius</span><span class="p">)</span> <span class="k">const</span><span class="p">;</span>
 <span class="p">};</span></pre>
 </section>
 <section id="detailed-documentation">
@@ -147,9 +148,9 @@
 <p>3D Ray with an origin and direction in 3D space.</p>
 <section id="methods">
 <h3>Methods<a class="headerlink" href="#methods" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-ray3-d-1acf8c81c12c66cab8a622f16da2a2893d"><span id="index-1"></span><a class="reference internal" href="struct_CCL_PointF3D.html#doxid-struct-c-c-l-1-1-point-f3-d"><span class="std std-ref">PointF3D</span></a><span></span> <span class="k">operator</span> <span class="o">*</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">t</span><span class="p">)</span> <span class="k">const</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-ray3-d-1acf8c81c12c66cab8a622f16da2a2893d"><span id="index-1"></span><a class="reference internal" href="struct_CCL_PointF3D.html#doxid-struct-c-c-l-1-1-point-f3-d"><span class="std std-ref">PointF3D</span></a><span></span> <span class="k">operator</span> <span class="o">*</span> <span class="p">(</span><span class="kt">float</span> <span class="n">t</span><span class="p">)</span> <span class="k">const</span></pre>
 <p>Get the point on the ray at a given distance.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-ray3-d-1aa7d46130dd440448b57aba902f1e8c24"><span id="index-2"></span><a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">intersectsSphere</span> <span class="p">(</span><a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span><span class="o">&amp;</span> <span class="n">hitDistance</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a005df6ff49c9032ccefbee3c0ff596c2"><span class="std std-ref">PointF3DRef</span></a><span></span> <span class="n">center</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">float</span></a><span></span> <span class="n">radius</span><span class="p">)</span> <span class="k">const</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-ray3-d-1aa7d46130dd440448b57aba902f1e8c24"><span id="index-2"></span><a class="reference internal" href="global.html#doxid-file-8cpp-1af6a258d8f3ee5206d682d799316314b1"><span class="std std-ref">bool</span></a><span></span> <span class="n">intersectsSphere</span> <span class="p">(</span><span class="kt">float</span><span class="o">&amp;</span> <span class="n">hitDistance</span><span class="p">,</span> <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1a005df6ff49c9032ccefbee3c0ff596c2"><span class="std std-ref">PointF3DRef</span></a><span></span> <span class="n">center</span><span class="p">,</span> <span class="kt">float</span> <span class="n">radius</span><span class="p">)</span> <span class="k">const</span></pre>
 <p><a class="reference internal" href="class_CCL_Test.html#doxid-class-c-c-l-1-1-test"><span class="std std-ref">Test</span></a> whether this ray intersects a sphere.</p>
 <p>The return value indicates whether an intersection occurs. The hitDistance out-parameter is the distance to the first intersection, or 0 if the ray’s origin lies inside the sphere.</p>
 </section>
@@ -168,7 +169,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>template class Core::Map &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -64,6 +64,7 @@
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">API Reference</a><ul class="current">
 <li class="toctree-l3 current"><a class="reference internal" href="group_ccl.html">CCL</a><ul class="current">
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_app.html">CCL-App</a></li>
+<li class="toctree-l4"><a class="reference internal" href="group_ccl_audio.html">CCL-Audio</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="group_ccl_base.html">CCL-Base</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_gui.html">CCL-GUI</a></li>
 <li class="toctree-l4"><a class="reference internal" href="group_ccl_system.html">CCL-System</a></li>
@@ -132,7 +133,7 @@
     <span class="c1">// construction</span>
 
     <a class="reference internal" href="../../corelibrary/reference/class_Core_Map.html#doxid-class-core-1-1-map-1a4f09fe4a8e5a4f729e66d32df337ff44"><span class="std std-ref">Map</span></a><span></span> <span class="p">(</span><span class="kt">int</span> <span class="n">capacity</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="kt">int</span> <span class="n">delta</span> <span class="o">=</span> <span class="mi">5</span><span class="p">);</span>
-    <a class="reference internal" href="../../corelibrary/reference/class_Core_Map.html#doxid-class-core-1-1-map-1abe4aa38799d6d51dc3195814a76cf790"><span class="std std-ref">Map</span></a><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_InitializerList.html#doxid-class-core-1-1-initializer-list"><span class="std std-ref">InitializerList</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="../../corelibrary/reference/class_Core_ConstMap.html#doxid-class-core-1-1-const-map-1a3a2bf0765ac5723a11dde711b8dca486"><span class="std std-ref">Entry</span></a><span></span><span class="o">&gt;&amp;</span> <span class="n">list</span><span class="p">);</span>
+    <a class="reference internal" href="../../corelibrary/reference/class_Core_Map.html#doxid-class-core-1-1-map-1abe4aa38799d6d51dc3195814a76cf790"><span class="std std-ref">Map</span></a><span></span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_InitializerList.html#doxid-class-core-1-1-initializer-list"><span class="std std-ref">InitializerList</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="class_CCL_ConstMap.html#doxid-class-c-c-l-1-1-const-map-1a3a2bf0765ac5723a11dde711b8dca486"><span class="std std-ref">Entry</span></a><span></span><span class="o">&gt;&amp;</span> <span class="n">list</span><span class="p">);</span>
 
     <span class="c1">// methods</span>
 
@@ -170,7 +171,7 @@
 <h3>Construction<a class="headerlink" href="#construction" title="Link to this heading"></a></h3>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-core-1-1-map-1a4f09fe4a8e5a4f729e66d32df337ff44"><span id="index-1"></span><span></span><span class="n">Map</span> <span class="p">(</span><span class="kt">int</span> <span class="n">capacity</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="kt">int</span> <span class="n">delta</span> <span class="o">=</span> <span class="mi">5</span><span class="p">)</span></pre>
 <p>Construct with initial capacity and delta.</p>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-core-1-1-map-1abe4aa38799d6d51dc3195814a76cf790"><span id="index-2"></span><span></span><span class="n">Map</span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_InitializerList.html#doxid-class-core-1-1-initializer-list"><span class="std std-ref">InitializerList</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="../../corelibrary/reference/class_Core_ConstMap.html#doxid-class-core-1-1-const-map-1a3a2bf0765ac5723a11dde711b8dca486"><span class="std std-ref">Entry</span></a><span></span><span class="o">&gt;&amp;</span> <span class="n">list</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-class-core-1-1-map-1abe4aa38799d6d51dc3195814a76cf790"><span id="index-2"></span><span></span><span class="n">Map</span> <span class="p">(</span><span class="k">const</span> <a class="reference internal" href="../../corelibrary/reference/class_Core_InitializerList.html#doxid-class-core-1-1-initializer-list"><span class="std std-ref">InitializerList</span></a><span></span> <span class="o">&lt;</span><a class="reference internal" href="class_CCL_ConstMap.html#doxid-class-c-c-l-1-1-const-map-1a3a2bf0765ac5723a11dde711b8dca486"><span class="std std-ref">Entry</span></a><span></span><span class="o">&gt;&amp;</span> <span class="n">list</span><span class="p">)</span></pre>
 <p>Construct with initializer list.</p>
 </section>
 <section id="methods">
@@ -197,7 +198,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

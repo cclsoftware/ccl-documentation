@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace Core::Text::UTFFunctions &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -128,6 +129,48 @@
 <span id="doxid-namespace-core-1-1-text-1-1-u-t-f-functions"></span><span id="index-0"></span><h1>namespace Core::Text::UTFFunctions<a class="headerlink" href="#namespace-core-text-utffunctions" title="Link to this heading"></a></h1>
 <div class="toctree-wrapper compound">
 </div>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading"></a></h2>
+<pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="k">namespace</span> <span class="n">UTFFunctions</span> <span class="p">{</span>
+
+<span class="c1">// global functions</span>
+
+<span class="kt">int</span> <a class="reference internal" href="#doxid-namespace-core-1-1-text-1-1-u-t-f-functions-1a0ecd8f2608a63ab3b6423c9b823822ff"><span class="std std-ref">decodeUTF8String</span></a><span></span><span class="p">(</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">uString</span><span class="p">[],</span>
+    <span class="kt">int</span> <span class="n">uStringSize</span><span class="p">,</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">cString</span><span class="p">,</span>
+    <span class="kt">int</span> <span class="n">cStringLength</span>
+<span class="p">);</span>
+
+<span class="kt">int</span> <a class="reference internal" href="#doxid-namespace-core-1-1-text-1-1-u-t-f-functions-1a5116e7b6569afd58c0da6a6bde9ce3f8"><span class="std std-ref">encodeUTF8String</span></a><span></span><span class="p">(</span>
+    <span class="kt">char</span> <span class="n">cString</span><span class="p">[],</span>
+    <span class="kt">int</span> <span class="n">cStringSize</span><span class="p">,</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1ae28fd978239d1b874239a7573f522d"><span class="std std-ref">UStringPtr</span></a><span></span> <span class="n">uString</span><span class="p">,</span>
+    <span class="kt">int</span> <span class="n">uStringLength</span>
+<span class="p">);</span>
+
+<span class="p">}</span> <span class="c1">// namespace UTFFunctions</span></pre>
+</section>
+<section id="detailed-documentation">
+<span id="details-namespace-core-1-1-text-1-1-u-t-f-functions"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
+<section id="global-functions">
+<h3>Global Functions<a class="headerlink" href="#global-functions" title="Link to this heading"></a></h3>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1-1-text-1-1-u-t-f-functions-1a0ecd8f2608a63ab3b6423c9b823822ff"><span id="index-1"></span><span></span><span class="kt">int</span> <span class="n">decodeUTF8String</span><span class="p">(</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1b8422cae03bef872e8a8f8675f73dcc"><span class="std std-ref">uchar</span></a><span></span> <span class="n">uString</span><span class="p">[],</span>
+    <span class="kt">int</span> <span class="n">uStringSize</span><span class="p">,</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">cString</span><span class="p">,</span>
+    <span class="kt">int</span> <span class="n">cStringLength</span>
+<span class="p">)</span></pre>
+<p>Decode UTF-8 string to UTF-16.</p>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1-1-text-1-1-u-t-f-functions-1a5116e7b6569afd58c0da6a6bde9ce3f8"><span id="index-2"></span><span></span><span class="kt">int</span> <span class="n">encodeUTF8String</span><span class="p">(</span>
+    <span class="kt">char</span> <span class="n">cString</span><span class="p">[],</span>
+    <span class="kt">int</span> <span class="n">cStringSize</span><span class="p">,</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a1ae28fd978239d1b874239a7573f522d"><span class="std std-ref">UStringPtr</span></a><span></span> <span class="n">uString</span><span class="p">,</span>
+    <span class="kt">int</span> <span class="n">uStringLength</span>
+<span class="p">)</span></pre>
+<p>Encode UTF-16 to UTF-8.</p>
+</section>
+</section>
 </section>
 
 
@@ -142,7 +185,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

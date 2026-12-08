@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::TouchEvent &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -24,7 +24,7 @@
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="enum CCL::TouchEvent::EventType" href="enum_CCL_TouchEvent_EventType.html" />
-    <link rel="prev" title="struct CCL::StrokePoint" href="struct_CCL_StrokePoint.html" />
+    <link rel="prev" title="template struct CCL::TRect" href="struct_CCL_TRect.html" />
     <link href="../../_static/style.css" rel="stylesheet" type="text/css">
 
 </head>
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -160,7 +163,7 @@
 
     <span class="k">enum</span>
     <span class="p">{</span>
-        <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-touch-event-1adc29c2ff13d900c2f185ee95427fb06ca2a386903785b51fe0078b154e84567df"><span></span><span class="n">kNoTouchId</span></span><span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+        <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-touch-event-1af8ff8faffcc5c854db59a58be15db874a2a386903785b51fe0078b154e84567df"><span></span><span class="n">kNoTouchId</span></span><span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
     <span class="p">};</span>
 
     <span class="k">enum</span> <a class="reference internal" href="enum_CCL_TouchEvent_EventType.html#doxid-struct-c-c-l-1-1-touch-event-1a2628ea8d12e8b2563c32f05dc7fff6fa"><span class="std std-ref">EventType</span></a><span></span><span class="p">;</span>
@@ -168,13 +171,13 @@
     <span class="c1">// fields</span>
 
     <a class="reference internal" href="struct_CCL_ITouchCollection.html#doxid-struct-c-c-l-1-1-i-touch-collection"><span class="std std-ref">ITouchCollection</span></a><span></span><span class="o">&amp;</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-touch-event-1a3115dc6dc7407742f46a553b21c396e2"><span></span><span class="n">touches</span></span><span></span><span class="p">;</span>
-    <span class="n">TouchID</span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-touch-event-1a6c40f089809c8d238ac87f5836dfc507"><span class="std std-ref">touchID</span></a><span></span><span class="p">;</span>
+    <a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a65cc72b365216698373f3357316ccb6e"><span class="std std-ref">TouchID</span></a><span></span> <a class="reference internal" href="#doxid-struct-c-c-l-1-1-touch-event-1a6c40f089809c8d238ac87f5836dfc507"><span class="std std-ref">touchID</span></a><span></span><span class="p">;</span>
 
     <span class="c1">// construction</span>
 
     <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-touch-event-1a34411701badb78e3fccf9663aecb3e21"><span></span><span class="n">TouchEvent</span></span><span></span> <span class="p">(</span>
         <a class="reference internal" href="struct_CCL_ITouchCollection.html#doxid-struct-c-c-l-1-1-i-touch-collection"><span class="std std-ref">ITouchCollection</span></a><span></span><span class="o">&amp;</span> <span class="n">touches</span><span class="p">,</span>
-        <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_TouchEvent_EventType.html#doxid-struct-c-c-l-1-1-touch-event-1a2628ea8d12e8b2563c32f05dc7fff6faabc222da733c42fcce52252bf3d23ee20"><span class="std std-ref">kBegin</span></a><span></span><span class="p">,</span>
+        <span class="kt">int</span> <span class="n">eventType</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_TouchEvent_EventType.html#doxid-struct-c-c-l-1-1-touch-event-1a2628ea8d12e8b2563c32f05dc7fff6faabc222da733c42fcce52252bf3d23ee20"><span class="std std-ref">kBegin</span></a><span></span><span class="p">,</span>
         <span class="k">const</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span><span class="o">&amp;</span> <span class="n">keys</span> <span class="o">=</span> <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span> <span class="p">(),</span>
         <a class="reference internal" href="enum_CCL_PointerEvent_InputDevice.html#doxid-struct-c-c-l-1-1-pointer-event-1a81b904903f4bfc430f4794bc3849503b"><span class="std std-ref">InputDevice</span></a><span></span> <span class="n">inputDevice</span> <span class="o">=</span> <a class="reference internal" href="enum_CCL_PointerEvent_InputDevice.html#doxid-struct-c-c-l-1-1-pointer-event-1a81b904903f4bfc430f4794bc3849503baea0f59c8a25e4a5f81ed38955569d2aa"><span class="std std-ref">kPointerInput</span></a><span></span>
     <span class="p">);</span>
@@ -197,9 +200,9 @@
 
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1a03fc59673e3f0e61a3d4bd87ec14d29d"><span class="std std-ref">eventClass</span></a><span></span><span class="p">;</span>
+    <span class="kt">int</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1aa73ed1819d01004c05b8b1908ef91ef4"><span class="std std-ref">eventType</span></a><span></span><span class="p">;</span>
+    <span class="kt">double</span> <a class="reference internal" href="struct_CCL_GUIEvent.html#doxid-struct-c-c-l-1-1-g-u-i-event-1af13498872b8b96d042bd3e1e1e4fa9b4"><span class="std std-ref">eventTime</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="struct_CCL_KeyState.html#doxid-struct-c-c-l-1-1-key-state"><span class="std std-ref">KeyState</span></a><span></span> <a class="reference internal" href="struct_CCL_PointerEvent.html#doxid-struct-c-c-l-1-1-pointer-event-1ad1ed518a41e322c9aa88d498e56e7134"><span class="std std-ref">keys</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="enum_CCL_PointerEvent_InputDevice.html#doxid-struct-c-c-l-1-1-pointer-event-1a81b904903f4bfc430f4794bc3849503b"><span class="std std-ref">InputDevice</span></a><span></span> <a class="reference internal" href="struct_CCL_PointerEvent.html#doxid-struct-c-c-l-1-1-pointer-event-1adad8f029dad2ef9032900aff17a91ea1"><span class="std std-ref">inputDevice</span></a><span></span><span class="p">;</span>
     <a class="reference internal" href="struct_CCL_PointerEvent_PenInfo.html#doxid-struct-c-c-l-1-1-pointer-event-1-1-pen-info"><span class="std std-ref">PenInfo</span></a><span></span> <a class="reference internal" href="struct_CCL_PointerEvent.html#doxid-struct-c-c-l-1-1-pointer-event-1a22373f02a7aecf79a93c759c42ba0f15"><span class="std std-ref">penInfo</span></a><span></span><span class="p">;</span>
@@ -216,7 +219,7 @@
 <span id="details-struct-c-c-l-1-1-touch-event"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
 <section id="fields">
 <h3>Fields<a class="headerlink" href="#fields" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-touch-event-1a6c40f089809c8d238ac87f5836dfc507"><span id="index-1"></span><span></span><span class="n">TouchID</span> <span class="n">touchID</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-c-c-l-1-1-touch-event-1a6c40f089809c8d238ac87f5836dfc507"><span id="index-1"></span><a class="reference internal" href="../../corelibrary/reference/namespace_Core.html#doxid-namespace-core-1a65cc72b365216698373f3357316ccb6e"><span class="std std-ref">TouchID</span></a><span></span> <span class="n">touchID</span></pre>
 <p>(optional) id of the touch that has begun or changed</p>
 </section>
 </section>
@@ -226,7 +229,7 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="struct_CCL_StrokePoint.html" class="btn btn-neutral float-left" title="struct CCL::StrokePoint" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="struct_CCL_TRect.html" class="btn btn-neutral float-left" title="template struct CCL::TRect" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="enum_CCL_TouchEvent_EventType.html" class="btn btn-neutral float-right" title="enum CCL::TouchEvent::EventType" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
@@ -234,7 +237,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

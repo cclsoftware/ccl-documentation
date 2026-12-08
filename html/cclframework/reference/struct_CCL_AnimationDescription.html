@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct CCL::AnimationDescription &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -23,7 +23,7 @@
     <script src="../../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
-    <link rel="next" title="struct CCL::AudioBlockSizeRange" href="struct_CCL_AudioBlockSizeRange.html" />
+    <link rel="next" title="struct CCL::AudioData" href="struct_CCL_AudioData.html" />
     <link rel="prev" title="struct CCL::AnimationControlPoints" href="struct_CCL_AnimationControlPoints.html" />
     <link href="../../_static/style.css" rel="stylesheet" type="text/css">
 
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -156,12 +159,12 @@
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">double</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1ab9f68ef753113e9b47b3363a00156209"><span></span><span class="n">duration</span></span><span></span><span class="p">;</span>
+    <span class="kt">double</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1ab9f68ef753113e9b47b3363a00156209"><span></span><span class="n">duration</span></span><span></span><span class="p">;</span>
     <a class="reference internal" href="enum_CCL_AnimationTimingType.html#doxid-namespace-c-c-l-1aefbbae80de5a42b1d234522b8f2bd5a3"><span class="std std-ref">AnimationTimingType</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1a5e72492bbf748171047f10fe709c03d3"><span></span><span class="n">timingType</span></span><span></span><span class="p">;</span>
     <a class="reference internal" href="struct_CCL_AnimationControlPoints.html#doxid-struct-c-c-l-1-1-animation-control-points"><span class="std std-ref">AnimationControlPoints</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1a784640415f9c0878ff68f7acf68265c7"><span></span><span class="n">controlPoints</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1abd385bb0169297e60c07587a3df79ae2"><span></span><span class="n">repeatCount</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1a849fa981f121eb25a67e4e14392840ba"><span></span><span class="n">options</span></span><span></span><span class="p">;</span>
-    <a class="reference internal" href="namespace_CCL.html#doxid-namespace-c-c-l-1acd705038499fe2347d5e8f757ffc999c"><span class="std std-ref">int</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1a1db895d146fe60d0b4c61c795bf6cd81"><span></span><span class="n">resetMode</span></span><span></span><span class="p">;</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1abd385bb0169297e60c07587a3df79ae2"><span></span><span class="n">repeatCount</span></span><span></span><span class="p">;</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1a849fa981f121eb25a67e4e14392840ba"><span></span><span class="n">options</span></span><span></span><span class="p">;</span>
+    <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-c-c-l-1-1-animation-description-1a1db895d146fe60d0b4c61c795bf6cd81"><span></span><span class="n">resetMode</span></span><span></span><span class="p">;</span>
 <span class="p">};</span></pre>
 </section>
 
@@ -170,14 +173,14 @@
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="struct_CCL_AnimationControlPoints.html" class="btn btn-neutral float-left" title="struct CCL::AnimationControlPoints" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="struct_CCL_AudioBlockSizeRange.html" class="btn btn-neutral float-right" title="struct CCL::AudioBlockSizeRange" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="struct_CCL_AudioData.html" class="btn btn-neutral float-right" title="struct CCL::AudioData" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

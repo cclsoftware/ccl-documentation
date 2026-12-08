@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>namespace Core::Portable::ViewAttributes &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -70,6 +70,7 @@
 <li class="toctree-l4"><a class="reference internal" href="struct_ResolveContext.html">struct ResolveContext</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_SecBufferList.html">struct SecBufferList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="struct_TestStorable.html">struct TestStorable</a></li>
+<li class="toctree-l4"><a class="reference internal" href="struct___RegisterTreeSetTest.html">struct __RegisterTreeSetTest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_Attribute2.html">class Attribute2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeQueue2.html">class AttributeQueue2</a></li>
 <li class="toctree-l4"><a class="reference internal" href="class_AttributeValue2.html">class AttributeValue2</a></li>
@@ -128,6 +129,53 @@
 <span id="doxid-namespace-core-1-1-portable-1-1-view-attributes"></span><span id="index-0"></span><h1>namespace Core::Portable::ViewAttributes<a class="headerlink" href="#namespace-core-portable-viewattributes" title="Link to this heading"></a></h1>
 <div class="toctree-wrapper compound">
 </div>
+<section id="overview">
+<h2>Overview<a class="headerlink" href="#overview" title="Link to this heading"></a></h2>
+<pre class="highlight doxyrest-overview-code-block literal-block"><span></span><span class="k">namespace</span> <span class="n">ViewAttributes</span> <span class="p">{</span>
+
+<span class="c1">// global functions</span>
+
+<span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1afd522c06cc072c30129fb686c3f9b841"><span></span><span class="n">parseColor</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Color.html#doxid-struct-core-1-1-color"><span class="std std-ref">Color</span></a><span></span><span class="o">&amp;</span> <span class="n">color</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">colorString</span><span class="p">);</span>
+<a class="reference internal" href="struct_Core_Color.html#doxid-struct-core-1-1-color"><span class="std std-ref">Color</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1a376ad58fbc9edc5930cda5f1441ba889"><span></span><span class="n">getColor</span></span><span></span><span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">name</span><span class="p">,</span> <a class="reference internal" href="struct_Core_Color.html#doxid-struct-core-1-1-color"><span class="std std-ref">Color</span></a><span></span> <span class="n">defaultColor</span><span class="p">);</span>
+<span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1ad6f7b603bebac5191e313ffdbeacea77"><span></span><span class="n">decodeColor</span></span><span></span><span class="p">(</span><a class="reference internal" href="struct_Core_Color.html#doxid-struct-core-1-1-color"><span class="std std-ref">Color</span></a><span></span><span class="o">&amp;</span> <span class="n">color</span><span class="p">,</span> <span class="k">const</span> <a class="reference internal" href="class_Core_Portable_AttributeValue.html#doxid-class-core-1-1-portable-1-1-attribute-value"><span class="std std-ref">AttributeValue</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">);</span>
+
+<span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1adf34cc0cca759946c02605a11dc5c9f2"><span></span><span class="n">getAlign</span></span><span></span><span class="p">(</span>
+    <span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">name</span><span class="p">,</span>
+    <span class="kt">int</span> <span class="n">defAlign</span> <span class="o">=</span> <a class="reference internal" href="enum_Core_Alignment_Flags.html#doxid-struct-core-1-1-alignment-1aa705cf7e79a21c2352b00ffe20cd295fa8ad54ef6b3b66557d8a2a196a356b165"><span class="std std-ref">Alignment::kLeftCenter</span></a><span></span>
+<span class="p">);</span>
+
+<span class="kt">void</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1ac3e554cc05c2454f116b6d94f4842c1d"><span></span><span class="n">getStyle</span></span><span></span><span class="p">(</span><a class="reference internal" href="class_Core_Portable_Style.html#doxid-class-core-1-1-portable-1-1-style"><span class="std std-ref">Style</span></a><span></span><span class="o">&amp;</span> <span class="n">style</span><span class="p">,</span> <span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">);</span>
+
+<span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1add75f9e659671b64977ef0b3cdd695d6"><span></span><span class="n">getOptions</span></span><span></span><span class="p">(</span>
+    <span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span>
+    <span class="k">const</span> <a class="reference internal" href="struct_Core_EnumInfo.html#doxid-struct-core-1-1-enum-info"><span class="std std-ref">EnumInfo</span></a><span></span> <span class="n">info</span><span class="p">[],</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">name</span> <span class="o">=</span> <a class="reference internal" href="namespace_Core_Skin_ViewAttributes.html#doxid-namespace-core-1-1-skin-1-1-view-attributes-1a2599877c3a6c1c709121acd9029bee8f"><span class="std std-ref">kOptions</span></a><span></span>
+<span class="p">);</span>
+
+<span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1a4d489f6ef988b5d30dd304e920db8643"><span></span><span class="n">getExlusiveOption</span></span><span></span><span class="p">(</span>
+    <span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span>
+    <span class="k">const</span> <a class="reference internal" href="struct_Core_EnumInfo.html#doxid-struct-core-1-1-enum-info"><span class="std std-ref">EnumInfo</span></a><span></span> <span class="n">info</span><span class="p">[],</span>
+    <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">name</span><span class="p">,</span>
+    <span class="kt">int</span> <span class="n">defaultValue</span>
+<span class="p">);</span>
+
+<span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1a1d490506b5fbc9bf7efc186d43c20b3f"><span></span><span class="n">getInt</span></span><span></span><span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">name</span><span class="p">,</span> <span class="kt">int</span> <span class="n">defValue</span><span class="p">);</span>
+<span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">*</span> <a class="reference internal" href="#doxid-namespace-core-1-1-portable-1-1-view-attributes-1a0ed50ee3958090a08588b5b1d03802c3"><span class="std std-ref">getStyleAttributes</span></a><span></span><span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">);</span>
+<a class="reference internal" href="class_Core_Portable_BitmapReference.html#doxid-class-core-1-1-portable-1-1-bitmap-reference"><span class="std std-ref">BitmapReference</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1aa752d0b0efb41a030264b40bf48bebd1"><span></span><span class="n">getBitmap</span></span><span></span><span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">name</span> <span class="o">=</span> <a class="reference internal" href="namespace_Core_Skin_ViewAttributes.html#doxid-namespace-core-1-1-skin-1-1-view-attributes-1ac1d7aab40b9150ee82f9b402b74bb83f"><span class="std std-ref">kImage</span></a><span></span><span class="p">);</span>
+<span class="kt">bool</span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1a936672d72982cb0329272ed3c6f986a3"><span></span><span class="n">autoSizeToBitmap</span></span><span></span><span class="p">(</span><a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ad0f7a18bfc765de0dcf9ee877a40e53f"><span class="std std-ref">Rect</span></a><span></span><span class="o">&amp;</span> <span class="n">size</span><span class="p">,</span> <a class="reference internal" href="class_Core_Portable_Bitmap.html#doxid-class-core-1-1-portable-1-1-bitmap"><span class="std std-ref">Bitmap</span></a><span></span><span class="o">*</span> <span class="n">bitmap</span><span class="p">);</span>
+<a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1ad0f7a18bfc765de0dcf9ee877a40e53f"><span class="std std-ref">Rect</span></a><span></span> <span class="doxyrest-code-target target" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1af317061167e59dfcd9c7af4de39af663"><span></span><span class="n">getSize</span></span><span></span><span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">,</span> <a class="reference internal" href="namespace_Core.html#doxid-namespace-core-1a93c3e70dd75d9a2239d6b6a4ce719b75"><span class="std std-ref">CStringPtr</span></a><span></span> <span class="n">name</span><span class="p">);</span>
+
+<span class="p">}</span> <span class="c1">// namespace ViewAttributes</span></pre>
+</section>
+<section id="detailed-documentation">
+<span id="details-namespace-core-1-1-portable-1-1-view-attributes"></span><h2>Detailed Documentation<a class="headerlink" href="#detailed-documentation" title="Link to this heading"></a></h2>
+<section id="global-functions">
+<h3>Global Functions<a class="headerlink" href="#global-functions" title="Link to this heading"></a></h3>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-namespace-core-1-1-portable-1-1-view-attributes-1a0ed50ee3958090a08588b5b1d03802c3"><span id="index-1"></span><span></span><span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">*</span> <span class="n">getStyleAttributes</span><span class="p">(</span><span class="k">const</span> <a class="reference internal" href="class_Core_Portable_Attributes.html#doxid-class-core-1-1-portable-1-1-attributes"><span class="std std-ref">Attributes</span></a><span></span><span class="o">&amp;</span> <span class="n">a</span><span class="p">)</span></pre>
+<p>resolves shared styles via <a class="reference internal" href="class_Core_Portable_StyleManager.html#doxid-class-core-1-1-portable-1-1-style-manager"><span class="std std-ref">StyleManager</span></a></p>
+</section>
+</section>
 </section>
 
 
@@ -142,7 +190,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 

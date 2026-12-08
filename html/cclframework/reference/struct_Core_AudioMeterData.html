@@ -7,7 +7,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>struct Core::AudioMeterData &mdash; CCL Cross-platform Framework Documentation</title>
-      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/cmakerole-sphinx_rtd_theme.css?v=982d3367" />
       <link rel="stylesheet" type="text/css" href="../../_static/doxyrest-pygments.css?v=ff3f4257" />
@@ -65,6 +65,9 @@
 <li class="toctree-l3"><a class="reference internal" href="group_ccl.html">CCL</a></li>
 <li class="toctree-l3"><a class="reference internal" href="group_core.html">Core</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="global.html">Global Namespace</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioDataOpsGeneric.html">namespace AudioDataOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioSampleOpsGeneric.html">namespace AudioSampleOpsGeneric</a></li>
+<li class="toctree-l4"><a class="reference internal" href="namespace_AudioVectorOpsGeneric.html">namespace AudioVectorOpsGeneric</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_CCL.html">namespace CCL</a></li>
 <li class="toctree-l4 current"><a class="reference internal" href="namespace_Core.html">namespace Core</a></li>
 <li class="toctree-l4"><a class="reference internal" href="namespace_IAtomicStack.html">namespace IAtomicStack</a></li>
@@ -159,7 +162,7 @@
 <span class="p">{</span>
     <span class="c1">// fields</span>
 
-    <span class="kt">int</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_AudioMeterData.html#doxid-struct-core-1-1-audio-meter-data-1add2ee32c99b8548d38bc7123cc7538f9"><span class="std std-ref">byteSize</span></a><span></span> <span class="o">=</span> <span class="k">sizeof</span> <span class="p">(</span><span class="n">AudioMeterData</span><span class="p">);</span>
+    <span class="kt">int</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_AudioMeterData.html#doxid-struct-core-1-1-audio-meter-data-1add2ee32c99b8548d38bc7123cc7538f9"><span class="std std-ref">byteSize</span></a><span></span> <span class="o">=</span> <span class="k">sizeof</span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/struct_Core_AudioMeterData.html#doxid-struct-core-1-1-audio-meter-data-1ab5016d1f974d36a6175230832c10d432"><span class="std std-ref">AudioMeterData</span></a><span></span><span class="p">);</span>
     <span class="kt">int</span> <span class="doxyrest-code-target target" id="doxid-struct-core-1-1-audio-meter-data-1a833642af16b83f234a41e9038ac89aaf"><span></span><span class="n">numChannels</span></span><span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
     <span class="kt">float</span><span class="o">*</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_AudioMeterData.html#doxid-struct-core-1-1-audio-meter-data-1a256a2a6af0861f34790dd3f78205e988"><span class="std std-ref">peakLevels</span></a><span></span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">;</span>
     <span class="kt">float</span><span class="o">*</span> <a class="reference internal" href="../../corelibrary/reference/struct_Core_AudioMeterData.html#doxid-struct-core-1-1-audio-meter-data-1a062355223d79015bc2eecd9fe2c828aa"><span class="std std-ref">rmsLevels</span></a><span></span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a><span></span><span class="p">;</span>
@@ -175,7 +178,7 @@
 <p>Per-channel VU meter snapshot: peak/RMS levels (linear) and a clip bit field.</p>
 <section id="fields">
 <h3>Fields<a class="headerlink" href="#fields" title="Link to this heading"></a></h3>
-<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1add2ee32c99b8548d38bc7123cc7538f9"><span id="index-1"></span><span></span><span class="kt">int</span> <span class="n">byteSize</span> <span class="o">=</span> <span class="k">sizeof</span> <span class="p">(</span><span class="n">AudioMeterData</span><span class="p">)</span></pre>
+<pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1add2ee32c99b8548d38bc7123cc7538f9"><span id="index-1"></span><span></span><span class="kt">int</span> <span class="n">byteSize</span> <span class="o">=</span> <span class="k">sizeof</span> <span class="p">(</span><a class="reference internal" href="../../corelibrary/reference/struct_Core_AudioMeterData.html#doxid-struct-core-1-1-audio-meter-data-1ab5016d1f974d36a6175230832c10d432"><span class="std std-ref">AudioMeterData</span></a><span></span><span class="p">)</span></pre>
 <p>size of this struct in bytes</p>
 <pre class="highlight doxyrest-title-code-block literal-block" id="doxid-struct-core-1-1-audio-meter-data-1a256a2a6af0861f34790dd3f78205e988"><span id="index-2"></span><span></span><span class="kt">float</span><span class="o">*</span> <span class="n">peakLevels</span> <span class="o">=</span> <a class="reference internal" href="global.html#doxid-documentmanager-8cpp-1a99bdf674d91c716c5586d38320cc9161"><span class="std std-ref">nullptr</span></a></pre>
 <p>linear, one entry per channel</p>
@@ -199,7 +202,7 @@
 
   <div role="contentinfo">
     <p>&#169; Copyright 2026, CCL Software Licensing GmbH.
-      <span class="lastupdated">Last updated on Oct 29, 2026.
+      <span class="lastupdated">Last updated on Dec 08, 2026.
       </span></p>
   </div>
 
